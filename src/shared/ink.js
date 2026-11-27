@@ -4,6 +4,8 @@ import { gsap } from 'gsap';
 /* ---------------- Icons (24×24, ink strokes) ---------------- */
 const P = {
   home: '<path d="M3 11.5 12 4l9 7.5M5.5 9.8V20h13V9.8"/><path d="M10 20v-5h4v5"/>',
+  speak: '<path d="M9.5 3.5c-3 0-5.5 2.4-5.5 5.6 0 1.6.6 2.8 1.5 3.8V20h6v-2.5h2v-3l1.6-.6-1.3-2.6c.1-3.6-1.9-7.8-4.3-7.8Z"/><path d="M17 8.5a4 4 0 0 1 0 6M19.5 6a7.5 7.5 0 0 1 0 11"/>',
+  speakoff: '<path d="M9.5 3.5c-3 0-5.5 2.4-5.5 5.6 0 1.6.6 2.8 1.5 3.8V20h6v-2.5h2v-3l1.6-.6-1.3-2.6c.1-3.6-1.9-7.8-4.3-7.8Z"/><path d="m17 9.5 4 4M21 9.5l-4 4"/>',
   sound: '<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>',
   mute: '<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/>',
   heart: '<path d="M12 20.5C5.5 16 3 12.6 3 9.2 3 6.6 5 4.5 7.6 4.5c1.8 0 3.3 1 4.4 2.6 1.1-1.6 2.6-2.6 4.4-2.6 2.6 0 4.6 2.1 4.6 4.7 0 3.4-2.5 6.8-9 11.3Z"/>',
@@ -79,6 +81,25 @@ export function paperGrain({ animated = false } = {}) {
   document.body.appendChild(d);
 }
 
+/* ---------------- Clean up colour covers when a page comes back from the browser's back/forward cache ---------------- */
+function clearCovers() {
+  document.querySelectorAll('.sun-reveal').forEach((e) => e.remove());
+  const dw = document.getElementById('dropWipe');
+  if (dw) dw.hidden = true;
+}
+if (typeof window !== 'undefined') {
+  addEventListener('pageshow', clearCovers);
+  addEventListener('pagehide', () => setTimeout(clearCovers, 0));
+  // the browser may cancel the cross-page fade (e.g. on Back); that is fine, so swallow the rejection
+  const quiet = (e) => {
+    const vt = e.viewTransition;
+    if (vt) [vt.ready, vt.finished, vt.updateCallbackDone].forEach((p) => p && p.catch(() => {}));
+  };
+  addEventListener('pagereveal', quiet);
+  addEventListener('pageswap', quiet);
+}
+export { clearCovers };
+
 /* ---------------- Sun reveal: a disc grows from a point to cover the page ---------------- */
 export function sunReveal(x, y, color = 'var(--sun)', dur = 0.75) {
   const el = document.createElement('div');
@@ -87,6 +108,7 @@ export function sunReveal(x, y, color = 'var(--sun)', dur = 0.75) {
   document.body.appendChild(el);
   const r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + 20;
   const st = { r: 0 };
+  setTimeout(() => el.remove(), dur * 1000 + 1500);
   return new Promise((res) =>
     gsap.to(st, {
       r,
@@ -98,7 +120,7 @@ export function sunReveal(x, y, color = 'var(--sun)', dur = 0.75) {
   );
 }
 /** Shrink the disc away (used when a page opens after a reveal). */
-export function sunOpen(color = 'var(--sun)', dur = 0.8) {
+export function sunOpen(color = 'var(--sun)', dur = 0.5) {
   const el = document.createElement('div');
   el.className = 'sun-reveal';
   el.style.setProperty('--c', color);

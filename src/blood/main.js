@@ -6,7 +6,7 @@ import { sfx, soundOn, setSound, narrate, stopSpeak } from '../shared/sound.js';
 import { voiceToggle, wireListen, listenBtn, sayBtn } from '../shared/voiceui.js';
 import { xpChip, addXP, unlock, markSeen } from '../shared/xp.js';
 import { confetti, burst, toast, shuffle, pick, reduceMotion } from '../shared/fx.js';
-import { registerSW } from '../shared/pwa.js';
+import { registerSW, warmCache } from '../shared/pwa.js';
 import { T, EXTRA, FACTS, DONLIST, INDIA, QUIZ } from './data.js';
 import {
   TYPES, abo, rhPos, antigens, canGive, givesTo, receivesFrom, badAntigen, gColor, chip,
@@ -17,6 +17,7 @@ import { playIntro, dropWipe } from './intro.js';
 import { icon, face, PATIENTS, paperGrain, sunOpen } from '../shared/ink.js';
 
 registerSW();
+warmCache();
 gsap.ticker.lagSmoothing(0);
 paperGrain();
 try {
@@ -51,7 +52,11 @@ $('#langBtn').onclick = () => {
   toggleLang();
 };
 onLang(applyLang);
-const paintSound = () => ($('#soundBtn').innerHTML = icon(soundOn() ? 'sound' : 'mute'));
+const paintSound = () => {
+  $('#soundBtn').innerHTML = icon(soundOn() ? 'sound' : 'mute');
+  voiceBtn.repaint();
+};
+addEventListener('bio-sound-change', () => paintSound());
 $('#soundBtn').onclick = () => {
   setSound(!soundOn());
   paintSound();
@@ -146,11 +151,12 @@ function show(v, animate = true) {
       stream.rig.lite = v !== 'home';
       gsap.to(stream.rig, { speed: v === 'home' ? 5 : 2, duration: 1 });
     }
+    if (v === 'learn') ensureLab();
     lab && lab.setActive(v === 'learn' && labVisible);
     if (enterHooks[v]) enterHooks[v]();
     if (!reduceMotion) {
       const sec = $('#v-' + v);
-      gsap.fromTo(sec.querySelectorAll('.view-head, .panel, .grid-2 > *, .tile, .hero > *'), { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, stagger: 0.05, ease: 'power3.out', clearProps: 'transform,opacity' });
+      gsap.fromTo(sec.querySelectorAll('.view-head, .panel, .grid-2 > *, .tile, .hero > *'), { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, stagger: 0.03, ease: 'power3.out', clearProps: 'transform,opacity' });
     }
   };
   if (animate && current) dropWipe(swap);
@@ -166,10 +172,15 @@ addEventListener('hashchange', () => show(location.hash.slice(1)));
 
 /* ================= 3D lab ================= */
 let lab = null;
-try {
-  lab = createLab($('#labCanvas'));
-} catch (e) {
-  console.warn(e);
+function ensureLab() {
+  if (lab) return lab;
+  try {
+    lab = createLab($('#labCanvas'));
+    lab.setType(labType);
+  } catch (e) {
+    console.warn(e);
+  }
+  return lab;
 }
 let labType = 'A+';
 let labVisible = false;
@@ -244,7 +255,6 @@ $('#mixDonors').addEventListener('click', (e) => {
 });
 langHooks.push(renderLabUI);
 renderLabUI();
-lab && lab.setType(labType);
 
 /* ================= Detective ================= */
 const det = { sample: null, mixed: false, answered: false, score: 0, streak: 0, spread: [], clump: [] };
@@ -1039,7 +1049,7 @@ async function runIntro() {
   if (!stream) return;
   await playIntro(stream, t, $('#intro'));
   try {
-    sessionStorage.setItem('bga-intro', '1');
+    localStorage.setItem('bga-intro-seen', '1');
   } catch (_) {}
   heroIn();
 }
@@ -1052,7 +1062,7 @@ applyLang();
 const startView = location.hash.slice(1) || 'home';
 let seen = false;
 try {
-  seen = sessionStorage.getItem('bga-intro') === '1';
+  seen = localStorage.getItem('bga-intro-seen') === '1' || sessionStorage.getItem('bga-intro') === '1';
 } catch (_) {}
 show(startView, false);
 if (startView === 'home' && !seen && stream && !reduceMotion) runIntro();

@@ -1,12 +1,12 @@
 // Voice explanation controls shared by both apps.
 import { lang } from './i18n.js';
-import { voiceEnabled, setVoice, replay, narrate, stopSpeak } from './sound.js';
+import { voiceEnabled, setVoice, replay, narrate, stopSpeak, soundOn, setSound } from './sound.js';
 import { icon } from './ink.js';
 import { toast } from './fx.js';
 
 const W = {
-  en: { on: 'Voice explanations on', off: 'Voice explanations off', listen: 'Listen', again: 'Listen again', noTe: 'This device has no Telugu voice, so explanations are read in English. On Android, add Telugu in Settings → Text-to-speech.' },
-  te: { on: 'వాయిస్ వివరణలు ఆన్', off: 'వాయిస్ వివరణలు ఆఫ్', listen: 'వినండి', again: 'మళ్ళీ వినండి', noTe: 'ఈ పరికరంలో తెలుగు వాయిస్ లేదు, అందుకే వివరణలు ఇంగ్లీష్‌లో వినిపిస్తాయి. Android లో సెట్టింగ్స్ → టెక్స్ట్-టు-స్పీచ్ లో తెలుగు జోడించండి.' },
+  en: { voice: 'Voice', von: 'on', voff: 'off', on: 'Voice explanations on', off: 'Voice explanations off', listen: 'Listen', again: 'Listen again', noTe: 'This device has no Telugu voice, so explanations are read in English. On Android, add Telugu in Settings → Text-to-speech.' },
+  te: { voice: 'వాయిస్', von: 'ఆన్', voff: 'ఆఫ్', on: 'వాయిస్ వివరణలు ఆన్', off: 'వాయిస్ వివరణలు ఆఫ్', listen: 'వినండి', again: 'మళ్ళీ వినండి', noTe: 'ఈ పరికరంలో తెలుగు వాయిస్ లేదు, అందుకే వివరణలు ఇంగ్లీష్‌లో వినిపిస్తాయి. Android లో సెట్టింగ్స్ → టెక్స్ట్-టు-స్పీచ్ లో తెలుగు జోడించండి.' },
 };
 export const vw = (k) => W[lang][k];
 
@@ -15,17 +15,20 @@ export function voiceToggle() {
   const b = document.createElement('button');
   b.className = 'icon-btn voice-btn';
   const paint = () => {
-    const on = voiceEnabled();
+    const on = voiceEnabled() && soundOn();
     b.classList.toggle('on', on);
-    b.innerHTML = icon('read');
+    b.innerHTML = `${icon(on ? 'speak' : 'speakoff')}<span class="vlabel">${vw('voice')} <b>${on ? vw('von') : vw('voff')}</b></span>`;
     b.title = on ? vw('on') : vw('off');
     b.setAttribute('aria-label', b.title);
     b.setAttribute('aria-pressed', String(on));
   };
   b.onclick = () => {
-    setVoice(!voiceEnabled());
+    const next = !(voiceEnabled() && soundOn());
+    setVoice(next);
+    if (next && !soundOn()) setSound(true); // turning the voice on also un-mutes the page
     paint();
-    toast(voiceEnabled() ? vw('on') : vw('off'), { ms: 1600 });
+    dispatchEvent(new CustomEvent('bio-sound-change'));
+    toast(next ? vw('on') : vw('off'), { ms: 1600 });
   };
   paint();
   b.repaint = paint;

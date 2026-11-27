@@ -5,10 +5,11 @@ import { makeT, applyI18n, toggleLang, onLang, lang } from '../shared/i18n.js';
 import { sfx, soundOn, setSound } from '../shared/sound.js';
 import { xpChip, getProgress, BADGES, showBadges } from '../shared/xp.js';
 import { toast, reduceMotion } from '../shared/fx.js';
-import { registerSW, saveOffline, isOfflineSaved, markOfflineSaved } from '../shared/pwa.js';
+import { registerSW, saveOffline, isOfflineSaved, markOfflineSaved, warmCache, prefetchModels, prefetchPage } from '../shared/pwa.js';
 import { icon, palm, bird, hut, studentShape, paperGrain, sunReveal, sunOpen } from '../shared/ink.js';
 
 registerSW();
+warmCache();
 gsap.ticker.lagSmoothing(0);
 paperGrain({ animated: true });
 
@@ -209,51 +210,15 @@ function heroEntrance() {
 
 /* =================== Two worlds artwork =================== */
 function buildWorlds() {
-  const river = 'M300 352 C254 404 336 430 284 482 C240 524 130 520 20 566';
-  $('#artBlood').innerHTML = `
-    <circle cx="372" cy="214" r="156" fill="var(--sun)"/>
-    <circle cx="372" cy="214" r="74" fill="var(--sun-deep)" opacity=".38"/>
-    <ellipse cx="318" cy="150" rx="40" ry="18" fill="#fff" opacity=".25" transform="rotate(-30 318 150)"/>
-    <path id="redRiver" d="${river}" stroke="var(--sun)" stroke-width="30" fill="none" stroke-linecap="round"/>
-    <path class="flowline" d="${river}" stroke="#fff" stroke-width="2.5" fill="none" stroke-dasharray="10 16" opacity=".8"/>
-    ${[0, 1, 2, 3, 4, 5].map((i) => `<circle r="9" fill="var(--sun)" stroke="var(--ink)" stroke-width="2"><animateMotion dur="7s" begin="${-i * 1.15}s" repeatCount="indefinite"><mpath href="#redRiver"/></animateMotion></circle>`).join('')}
-    <path d="M40 470 H250" stroke="var(--ink)" stroke-width="2"/>
-    ${palm({ x: 132, y: 470, h: 300, lean: 0.12, fronds: 10, s: 0.74 })}
-    ${[['A', 548, 92, -8], ['B', 556, 330, 6], ['AB', 210, 64, -4], ['O', 470, 420, 10]].map(([l, x, y, r]) => `<g class="stamp" transform="translate(${x} ${y}) rotate(${r})"><circle r="34" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/><text text-anchor="middle" dy="12" font-family="Fraunces Variable, serif" font-style="italic" font-size="${l.length > 1 ? 28 : 36}" fill="var(--ink)">${l}</text></g>`).join('')}`;
-
-  // body as land: tree lungs, sun heart, hill liver, lake kidneys, river vessels
-  const branch = (x, y, a, len, d) => {
-    if (!d) return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${5 + (d % 2)}" fill="var(--leaf)" opacity=".9"/>`;
-    const x2 = x + Math.cos(a) * len, y2 = y + Math.sin(a) * len;
-    return `<path d="M${x.toFixed(1)} ${y.toFixed(1)} L${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="var(--ink)" stroke-width="${d * 0.9}" stroke-linecap="round"/>` + branch(x2, y2, a - 0.45, len * 0.72, d - 1) + branch(x2, y2, a + 0.45, len * 0.72, d - 1);
+  // real renders of the 3D models (public/thumbs)
+  const art = (id, src, alt) => {
+    const box = document.getElementById(id).parentElement;
+    box.innerHTML = `<span class="world-disc" aria-hidden="true"></span><img src="${src}" alt="${alt}" width="900" height="900" decoding="async">`;
   };
-  $('#artBody').innerHTML = `
-    <circle cx="300" cy="250" r="196" fill="var(--leaf)" opacity=".08"/>
-    <path d="M40 540 H560" stroke="var(--ink)" stroke-width="2"/>
-    <circle cx="300" cy="80" r="40" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
-    <path d="M280 120 L280 135 C250 140 225 145 212 160 C200 175 196 230 190 300 C188 318 194 326 202 322 C210 318 212 300 216 250 L226 200 L232 330 C236 420 240 480 246 540 L290 540 L296 360 L304 360 L310 540 L354 540 C360 480 364 420 368 330 L374 200 L384 250 C388 300 390 318 398 322 C406 326 412 318 410 300 C404 230 400 175 388 160 C375 145 350 140 320 135 L320 120" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
-    <path d="M300 150 V186" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
-    ${branch(300, 186, Math.PI * 0.72, 26, 4)}${branch(300, 186, Math.PI * 0.28, 26, 4)}
-    <path d="M308 236 C330 300 340 420 330 530 M292 236 C270 300 262 420 270 530 M300 226 C260 210 230 230 220 300 M300 226 C340 210 370 230 380 300" stroke="var(--sun)" stroke-width="1.8" fill="none" opacity=".7"/>
-    <circle class="heartSun" cx="310" cy="228" r="15" fill="var(--sun)"/>
-    <path d="M244 290 C250 262 286 252 334 262 C316 280 284 292 244 290Z" fill="var(--turmeric)"/>
-    <ellipse cx="274" cy="312" rx="11" ry="17" fill="var(--river)"/><ellipse cx="326" cy="312" rx="11" ry="17" fill="var(--river)"/>
-    <g class="notes" font-size="22" fill="var(--ink-2)">
-      <path d="M326 226 C380 200 420 196 446 200" stroke="var(--ink-2)" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/><text class="hand" x="452" y="206" data-n="n1"></text>
-      <path d="M268 200 C220 170 170 160 140 166" stroke="var(--ink-2)" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/><text class="hand" x="134" y="160" text-anchor="end" data-n="n2"></text>
-      <path d="M250 280 C200 290 160 300 140 304" stroke="var(--ink-2)" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/><text class="hand" x="134" y="310" text-anchor="end" data-n="n3"></text>
-      <path d="M336 318 C380 340 420 350 446 352" stroke="var(--ink-2)" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/><text class="hand" x="452" y="358" data-n="n4"></text>
-    </g>`;
-  gsap.to('#artBlood .flowline', { attr: { 'stroke-dashoffset': -260 }, duration: 6, repeat: -1, ease: 'none' });
-  gsap.to('#artBody .heartSun', { attr: { r: 18 }, duration: 0.14, yoyo: true, repeat: -1, repeatDelay: 0.8, ease: 'power2.out' });
-  document.querySelectorAll('#artBlood .stamp').forEach((s, i) => gsap.to(s, { y: i % 2 ? 6 : -6, duration: 2 + i * 0.3, yoyo: true, repeat: -1, ease: 'sine.inOut' }));
+  art('artBlood', '/thumbs/cells.webp', 'Red blood cells');
+  art('artBody', '/thumbs/body.webp', 'Heart, lungs, liver and kidneys');
 }
-function paintNotes() {
-  document.querySelectorAll('#artBody [data-n]').forEach((n) => (n.textContent = t(n.dataset.n)));
-  document.querySelectorAll('#artBody .hand').forEach((n) => n.setAttribute('font-family', lang === 'te' ? 'Gurajada, serif' : 'Fraunces Variable, serif'));
-  document.querySelectorAll('#artBody .hand').forEach((n) => n.setAttribute('font-style', lang === 'te' ? 'normal' : 'italic'));
-  document.querySelectorAll('#artBody .hand').forEach((n) => n.setAttribute('font-size', lang === 'te' ? 26 : 19));
-}
+function paintNotes() {}
 
 /* =================== Expanding world panels =================== */
 const worlds = [...document.querySelectorAll('.world')];
@@ -261,7 +226,9 @@ function activate(w) {
   if (w.classList.contains('active')) return;
   worlds.forEach((x) => x.classList.toggle('active', x === w));
   sfx('tap');
-  if (w.dataset.world === 'anatomy' && !reduceMotion) gsap.fromTo('#artBody .notes > *', { opacity: 0 }, { opacity: 1, duration: 0.5, stagger: 0.06, delay: 0.4 });
+  // start fetching the chosen world before the student taps Enter
+  prefetchPage(w.dataset.world === 'anatomy' ? '/anatomy/' : '/blood/');
+  if (w.dataset.world === 'anatomy') prefetchModels();
 }
 worlds.forEach((w) => {
   w.addEventListener('click', (e) => {
@@ -281,11 +248,11 @@ document.querySelectorAll('[data-enter]').forEach((a) =>
     sfx('whoosh');
     const r = a.getBoundingClientRect();
     const color = getComputedStyle(a.closest('.world')).getPropertyValue('--c');
-    await sunReveal(r.left + r.width / 2, r.top + r.height / 2, color, 0.7);
+    sunReveal(r.left + r.width / 2, r.top + r.height / 2, color, 0.22);
     try {
       sessionStorage.setItem('bio-arrive', color.trim());
     } catch (_) {}
-    location.href = a.getAttribute('href');
+    setTimeout(() => (location.href = a.getAttribute('href')), 60);
   })
 );
 worlds[0].classList.add('active');
@@ -297,8 +264,8 @@ function showWorlds(animate) {
   $('#worlds').hidden = false;
   window.scrollTo(0, 0);
   if (animate) {
-    sunOpen('var(--sun)');
-    if (!reduceMotion) gsap.from('.world', { y: 60, rotate: (i) => (i ? 2 : -2), opacity: 0, duration: 1, stagger: 0.12, ease: 'power3.out', delay: 0.3 });
+    sunOpen('var(--sun)', 0.3);
+    if (!reduceMotion) gsap.from('.world', { y: 40, rotate: (i) => (i ? 2 : -2), opacity: 0, duration: 0.55, stagger: 0.08, ease: 'power3.out', delay: 0.15 });
   }
 }
 function showHero() {
@@ -308,11 +275,14 @@ function showHero() {
 }
 async function begin(x, y) {
   sfx('whoosh');
-  await sunReveal(x, y, 'var(--sun)', 0.8);
+  prefetchPage('/blood/');
+  prefetchPage('/anatomy/');
+  await sunReveal(x, y, 'var(--sun)', 0.2);
   history.pushState({ w: 1 }, '', '#worlds');
+  pushedWorlds = true;
   showWorlds(true);
   document.querySelectorAll('.sun-reveal').forEach((e, i, all) => i < all.length - 1 && e.remove());
-  setTimeout(() => document.querySelectorAll('.sun-reveal').forEach((e) => e.remove()), 900);
+  setTimeout(() => document.querySelectorAll('.sun-reveal').forEach((e) => e.remove()), 380);
 }
 $('#beginBtn').onclick = () => {
   const s = $('#sunDisc').getBoundingClientRect();
@@ -321,9 +291,13 @@ $('#beginBtn').onclick = () => {
 $('#heroSvg').addEventListener('click', (e) => {
   if (e.target.id === 'sunDisc') begin(e.clientX, e.clientY);
 });
+let pushedWorlds = false;
 $('#worldsBack').onclick = () => {
   sfx('tap');
-  history.back();
+  if (pushedWorlds) return history.back();
+  history.replaceState(null, '', location.pathname);
+  showHero();
+  heroEntrance();
 };
 addEventListener('popstate', () => (location.hash === '#worlds' ? showWorlds(false) : showHero()));
 

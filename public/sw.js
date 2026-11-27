@@ -1,5 +1,5 @@
 /* Bio Explorer service worker: makes the app fast on slow internet and usable offline. */
-const CACHE = 'bio-explorer-v2';
+const CACHE = 'bio-explorer-v3';
 
 self.addEventListener('install', () => self.skipWaiting());
 
@@ -12,10 +12,12 @@ self.addEventListener('activate', (e) => {
   );
 });
 
-async function precacheAll(port) {
+/** Save files listed in precache.json. shellOnly skips the big 3D models. */
+async function precacheAll(port, shellOnly = false) {
   try {
     const res = await fetch('/precache.json', { cache: 'no-store' });
-    const { urls } = await res.json();
+    let { urls } = await res.json();
+    if (shellOnly) urls = urls.filter((u) => !u.startsWith('/models/'));
     const cache = await caches.open(CACHE);
     let done = 0;
     for (const u of urls) {
@@ -36,6 +38,7 @@ async function precacheAll(port) {
 
 self.addEventListener('message', (e) => {
   if (e.data === 'precache') precacheAll(e.ports && e.ports[0]);
+  else if (e.data === 'precache-shell') e.waitUntil ? e.waitUntil(precacheAll(null, true)) : precacheAll(null, true);
 });
 
 self.addEventListener('fetch', (e) => {
@@ -45,18 +48,24 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== location.origin) return;
   if (url.pathname === '/precache.json') return;
 
-  // Pages: try the network first so updates arrive, fall back to the saved copy.
+  // Pages: open the saved copy instantly, and quietly fetch a fresh copy for next time.
   if (req.mode === 'navigate') {
+    const key = url.pathname;
     e.respondWith(
-      fetch(req)
-        .then((r) => {
-          const copy = r.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy));
-          return r;
-        })
-        .catch(() =>
-          caches.match(req, { ignoreSearch: true }).then((r) => r || caches.match('/'))
-        )
+      caches.open(CACHE).then(async (cache) => {
+        const hit = await cache.match(key, { ignoreSearch: true });
+        const fresh = fetch(req)
+          .then((r) => {
+            if (r.ok) cache.put(key, r.clone());
+            return r;
+          })
+          .catch(() => null);
+        if (hit) {
+          e.waitUntil(fresh);
+          return hit;
+        }
+        return (await fresh) || (await cache.match('/')) || Response.error();
+      })
     );
     return;
   }

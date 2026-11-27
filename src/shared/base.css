@@ -458,9 +458,24 @@ html[lang='te'] em {
 }
 
 /* ---------- Voice explanations ---------- */
+.voice-btn {
+  padding: 0 14px 0 10px;
+}
+.voice-btn .vlabel {
+  font-size: 14px;
+  white-space: nowrap;
+}
+.voice-btn .vlabel b {
+  font-weight: 700;
+}
 .voice-btn:not(.on) {
   color: var(--muted);
   border-style: dashed;
+}
+@media (max-width: 480px) {
+  .voice-btn .vlabel {
+    display: none;
+  }
 }
 .voice-btn.on {
   background: var(--paper);
@@ -496,4 +511,13 @@ html[lang='te'] em {
   margin-top: 4px;
   font-weight: 500;
   color: var(--ink-2);
+}
+
+/* Smooth cross-page fade (Chrome/Edge 126+), instead of a white flash between pages */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.25s;
 }

@@ -180,18 +180,25 @@ export function dropWipe(swap) {
   wrap.hidden = false;
   sfx('drop');
   return new Promise((res) => {
+    // swap the content on a timer, so slow phones see the new section just as fast
+    setTimeout(swap, 150);
+    // never leave the red cover on screen, even if the animation is interrupted
+    const safety = setTimeout(() => {
+      wrap.hidden = true;
+      res();
+    }, 1200);
     gsap
       .timeline({
         onComplete: () => {
+          clearTimeout(safety);
           wrap.hidden = true;
           res();
         },
       })
-      .fromTo(drop, { y: '-30vh', scaleY: 1.5, scaleX: 0.8, opacity: 1 }, { y: '42vh', scaleY: 1, scaleX: 1, duration: 0.34, ease: 'power2.in' })
+      .fromTo(drop, { y: '-30vh', scaleY: 1.5, scaleX: 0.8, opacity: 1 }, { y: '42vh', scaleY: 1, scaleX: 1, duration: 0.12, ease: 'power2.in' })
       .set(drop, { opacity: 0 })
-      .fromTo(pool, { clipPath: 'circle(0% at 50% 92%)' }, { clipPath: 'circle(150% at 50% 92%)', duration: 0.42, ease: 'power3.in' }, '-=0.02')
-      .fromTo(splashes, { y: 0, x: 0, scale: 1, opacity: 1 }, { y: () => -80 - Math.random() * 160, x: () => (Math.random() - 0.5) * 300, scale: 0.2, opacity: 0, duration: 0.6, ease: 'power3.out', stagger: 0.02 }, '<')
-      .call(swap)
-      .to(pool, { clipPath: 'circle(0% at 50% 8%)', duration: 0.5, ease: 'power3.inOut' }, '+=0.02');
+      .fromTo(pool, { clipPath: 'circle(0% at 50% 92%)' }, { clipPath: 'circle(150% at 50% 92%)', duration: 0.16, ease: 'power2.in' }, '-=0.02')
+      .fromTo(splashes, { y: 0, x: 0, scale: 1, opacity: 1 }, { y: () => -80 - Math.random() * 160, x: () => (Math.random() - 0.5) * 300, scale: 0.2, opacity: 0, duration: 0.4, ease: 'power3.out', stagger: 0.015 }, '<')
+      .to(pool, { clipPath: 'circle(0% at 50% 8%)', duration: 0.22, ease: 'power2.out' });
   });
 }

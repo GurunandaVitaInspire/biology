@@ -288,7 +288,7 @@ export async function createScene(canvas, { onProgress, onPick, onHover } = {}) 
     const target = v.target;
     camera.position.copy(target).add(v.pos.clone().sub(target).multiplyScalar(0.05));
     controls.target.copy(target);
-    await flyTo(v.pos, target, 1.2, 'power3.out');
+    await flyTo(v.pos, target, 0.8, 'power3.out');
   }
 
   /* ---------- Layers ---------- */

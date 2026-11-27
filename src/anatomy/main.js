@@ -5,16 +5,16 @@ import { makeT, applyI18n, toggleLang, onLang, lang, L, both } from '../shared/i
 import { sfx, soundOn, setSound, stopSpeak, narrate } from '../shared/sound.js';
 import { xpChip, addXP, unlock, markSeen, getProgress } from '../shared/xp.js';
 import { toast, confetti, reduceMotion } from '../shared/fx.js';
-import { registerSW } from '../shared/pwa.js';
+import { registerSW, warmCache } from '../shared/pwa.js';
 import { icon, palm, bird, hut, paperGrain, sunReveal, sunOpen } from '../shared/ink.js';
 import { UI, ORGANS, ORDER, PARTS } from './data.js';
-import { createScene } from './scene.js';
 import { openInside } from './inside/index.js';
 import { openQuiz, openPuzzle } from './games.js';
 import { buildLands } from './lands.js';
 import { voiceToggle, wireListen } from '../shared/voiceui.js';
 
 registerSW();
+warmCache();
 gsap.ticker.lagSmoothing(0);
 paperGrain();
 const t = makeT(UI);
@@ -24,6 +24,7 @@ $('#tbRight').prepend(xpChip());
 const voiceBtn = voiceToggle();
 $('#soundBtn').before(voiceBtn);
 wireListen();
+addEventListener('bio-sound-change', () => paintStatic());
 
 // arriving from the home page through a sun reveal: open the disc away
 try {
@@ -162,11 +163,11 @@ onLang(paintStatic);
 /* ---------- The four lands chooser ---------- */
 lands = buildLands($('#lands'), t, async (id, x, y) => {
   sfx('whoosh');
-  await sunReveal(x, y, ORGANS[id].color, 0.7);
+  await sunReveal(x, y, ORGANS[id].color, 0.18);
   lands.hide();
-  sunOpen(ORGANS[id].color, 0.8);
+  sunOpen(ORGANS[id].color, 0.3);
   document.querySelectorAll('.sun-reveal').forEach((e, i, all) => i < all.length - 1 && e.remove());
-  setTimeout(() => document.querySelectorAll('.sun-reveal').forEach((e) => e.remove()), 900);
+  setTimeout(() => document.querySelectorAll('.sun-reveal').forEach((e) => e.remove()), 360);
   select(id);
 });
 $('#wholeBtn').onclick = () => {
@@ -179,45 +180,62 @@ $('#landsJourney').onclick = () => {
   startJourney();
 };
 
-/* ---------- Loading ---------- */
+/* ---------- Loading: chooser first, 3D in the background ---------- */
 const ldArc = $('#ldArc'), ldPct = $('#ldPct'), ldSun = $('#ldSun');
-paintStatic();
-try {
-  scene = await createScene($('#c'), {
-    onProgress: (p) => {
-      ldArc.style.strokeDashoffset = 100 - p * 100;
-      ldPct.textContent = Math.round(p * 100);
-      ldSun.setAttribute('cy', 92 + 60 * (1 - p));
-    },
-    onPick: (id) => {
-      if (journey.on) return;
-      if (id) {
-        sfx('pop');
-        select(id);
-      }
-    },
-    onHover: (id) => document.querySelectorAll('.olabel').forEach((l) => l.classList.toggle('hot', l.dataset.o === id)),
-  });
-} catch (err) {
-  console.error(err);
-  $('.ld-t').textContent = lang === 'te' ? 'లోడ్ చేయడంలో సమస్య. పేజీని మళ్ళీ తెరవండి.' : 'Could not load. Please reload the page.';
-  throw err;
+const loaderEl = $('#loader');
+loaderEl.classList.add('done'); // only shown if someone needs the 3D before it is ready
+const waiting = [];
+/** Run fn once the 3D body is ready; shows the loader while waiting. */
+function whenReady(fn) {
+  if (scene) return fn();
+  loaderEl.classList.remove('done');
+  waiting.push(fn);
 }
-ldArc.style.strokeDashoffset = 0;
-ldPct.textContent = '100';
-$('#loader').classList.add('done');
-setTimeout(() => $('#loader').remove(), 700);
-buildLabels();
-scene.onFrame(() => {
-  placeOverlay();
-  placeSun();
-});
-updateInsets();
-if (import.meta.env.DEV) window.__anat = { scene, select, gsap, lands };
+paintStatic();
 lands.show(true);
-scene.setActive(false);
-scene.intro();
-setTimeout(() => $('#hint').classList.add('hide'), 9000);
+async function boot() {
+  try {
+    // three.js loads as its own file, after the chooser is already on screen
+    const { createScene } = await import('./scene.js');
+    scene = await createScene($('#c'), {
+      onProgress: (p) => {
+        ldArc.style.strokeDashoffset = 100 - p * 100;
+        ldPct.textContent = Math.round(p * 100);
+        ldSun.setAttribute('cy', 92 + 60 * (1 - p));
+      },
+      onPick: (id) => {
+        if (journey.on) return;
+        if (id) {
+          sfx('pop');
+          select(id);
+        }
+      },
+      onHover: (id) => document.querySelectorAll('.olabel').forEach((l) => l.classList.toggle('hot', l.dataset.o === id)),
+    });
+  } catch (err) {
+    console.error(err);
+    loaderEl.classList.remove('done');
+    $('.ld-t').textContent = lang === 'te' ? 'లోడ్ చేయడంలో సమస్య. పేజీని మళ్ళీ తెరవండి.' : 'Could not load. Please reload the page.';
+    return;
+  }
+  ldArc.style.strokeDashoffset = 0;
+  ldPct.textContent = '100';
+  loaderEl.classList.add('done');
+  buildLabels();
+  scene.onFrame(() => {
+    placeOverlay();
+    placeSun();
+  });
+  updateInsets();
+  window.__anatReady = true;
+  if (import.meta.env.DEV) window.__anat = { scene, select, gsap, lands };
+  scene.setActive($('#lands').hidden && $('#inside').hidden);
+  scene.intro();
+  setTimeout(() => $('#hint').classList.add('hide'), 9000);
+  waiting.splice(0).forEach((fn) => fn());
+}
+// let the chooser paint first, then start the heavy 3D work
+requestAnimationFrame(() => setTimeout(boot, 30));
 
 /* ---------- Labels and pins that follow the 3D organs ---------- */
 function buildLabels() {
@@ -290,6 +308,7 @@ function updateInsets() {
   else scene.setInsets(0, open ? sh.offsetHeight + dock * 0.8 : dock * 0.7);
 }
 addEventListener('resize', () => {
+  if (!scene) return;
   updateInsets();
   document.querySelectorAll('.olabel').forEach((l) => (l._w = 0));
 });
@@ -301,6 +320,7 @@ new MutationObserver(() => setTimeout(updateInsets, 30)).observe($('#sheet'), { 
 
 /* ---------- Selecting an organ ---------- */
 function select(id) {
+  if (!scene) return whenReady(() => select(id));
   stopSpeak();
   current = id;
   $('#hint').classList.add('hide');
@@ -397,6 +417,7 @@ function setChrome(hidden) {
   if (hidden) $('#sheet').classList.remove('open');
 }
 async function startJourney() {
+  if (!scene) return whenReady(startJourney);
   sfx('whoosh');
   stopSpeak();
   current = null;
@@ -473,7 +494,7 @@ $('#insideBtn').onclick = async () => {
   sfx('whoosh');
   const target = scene.labelAnchor(id);
   scene.dive(id);
-  await sunReveal(target.x, target.y, `color-mix(in srgb, ${ORGANS[id].color} 18%, var(--paper))`, 0.9);
+  await sunReveal(target.x, target.y, `color-mix(in srgb, ${ORGANS[id].color} 18%, var(--paper))`, 0.22);
   scene.setActive(false);
   const ins = $('#inside');
   ins.style.setProperty('--c', ORGANS[id].color);
@@ -493,8 +514,8 @@ $('#insideBtn').onclick = async () => {
     },
     onBeat: (bpm) => scene.setBpm(bpm),
   });
-  document.querySelectorAll('.sun-reveal').forEach((e) => gsap.to(e, { opacity: 0, duration: 0.5, onComplete: () => e.remove() }));
-  if (!reduceMotion) gsap.from('#inStage', { scale: 1.4, opacity: 0, filter: 'blur(10px)', duration: 0.9, ease: 'power3.out', clearProps: 'all' });
+  document.querySelectorAll('.sun-reveal').forEach((e) => gsap.to(e, { opacity: 0, duration: 0.2, onComplete: () => e.remove() }));
+  if (!reduceMotion) gsap.from('#inStage', { scale: 1.2, opacity: 0, duration: 0.45, ease: 'power3.out', clearProps: 'all' });
   addXP(3);
   if (markSeen('inside', id) >= 4) unlock('insider');
 };
@@ -502,14 +523,15 @@ $('#inBack').onclick = async () => {
   sfx('whoosh');
   stopSpeak();
   const id = current;
-  if (!reduceMotion) await gsap.to('#inStage', { scale: 0.5, opacity: 0, filter: 'blur(8px)', duration: 0.4, ease: 'power2.in' });
+  if (!reduceMotion) await gsap.to('#inStage', { scale: 0.7, opacity: 0, duration: 0.22, ease: 'power2.in' });
   gsap.set('#inStage', { clearProps: 'all' });
   insideHandle && insideHandle.destroy();
   insideHandle = null;
   $('#inside').hidden = true;
   scene.setActive(true);
   scene.setBpm(72);
-  await scene.surface(id);
+  document.querySelectorAll('.sun-reveal').forEach((e) => e.remove());
+  scene.surface(id);
 };
 onLang(() => insideHandle && insideHandle.relang());
 

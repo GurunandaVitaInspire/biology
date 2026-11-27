@@ -22,6 +22,8 @@ export function setSound(v) {
   try {
     localStorage.setItem(KEY, v ? 'on' : 'off');
   } catch (_) {}
+  // the speaker button is the master switch: muting also silences spoken explanations
+  if (!v) stopSpeak();
 }
 
 function tone(freq, { type = 'triangle', dur = 0.2, vol = 0.16, at = 0, slide = 0 } = {}) {
@@ -168,7 +170,7 @@ let last = null;
 export function narrate(text, l, { force = false } = {}) {
   if (!text) return false;
   last = { text, l };
-  if ((!voiceOn && !force) || !window.speechSynthesis) return false;
+  if (((!voiceOn || !on) && !force) || !window.speechSynthesis) return false;
   if (!voices.length) loadVoices();
   let say = typeof text === 'string' ? text : text[l] ?? text.en;
   let useL = l;

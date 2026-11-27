@@ -246,11 +246,33 @@ html[lang='en'] .hero-hint {
   inset: 0;
   background: color-mix(in srgb, var(--c) 7%, var(--paper));
 }
-.world-art svg {
+.world-art {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.world-disc {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  width: min(70%, 420px);
+  aspect-ratio: 1;
+  top: 8%;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--c) 20%, var(--paper));
+}
+.world-art img {
+  position: absolute;
+  top: 2%;
+  width: min(78%, 470px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 22px rgba(60, 30, 10, 0.25));
+  animation: thumbFloat 5s ease-in-out infinite;
+}
+@keyframes thumbFloat {
+  50% {
+    transform: translateY(-10px);
+  }
 }
 .world-spine {
   position: absolute;
@@ -346,6 +368,19 @@ html[lang='te'] .world-kind {
   }
   .world.active .world-art {
     bottom: 48%;
+  }
+  .world-art img {
+    width: 46%;
+    top: 4%;
+  }
+  .world.active .world-art img {
+    width: min(72%, 330px);
+  }
+  .world-disc {
+    width: 42%;
+  }
+  .world.active .world-disc {
+    width: min(66%, 300px);
   }
 }
 

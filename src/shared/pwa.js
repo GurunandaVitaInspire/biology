@@ -34,3 +34,32 @@ export const markOfflineSaved = () => {
     localStorage.setItem('bio-offline', '1');
   } catch (_) {}
 };
+
+const slowOrSaver = () => {
+  const c = navigator.connection;
+  return !!(c && (c.saveData || /2g/.test(c.effectiveType || '')));
+};
+/** When the page is idle, quietly save the app's code and styles so the next page opens instantly. */
+export function warmCache() {
+  if (!('serviceWorker' in navigator) || import.meta.env.DEV || slowOrSaver()) return;
+  const go = () =>
+    navigator.serviceWorker.ready.then((reg) => reg.active && reg.active.postMessage('precache-shell')).catch(() => {});
+  if ('requestIdleCallback' in window) addEventListener('load', () => requestIdleCallback(go, { timeout: 6000 }));
+  else addEventListener('load', () => setTimeout(go, 3000));
+}
+let modelsAsked = false;
+/** Start downloading the 3D organ models early (e.g. when the body world is chosen). */
+export function prefetchModels() {
+  if (modelsAsked || slowOrSaver()) return;
+  modelsAsked = true;
+  for (const m of ['heart', 'lung', 'liver', 'kidney']) fetch(`/models/${m}.glb`, { priority: 'low' }).catch(() => {});
+  ['/draco/draco_wasm_wrapper.js', '/draco/draco_decoder.wasm'].forEach((u) => fetch(u, { priority: 'low' }).catch(() => {}));
+}
+/** Ask the browser to fetch another page ahead of time. */
+export function prefetchPage(href) {
+  if (document.querySelector(`link[rel=prefetch][href="${href}"]`)) return;
+  const l = document.createElement('link');
+  l.rel = 'prefetch';
+  l.href = href;
+  document.head.appendChild(l);
+}
