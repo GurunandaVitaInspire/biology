@@ -1,8 +1,8 @@
 import '../shared/base.css';
 import './anatomy.css';
 import { gsap } from 'gsap';
-import { makeT, applyI18n, toggleLang, onLang, lang, L } from '../shared/i18n.js';
-import { sfx, soundOn, setSound, speak, stopSpeak } from '../shared/sound.js';
+import { makeT, applyI18n, toggleLang, onLang, lang, L, both } from '../shared/i18n.js';
+import { sfx, soundOn, setSound, stopSpeak, narrate } from '../shared/sound.js';
 import { xpChip, addXP, unlock, markSeen, getProgress } from '../shared/xp.js';
 import { toast, confetti, reduceMotion } from '../shared/fx.js';
 import { registerSW } from '../shared/pwa.js';
@@ -12,6 +12,7 @@ import { createScene } from './scene.js';
 import { openInside } from './inside/index.js';
 import { openQuiz, openPuzzle } from './games.js';
 import { buildLands } from './lands.js';
+import { voiceToggle, wireListen } from '../shared/voiceui.js';
 
 registerSW();
 gsap.ticker.lagSmoothing(0);
@@ -20,6 +21,9 @@ const t = makeT(UI);
 const $ = (s) => document.querySelector(s);
 const fillIcons = (root = document) => root.querySelectorAll('[data-ico]').forEach((el) => (el.innerHTML = icon(el.dataset.ico)));
 $('#tbRight').prepend(xpChip());
+const voiceBtn = voiceToggle();
+$('#soundBtn').before(voiceBtn);
+wireListen();
 
 // arriving from the home page through a sun reveal: open the disc away
 try {
@@ -47,16 +51,19 @@ if (!reduceMotion) {
   document.querySelectorAll('#bgLand .bgw').forEach((w, i) => gsap.to(w, { x: i % 2 ? 24 : -24, duration: 3 + i * 0.5, yoyo: true, repeat: -1, ease: 'sine.inOut' }));
 }
 const bgSun = $('#bgSun');
+const sunPos = { x: innerWidth / 2, y: innerHeight * 0.3, s: 1 };
 function placeSun() {
   if (!scene) return;
   const target = current ? scene.labelAnchor(current) : scene.project(0.1, 1.44, -0.12);
-  bgSun.style.setProperty('--sx', target.x + 'px');
-  bgSun.style.setProperty('--sy', target.y + 'px');
+  const ts = current ? 1.25 : 1;
+  sunPos.x += (target.x - sunPos.x) * 0.08;
+  sunPos.y += (target.y - sunPos.y) * 0.08;
+  sunPos.s += (ts - sunPos.s) * 0.06;
+  bgSun.style.transform = `translate3d(${sunPos.x.toFixed(1)}px, ${sunPos.y.toFixed(1)}px, 0) translate(-50%, -50%) scale(${sunPos.s.toFixed(3)})`;
 }
 function tintSun() {
   const c = current ? `color-mix(in srgb, ${ORGANS[current].color} 22%, var(--paper))` : 'var(--sun)';
   bgSun.style.setProperty('--bgc', c);
-  bgSun.style.setProperty('--ss', current ? 1.25 : 1);
   bgSun.style.setProperty('--so', current ? 1 : 0.92);
 }
 
@@ -108,6 +115,7 @@ function paintStatic() {
   $('#soundBtn').innerHTML = icon(soundOn() ? 'sound' : 'mute');
   document.title = t('title') + ' – ZPHS Gurajanapalli';
   fillIcons();
+  voiceBtn.repaint();
   buildDock();
   buildLabels();
   if (current) fillSheet(current);
@@ -207,6 +215,7 @@ scene.onFrame(() => {
 updateInsets();
 if (import.meta.env.DEV) window.__anat = { scene, select, gsap, lands };
 lands.show(true);
+scene.setActive(false);
 scene.intro();
 setTimeout(() => $('#hint').classList.add('hide'), 9000);
 
@@ -226,6 +235,7 @@ function buildLabels() {
       select(id);
     };
     box.appendChild(el);
+    el._w = el.offsetWidth;
   }
   if (current) buildPins(current);
 }
@@ -252,11 +262,11 @@ function placeOverlay() {
     const s = scene.labelAnchor(id);
     const side = innerWidth < 520 ? (id === 'kidney' ? 1 : SIDE[id]) : SIDE[id];
     const off = Math.min(innerWidth * 0.12, 90);
-    const w = el.offsetWidth;
+    const w = el._w || (el._w = el.offsetWidth);
     const x = Math.max(4, Math.min(innerWidth - w - 56, side > 0 ? s.x + off : s.x - off - w));
     const y = s.y - 16 + (id === 'kidney' ? 26 : id === 'lung' ? -30 : 0);
     el.classList.toggle('left', side < 0);
-    el.style.transform = `translate(${x}px, ${y}px)`;
+    el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
     el.classList.toggle('off', !showLabels || !s.visible);
   });
   if (current) {
@@ -264,8 +274,7 @@ function placeOverlay() {
       const pin = PINS[current][+el.dataset.i];
       const s = pin.mesh ? scene.partPoint(current, pin.mesh) : scene.organPoint(current, ...pin.at);
       if (!s) return el.classList.add('off');
-      el.style.left = s.x + 'px';
-      el.style.top = s.y + 'px';
+      el.style.transform = `translate3d(${s.x.toFixed(1)}px, ${s.y.toFixed(1)}px, 0) translate(-13px, -50%)`;
       el.classList.toggle('off', !labelsOn || !s.visible || journey.on);
     });
   }
@@ -280,7 +289,14 @@ function updateInsets() {
   if (innerWidth >= 900) scene.setInsets(open ? sh.offsetWidth + 16 : 0, dock * 0.6);
   else scene.setInsets(0, open ? sh.offsetHeight + dock * 0.8 : dock * 0.7);
 }
-addEventListener('resize', updateInsets);
+addEventListener('resize', () => {
+  updateInsets();
+  document.querySelectorAll('.olabel').forEach((l) => (l._w = 0));
+});
+// stop drawing 3D while a full-screen layer (lands chooser, inside view) covers it
+const coverWatch = new MutationObserver(() => scene && scene.setActive($('#lands').hidden && $('#inside').hidden));
+coverWatch.observe($('#lands'), { attributes: true, attributeFilter: ['hidden'] });
+coverWatch.observe($('#inside'), { attributes: true, attributeFilter: ['hidden'] });
 new MutationObserver(() => setTimeout(updateInsets, 30)).observe($('#sheet'), { attributes: true, attributeFilter: ['class'] });
 
 /* ---------- Selecting an organ ---------- */
@@ -351,8 +367,7 @@ $('#sClose').onclick = () => {
 $('#readBtn').onclick = () => {
   if (!current) return;
   const o = ORGANS[current];
-  const ok = speak(`${L(o.name)}. ${L(o.desc)} ${L(o.facts[factIdx])}`, lang);
-  if (!ok) toast(t('noVoice'), { kind: 'bad', ms: 4000 });
+  narrate(both((l) => o.name[l] + '. ' + o.desc[l] + ' ' + o.facts[factIdx][l]), lang, { force: true });
 };
 
 /* ---------- Tools ---------- */
@@ -408,7 +423,7 @@ async function nextStop() {
   journey.busy = false;
   sfx('pop');
   paintJourney();
-  speak(L(ORGANS[ORDER[journey.idx]].journey), lang);
+  narrate(ORGANS[ORDER[journey.idx]].journey, lang);
 }
 function paintJourney(moving) {
   const steps = ORDER.map((id, i) => {

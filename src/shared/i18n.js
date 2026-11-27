@@ -30,12 +30,18 @@ export const toggleLang = () => setLang(lang === 'te' ? 'en' : 'te');
 
 /** Build a translator for a dictionary of { en:{}, te:{} }. Supports {var} placeholders. */
 export function makeT(dict) {
-  return (k, vars) => {
-    let s = dict[lang]?.[k] ?? dict.en[k] ?? k;
+  const fmt = (l, k, vars) => {
+    let s = dict[l]?.[k] ?? dict.en[k] ?? k;
     if (vars) for (const v in vars) s = s.split('{' + v + '}').join(vars[v]);
     return noEmoji(s);
   };
+  const t = (k, vars) => fmt(lang, k, vars);
+  t.in = fmt; // translate into a specific language (used for spoken explanations)
+  return t;
 }
+
+/** Build { en, te } by running a text builder once per language. */
+export const both = (fn) => ({ en: noEmoji(fn('en')), te: noEmoji(fn('te')) });
 
 /** Pick the current language from a { en, te } object. */
 export const L = (o) => noEmoji(o == null ? '' : typeof o === 'string' ? o : o[lang] ?? o.en);

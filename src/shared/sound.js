@@ -130,3 +130,71 @@ export const stopSpeak = () => {
     window.speechSynthesis && window.speechSynthesis.cancel();
   } catch (_) {}
 };
+
+/* ---------------- Spoken explanations ---------------- */
+// Explanations are read aloud with the device's own voice (no downloads, works offline).
+// If the device has no Telugu voice, the English version is read instead and a one-time notice is sent.
+const VKEY = 'bio-voice';
+let voiceOn = true;
+try {
+  voiceOn = localStorage.getItem(VKEY) !== 'off';
+} catch (_) {}
+let voices = [];
+const loadVoices = () => {
+  try {
+    voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+  } catch (_) {}
+};
+if (typeof window !== 'undefined' && window.speechSynthesis) {
+  loadVoices();
+  window.speechSynthesis.addEventListener?.('voiceschanged', loadVoices);
+}
+const findVoice = (l) => {
+  const norm = (v) => v.lang.toLowerCase().replace('_', '-');
+  if (l === 'te') return voices.find((v) => norm(v).startsWith('te'));
+  return voices.find((v) => norm(v) === 'en-in') || voices.find((v) => norm(v).startsWith('en'));
+};
+export const voiceEnabled = () => voiceOn;
+export function setVoice(v) {
+  voiceOn = v;
+  try {
+    localStorage.setItem(VKEY, v ? 'on' : 'off');
+  } catch (_) {}
+  if (!v) stopSpeak();
+}
+let warnedTe = false;
+let last = null;
+/** Read an explanation aloud. text: string or { en, te }. force: play even if explanations are switched off. */
+export function narrate(text, l, { force = false } = {}) {
+  if (!text) return false;
+  last = { text, l };
+  if ((!voiceOn && !force) || !window.speechSynthesis) return false;
+  if (!voices.length) loadVoices();
+  let say = typeof text === 'string' ? text : text[l] ?? text.en;
+  let useL = l;
+  if (l === 'te' && !findVoice('te') && voices.length) {
+    if (typeof text === 'object' && text.en) {
+      say = text.en;
+      useL = 'en';
+    }
+    if (!warnedTe) {
+      warnedTe = true;
+      window.dispatchEvent(new CustomEvent('bio-no-telugu-voice'));
+    }
+  }
+  try {
+    const s = window.speechSynthesis;
+    s.cancel();
+    const u = new SpeechSynthesisUtterance(String(say).replace(/<[^>]+>/g, ' '));
+    const v = findVoice(useL);
+    if (v) u.voice = v;
+    u.lang = useL === 'te' ? 'te-IN' : 'en-IN';
+    u.rate = 0.94;
+    s.speak(u);
+    return true;
+  } catch (_) {
+    return false;
+  }
+}
+/** Replay the last explanation (used by "Listen again" buttons). */
+export const replay = () => last && narrate(last.text, last.l, { force: true });

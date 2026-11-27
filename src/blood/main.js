@@ -1,8 +1,9 @@
 import '../shared/base.css';
 import './blood.css';
 import { gsap } from 'gsap';
-import { makeT, applyI18n, toggleLang, onLang, lang, L } from '../shared/i18n.js';
-import { sfx, soundOn, setSound } from '../shared/sound.js';
+import { makeT, applyI18n, toggleLang, onLang, lang, L, both } from '../shared/i18n.js';
+import { sfx, soundOn, setSound, narrate, stopSpeak } from '../shared/sound.js';
+import { voiceToggle, wireListen, listenBtn, sayBtn } from '../shared/voiceui.js';
 import { xpChip, addXP, unlock, markSeen } from '../shared/xp.js';
 import { confetti, burst, toast, shuffle, pick, reduceMotion } from '../shared/fx.js';
 import { registerSW } from '../shared/pwa.js';
@@ -30,6 +31,9 @@ const t = makeT({ en: { ...T.en, ...EXTRA.en }, te: { ...T.te, ...EXTRA.te } });
 const $ = (s) => document.querySelector(s);
 const say = (s) => ($('#live').textContent = s);
 $('#topActions').prepend(xpChip());
+const voiceBtn = voiceToggle();
+$('#soundBtn').before(voiceBtn);
+wireListen();
 
 /* ================= Language & header ================= */
 const langHooks = [];
@@ -39,6 +43,7 @@ function applyLang() {
   document.querySelectorAll('[data-ico]').forEach((el) => (el.innerHTML = icon(el.dataset.ico)));
   document.title = t('appTitle') + ' – ZPHS Gurajanapalli';
   paintHeroTitle();
+  voiceBtn.repaint();
   langHooks.forEach((f) => f());
 }
 $('#langBtn').onclick = () => {
@@ -56,6 +61,58 @@ paintSound();
 function paintHeroTitle() {
   const h = lang === 'te' ? 'మీలోని <em>ఎర్రని నది</em>' : 'The <em>red river</em> inside you';
   $('#heroTitle').innerHTML = h.split(/(<em>.*?<\/em>)/).flatMap((p) => (p.startsWith('<em>') ? [p.replace('<em>', '<em class="w">')] : p.split(' ').filter(Boolean).map((w) => `<span class="w">${w}</span>`))).join(' ');
+}
+
+/* ================= Spoken explanations ================= */
+const tIn = (l, k, vars) => t.in(l, k, vars);
+const groupGenes = { en: { A: 'AA or AO', B: 'BB or BO', AB: 'AB', O: 'OO' }, te: { A: 'AA లేదా AO', B: 'BB లేదా BO', AB: 'AB', O: 'OO' } };
+function explainDetective(sample) {
+  return both((l) => {
+    const parts = ['A', 'B', 'D'].map((k) => {
+      const yes = k === 'D' ? rhPos(sample) : antigens(sample).includes(k);
+      if (l === 'te') {
+        if (k === 'D') return yes ? 'యాంటీ-D చుక్కలో కణాలు అతుక్కున్నాయి, కాబట్టి రక్తం Rh పాజిటివ్.' : 'యాంటీ-D చుక్కలో అతుక్కోలేదు, కాబట్టి రక్తం Rh నెగటివ్.';
+        return yes ? 'యాంటీ-' + k + ' చుక్కలో కణాలు అతుక్కున్నాయి, కాబట్టి ' + k + ' యాంటిజెన్ ఉంది.' : 'యాంటీ-' + k + ' చుక్కలో అతుక్కోలేదు, కాబట్టి ' + k + ' యాంటిజెన్ లేదు.';
+      }
+      if (k === 'D') return yes ? 'Anti-D clumped, so the blood is Rh positive.' : 'Anti-D did not clump, so the blood is Rh negative.';
+      return yes ? 'Anti-' + k + ' clumped, so the cells have the ' + k + ' antigen.' : 'Anti-' + k + ' did not clump, so there is no ' + k + ' antigen.';
+    });
+    const g = sample.replace('−', l === 'te' ? ' నెగటివ్' : ' negative').replace('+', l === 'te' ? ' పాజిటివ్' : ' positive');
+    return parts.join(' ') + (l === 'te' ? ' అందుకే ఈ రక్త వర్గం ' + g + '.' : ' That makes the blood group ' + g + '.');
+  });
+}
+function explainTransfusion(donor, patient, bad) {
+  return both((l) => {
+    if (!bad)
+      return tIn(l, 'safeMix') + ' ' + (l === 'te'
+        ? patient + ' రోగికి లేని యాంటిజెన్ ' + donor + ' దాత కణాలపై ఏదీ లేదు, అందుకే యాంటీబాడీలు దాడి చేయవు.'
+        : 'The ' + donor + ' donor cells carry no antigen that the ' + patient + ' patient lacks, so the antibodies do not attack.');
+    return bad === 'D' ? tIn(l, 'rhMix') : tIn(l, 'clumpMix', { ag: bad });
+  });
+}
+function explainPatient() {
+  const safeSet = receivesFrom(game.patient).join(', ');
+  return both((l) => {
+    let msg;
+    if (game.ok)
+      msg = tIn(l, 'safe') + ' ' + (l === 'te'
+        ? game.chosen + ' రక్తం ' + game.patient + ' రోగికి సురక్షితం, ఎందుకంటే రోగికి లేని యాంటిజెన్ దాత కణాలపై లేదు.'
+        : game.chosen + ' is safe for ' + game.patient + ', because the donor cells carry no antigen the patient lacks.');
+    else if (game.timedOut) msg = tIn(l, 'timeOut');
+    else {
+      const ag = antigens(game.chosen).find((x) => !antigens(game.patient).includes(x));
+      msg = ag ? tIn(l, 'dangerABO', { d: game.chosen, ag }) : tIn(l, 'dangerRh', { d: game.chosen });
+    }
+    return msg + ' ' + tIn(l, 'alsoSafe', { p: game.patient, list: safeSet });
+  });
+}
+function familyWhy(l, poss) {
+  return l === 'te'
+    ? 'అమ్మ ' + fam.m + ' వర్గం, ఆమె జన్యువులు ' + groupGenes.te[fam.m] + ' కావచ్చు. నాన్న ' + fam.f + ' వర్గం, ఆయన జన్యువులు ' + groupGenes.te[fam.f] + ' కావచ్చు. బిడ్డకు ఒక్కొక్కరి నుండి ఒక జన్యువు వస్తుంది, కాబట్టి రాగల వర్గాలు ' + poss.join(', ') + '.'
+    : 'Mother is group ' + fam.m + ', so her genes can be ' + groupGenes.en[fam.m] + '. Father is group ' + fam.f + ', so his genes can be ' + groupGenes.en[fam.f] + '. The baby gets one gene from each parent, so the possible groups are ' + poss.join(', ') + '.';
+}
+function explainFamily(right, poss) {
+  return both((l) => (right ? tIn(l, 'famRight') : tIn(l, 'famWrong', { x: poss.join(', ') })) + ' ' + familyWhy(l, poss));
 }
 
 /* ================= Bloodstream world ================= */
@@ -89,7 +146,7 @@ function show(v, animate = true) {
       stream.rig.lite = v !== 'home';
       gsap.to(stream.rig, { speed: v === 'home' ? 5 : 2, duration: 1 });
     }
-    lab && lab.setActive(v === 'learn');
+    lab && lab.setActive(v === 'learn' && labVisible);
     if (enterHooks[v]) enterHooks[v]();
     if (!reduceMotion) {
       const sec = $('#v-' + v);
@@ -115,6 +172,13 @@ try {
   console.warn(e);
 }
 let labType = 'A+';
+let labVisible = false;
+if ('IntersectionObserver' in window)
+  new IntersectionObserver(([e]) => {
+    labVisible = e.isIntersecting;
+    lab && lab.setActive(labVisible && current === 'learn');
+  }).observe($('#labStage'));
+else labVisible = true;
 function renderLabUI() {
   const a = abo(labType), pos = rhPos(labType);
   $('#labABO').innerHTML = ['A', 'B', 'AB', 'O'].map((g) => `<button style="--c:${gColor(g)}" aria-pressed="${g === a}" data-g="${g}">${g}</button>`).join('');
@@ -171,6 +235,8 @@ $('#mixDonors').addEventListener('click', (e) => {
     fb.className = 'feedback show ' + (bad ? 'bad' : 'good');
     sfx(bad ? 'bad' : 'good');
     say(fb.textContent);
+    fb.insertAdjacentHTML('beforeend', listenBtn());
+    narrate(explainTransfusion(donor, labType, bad), lang);
     if (!bad) burst(innerWidth / 2, innerHeight / 2, { emoji: ['💚', '✨'], n: 10 });
     if (markSeen('pours', donor + '>' + labType) === 3) unlock('bloodLab');
     addXP(2);
@@ -291,12 +357,14 @@ $('#detAnswers').addEventListener('click', (e) => {
   det.lastOk = ok;
   renderDetFeedback();
   paintDetScore();
+  narrate(both((l) => (ok ? tIn(l, 'detRight') : tIn(l, 'detWrong', { x: det.sample })) + ' ' + explainDetective(det.sample)[l]), lang);
 });
 const paintDetScore = () => ($('#detScore').textContent = det.score ? t('detScore', { s: det.score }) + (det.streak >= 2 ? ' · ' + t('streak', { n: det.streak }) : '') : '');
 function renderDetFeedback() {
   if (!det.answered) return;
   const fb = $('#detFeedback');
-  fb.textContent = det.lastOk ? t('detRight') : t('detWrong', { x: det.sample });
+  const ex = explainDetective(det.sample);
+  fb.innerHTML = '<b>' + (det.lastOk ? t('detRight') : t('detWrong', { x: det.sample })) + '</b><span class="why">' + ex[lang] + '</span>' + listenBtn();
   fb.className = 'feedback show ' + (det.lastOk ? 'good' : 'bad');
   say(fb.textContent);
 }
@@ -355,6 +423,8 @@ function wheelPick(tp) {
   don.sel = tp;
   sfx('pop');
   renderWheel();
+  const list = (don.mode === 'give' ? givesTo(tp) : receivesFrom(tp)).join(', ');
+  narrate(both((l) => tIn(l, don.mode === 'give' ? 'giveLine' : 'recvLine', { t: tp }) + ' ' + list + '. ' + tIn(l, 'goldenRule')), lang);
   markSeen('wheel', tp);
 }
 $('#wheel').addEventListener('click', (e) => {
@@ -443,7 +513,7 @@ function renderGame() {
       const ag = antigens(game.chosen).find((x) => !antigens(game.patient).includes(x));
       msg = ag ? t('dangerABO', { d: game.chosen, ag }) : t('dangerRh', { d: game.chosen });
     }
-    fb = `<div class="feedback show ${game.ok ? 'good' : 'bad'}">${msg}<div style="margin-top:6px;font-weight:600">${t('alsoSafe', { p: game.patient, list: safeSet.join(', ') })}</div></div>
+    fb = `<div class="feedback show ${game.ok ? 'good' : 'bad'}">${msg}<div style="margin-top:6px;font-weight:600">${t('alsoSafe', { p: game.patient, list: safeSet.join(', ') })}</div>${listenBtn()}</div>
       <div style="margin-top:12px"><button class="btn" id="gNext">${game.round >= ROUNDS || game.lives <= 0 ? t('finish') : t('nextPatient')}</button></div>`;
   }
   box.innerHTML = `<div class="hud"><span>${t('round')} ${game.round} / ${ROUNDS}</span><span>${t('score')}: ${game.score}</span>${game.combo > 1 ? `<span class="combo">${t('combo', { n: game.combo })}</span>` : ''}<span class="hearts" aria-label="lives ${game.lives}">${[0, 1, 2].map((i) => `<i class="${i < game.lives ? '' : 'off'}">${icon('heart')}</i>`).join('')}</span></div>
@@ -610,6 +680,7 @@ function giveBag(tp, timedOut = false) {
     sfx('bad');
   }
   renderGame();
+  narrate(explainPatient(), lang);
   const fbEl = document.querySelector('#gameBox .feedback');
   if (fbEl) say(fbEl.textContent);
   if (!game.ok) $('#patient').classList.add('shake');
@@ -690,7 +761,7 @@ function renderFamPlay() {
   <p style="font-weight:700;font-size:19px;text-align:center">${t('famQ')}</p>
   <div class="gsel" style="justify-content:center;margin-top:12px" id="famChips">${['A', 'B', 'AB', 'O'].map((g) => `<button style="--c:${gColor(g)}" aria-pressed="${fam.picked.has(g)}" data-g="${g}" ${fam.checked ? 'disabled' : ''}>${g}</button>`).join('')}</div>
   <div style="text-align:center;margin-top:14px">${fam.checked ? `<button class="btn" id="famNext">${t('nextFamily')}</button>` : `<button class="btn" id="famCheck">${t('check')}</button>`}</div>
-  <div class="feedback ${fam.checked ? 'show ' + (right ? 'good' : 'bad') : ''}" id="famFb">${fam.checked ? (right ? t('famRight') : t('famWrong', { x: poss.join(', ') })) : ''}</div>
+  <div class="feedback ${fam.checked ? 'show ' + (right ? 'good' : 'bad') : ''}" id="famFb">${fam.checked ? '<b>' + (right ? t('famRight') : t('famWrong', { x: poss.join(', ') })) + '</b><span class="why">' + familyWhy(lang, poss) + '</span>' + listenBtn() : ''}</div>
   ${fam.checked ? `<div style="text-align:center;margin-top:10px">${punnett(REP[fam.m], REP[fam.f], 'abo')}</div>${['A', 'B'].includes(fam.m) || ['A', 'B'].includes(fam.f) ? `<p class="note" style="text-align:center;max-width:60ch;margin-inline:auto">${t('famHidden')}</p>` : ''}` : ''}`;
   $('#famChips').onclick = (e) => {
     const b = e.target.closest('button');
@@ -721,6 +792,7 @@ function renderFamPlay() {
       renderFamPlay();
       flyGenes();
       say($('#famFb').textContent);
+      narrate(explainFamily(ok, poss), lang);
     };
   const nx = $('#famNext');
   if (nx)
@@ -782,6 +854,18 @@ langHooks.push(() => {
 newFamily();
 
 /* ================= Quiz ================= */
+function explainQuiz() {
+  const it = quiz.list[quiz.idx];
+  const ok = quiz.chosen === 0;
+  narrate(
+    both((l) => {
+      const ans = it.q.o[l][0];
+      const head = ok ? (l === 'te' ? 'సరైనది! ' : 'Correct! ') : l === 'te' ? 'సరైన జవాబు ' + ans + '. ' : 'The correct answer is ' + ans + '. ';
+      return head + it.q.e[l];
+    }),
+    lang
+  );
+}
 const QN = 10, QSEC = 20;
 const quiz = { stage: 'intro' };
 function startQuiz() {
@@ -808,6 +892,7 @@ function nextQ() {
       quiz.streak = 0;
       sfx('bad');
       renderQuiz();
+      explainQuiz();
     }
   }, 100);
   renderQuiz();
@@ -842,7 +927,7 @@ function renderQuiz() {
     if (done) cls = i === 0 ? 'ok' : i === quiz.chosen ? 'no' : '';
     return `<button data-i="${i}" class="${cls}" ${done ? 'disabled' : ''}>${opts[i]}</button>`;
   }).join('')}</div>
-  ${done ? `<div class="feedback show ${quiz.chosen === 0 ? 'good' : 'bad'}">${quiz.timedOut ? t('timeUp') + ' ' : ''}${L(it.q.e)}</div><div style="margin-top:12px"><button class="btn" id="qNext">${quiz.idx + 1 >= QN ? t('finish') : t('next')}</button></div>` : ''}`;
+  ${done ? `<div class="feedback show ${quiz.chosen === 0 ? 'good' : 'bad'}"><b>${quiz.timedOut ? t('timeUp') + ' ' : ''}${quiz.chosen === 0 ? (lang === 'te' ? 'సరైనది' : 'Correct') : lang === 'te' ? 'సరైన జవాబు' : 'Correct answer'}: ${opts[0]}</b><span class="why">${L(it.q.e)}</span>${listenBtn()}</div><div style="margin-top:12px"><button class="btn" id="qNext">${quiz.idx + 1 >= QN ? t('finish') : t('next')}</button></div>` : ''}`;
   if (!done && !reduceMotion) gsap.from('#qOpts button', { y: 18, opacity: 0, stagger: 0.06, duration: 0.35, ease: 'power3.out' });
   $('#qOpts').onclick = (e) => {
     const b = e.target.closest('button');
@@ -864,6 +949,7 @@ function renderQuiz() {
     }
     renderQuiz();
     say(document.querySelector('#quizBox .feedback').textContent);
+    explainQuiz();
   };
   const nx = $('#qNext');
   if (nx)
@@ -922,6 +1008,24 @@ function growIndia() {
 enterHooks.india = growIndia;
 langHooks.push(renderIndia);
 renderIndia();
+
+/* ================= How-to-play narration on every section ================= */
+const HOWTO_KEYS = { learn: ['labTitle', 'labHint'], donate: ['donTitle', 'donDesc'], game: ['gameTitle', 'gameDesc'], family: ['famTitle', 'famDesc'], quiz: ['quizTitle', 'quizDesc'], india: ['indTitle', 'indInsight'] };
+const HOWTO_EXTRA = {
+  learn: { en: 'Below the cell, try the transfusion test: pour a donor into the patient and see whether the antibodies clump the cells. Then play the typing detective.', te: 'కణం కింద రక్తమార్పిడి పరీక్ష ప్రయత్నించండి: దాత రక్తాన్ని రోగిలో పోసి, యాంటీబాడీలు కణాలను అతికిస్తాయో చూడండి. తర్వాత రక్త పరీక్ష డిటెక్టివ్ ఆడండి.' },
+  game: { en: 'You have three lives. A safe bag saves the patient. After each patient I will explain why the bag was safe or dangerous.', te: 'మీకు మూడు ప్రాణాలు ఉన్నాయి. సురక్షితమైన సంచి రోగిని కాపాడుతుంది. ప్రతి రోగి తర్వాత ఆ సంచి ఎందుకు సురక్షితమో లేదా ప్రమాదకరమో వివరిస్తాను.' },
+  family: { en: 'Pick every group the baby could have, then check. I will explain which genes each parent can pass on.', te: 'బిడ్డకు రాగల అన్ని వర్గాలను ఎంచుకుని, జవాబు చూడండి. ప్రతి తల్లిదండ్రి ఏ జన్యువులు ఇవ్వగలరో వివరిస్తాను.' },
+  quiz: { en: 'After every answer I will tell you the correct answer and why it is correct.', te: 'ప్రతి జవాబు తర్వాత సరైన జవాబు ఏమిటో, అది ఎందుకు సరైనదో చెబుతాను.' },
+};
+document.querySelectorAll('.view').forEach((sec) => {
+  const v = sec.id.slice(2);
+  const keys = HOWTO_KEYS[v];
+  const head = sec.querySelector('.view-head');
+  if (!keys || !head) return;
+  head.appendChild(sayBtn(both((l) => tIn(l, keys[0]) + '. ' + tIn(l, keys[1]) + (HOWTO_EXTRA[v] ? ' ' + HOWTO_EXTRA[v][l] : ''))));
+});
+langHooks.push(() => document.querySelectorAll('.view-head .listen-btn span').forEach((s) => (s.textContent = lang === 'te' ? 'వినండి' : 'Listen')));
+addEventListener('hashchange', stopSpeak);
 
 /* ================= Home entrance & intro ================= */
 function heroIn() {

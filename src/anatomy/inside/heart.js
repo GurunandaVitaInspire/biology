@@ -1,7 +1,7 @@
 // Inside the heart: a living cut-away with four chambers, valves and blood flow.
 import { svg, el, loop, flow, label, seg } from './kit.js';
-import { L } from '../../shared/i18n.js';
-import { sfx, soundOn } from '../../shared/sound.js';
+import { L, lang } from '../../shared/i18n.js';
+import { sfx, soundOn, narrate } from '../../shared/sound.js';
 
 const STORY = [
   { p: 'vc', en: 'Used blood from the body comes back through the two vena cavas.', te: 'శరీరం నుండి వాడిన రక్తం రెండు మహాసిరల ద్వారా తిరిగి వస్తుంది.' },
@@ -150,6 +150,7 @@ export default function mountHeart(stage, kit, ctx) {
     const s = STORY[story];
     kit.show(s.p, { silent: true });
     kit.paintCard(`<b>${ctx.t('steps', { n: story + 1, t: STORY.length })} · ${kit.name(s.p)}</b><p>${L(s)}</p>`);
+    narrate({ en: s.en, te: s.te }, lang);
   }
   function stopStory() {
     clearInterval(storyTimer);

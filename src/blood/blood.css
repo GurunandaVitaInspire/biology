@@ -37,9 +37,7 @@ body:not(.on-home) .bga-dim {
   top: 0;
   z-index: 50;
   padding-top: var(--safe-t);
-  background: rgba(250, 246, 236, 0.92);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: var(--paper);
   border-bottom: 1.5px solid var(--ink);
 }
 .top-row {

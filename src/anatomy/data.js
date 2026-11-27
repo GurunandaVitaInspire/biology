@@ -326,3 +326,40 @@ export const QUIZ = [
   { o: 'kidney', en: ['Which kidney sits a little lower?', ['Right kidney', 'Left kidney', 'Both are same', 'There is only one']], te: ['ఏ మూత్రపిండం కొంచెం కిందగా ఉంటుంది?', ['కుడి మూత్రపిండం', 'ఎడమ మూత్రపిండం', 'రెండూ ఒకే ఎత్తులో', 'ఒకటే ఉంటుంది']] },
   { o: 'kidney', en: ['How many kidneys does a person usually have?', ['2', '1', '3', '4']], te: ['సాధారణంగా మనిషికి ఎన్ని మూత్రపిండాలు ఉంటాయి?', ['2', '1', '3', '4']] },
 ];
+
+// Why the right answer is right, in the same order as QUIZ (read aloud after each answer).
+export const QUIZ_WHY = [
+  { en: 'The heart is a muscle that squeezes about 72 times a minute and pushes blood through the blood vessels.', te: 'గుండె ఒక కండరం. ఇది నిమిషానికి సుమారు 72 సార్లు సంకోచించి రక్తనాళాల ద్వారా రక్తాన్ని నెడుతుంది.' },
+  { en: 'Two atria on top collect blood and two ventricles below pump it out, so the heart has four chambers.', te: 'పైన రెండు కర్ణికలు రక్తాన్ని సేకరిస్తాయి, కింద రెండు జఠరికలు బయటకు పంపుతాయి. అందుకే గుండెలో నాలుగు గదులు.' },
+  { en: 'The left ventricle must push blood to the whole body, so it needs the strongest and thickest muscle wall.', te: 'ఎడమ జఠరిక శరీరమంతటికీ రక్తాన్ని నెట్టాలి, అందుకే దానికి అత్యంత బలమైన, మందమైన కండరపు గోడ ఉంటుంది.' },
+  { en: 'The aorta is the biggest artery. It leaves the left ventricle and branches out to every part of the body.', te: 'మహాధమని అతి పెద్ద ధమని. ఇది ఎడమ జఠరిక నుండి బయలుదేరి శరీరంలోని ప్రతి భాగానికి శాఖలుగా వెళ్తుంది.' },
+  { en: 'When the valves snap shut to stop blood flowing backwards, they make the lub and the dub sounds.', te: 'రక్తం వెనక్కి రాకుండా కవాటాలు గట్టిగా మూసుకున్నప్పుడు లబ్, డబ్ శబ్దాలు వస్తాయి.' },
+  { en: 'Alveoli are tiny air sacs at the ends of the smallest air tubes, shaped like bunches of grapes.', te: 'వాయుకోశాలు అతి చిన్న గాలి గొట్టాల చివర ద్రాక్ష గుత్తుల్లా ఉండే చిన్న గాలి సంచులు.' },
+  { en: 'We breathe in oxygen. In the alveoli it passes into the blood, while carbon dioxide passes out to be breathed away.', te: 'మనం ఆక్సిజన్ పీలుస్తాం. వాయుకోశాలలో అది రక్తంలోకి చేరుతుంది, కార్బన్ డయాక్సైడ్ బయటకు వచ్చి శ్వాసతో వెళ్ళిపోతుంది.' },
+  { en: 'The diaphragm moves down to pull air into the lungs, and moves up to push air out.', te: 'విభాజక పటలం కిందికి కదిలి గాలిని ఊపిరితిత్తుల్లోకి లాగుతుంది, పైకి కదిలి గాలిని బయటకు నెడుతుంది.' },
+  { en: 'The heart sits slightly to the left, so the left lung has a dent for it and only two lobes.', te: 'గుండె కొంచెం ఎడమవైపు ఉంటుంది, అందుకే ఎడమ ఊపిరితిత్తిలో దాని కోసం ఒక గుంట ఉంటుంది, రెండు భాగాలే ఉంటాయి.' },
+  { en: 'The trachea carries air, so it is called the windpipe. Rings of cartilage keep it open.', te: 'వాయునాళం గాలిని తీసుకువెళ్తుంది, అందుకే దాన్ని గాలి గొట్టం అంటారు. మృదులాస్థి ఉంగరాలు దాన్ని తెరిచి ఉంచుతాయి.' },
+  { en: 'The liver weighs about one and a half kilograms, more than any other organ inside the body.', te: 'కాలేయం సుమారు ఒకటిన్నర కిలోల బరువు ఉంటుంది, శరీరం లోపలి మరే అవయవం కంటే ఎక్కువ.' },
+  { en: 'Liver cells make bile, which breaks fat into tiny drops so that it can be digested.', te: 'కాలేయ కణాలు పైత్యరసం తయారు చేస్తాయి. అది కొవ్వును చిన్న చుక్కలుగా విడగొట్టి జీర్ణం అయ్యేలా చేస్తుంది.' },
+  { en: 'The gallbladder is a small bag under the liver. It stores bile until we eat.', te: 'పిత్తాశయం కాలేయం కింద ఉండే చిన్న సంచి. మనం తినే వరకు అది పైత్యరసాన్ని నిల్వ చేస్తుంది.' },
+  { en: 'Liver cells can divide and replace lost parts, so the liver can grow back.', te: 'కాలేయ కణాలు విభజించబడి పోయిన భాగాన్ని భర్తీ చేయగలవు, అందుకే కాలేయం తిరిగి పెరుగుతుంది.' },
+  { en: 'Extra glucose is joined into long chains called glycogen and stored in the liver for later energy.', te: 'అదనపు గ్లూకోజ్ గ్లైకోజెన్ అనే పొడవైన గొలుసులుగా కలిసి, తర్వాత శక్తి కోసం కాలేయంలో నిల్వ ఉంటుంది.' },
+  { en: 'Kidneys filter waste and extra water out of the blood and send it out as urine.', te: 'మూత్రపిండాలు రక్తం నుండి వ్యర్థాలను, అదనపు నీటిని వడపోసి మూత్రంగా బయటకు పంపుతాయి.' },
+  { en: 'Each kidney has about ten lakh nephrons, and each nephron is one tiny filter.', te: 'ఒక్కో మూత్రపిండంలో సుమారు పది లక్షల నెఫ్రాన్లు ఉంటాయి. ఒక్కో నెఫ్రాన్ ఒక చిన్న జల్లెడ.' },
+  { en: 'Each kidney has a thin tube called the ureter that carries urine down to the bladder.', te: 'ఒక్కో మూత్రపిండానికి మూత్రనాళం అనే సన్నని గొట్టం ఉంటుంది. అది మూత్రాన్ని మూత్రాశయానికి తీసుకువెళ్తుంది.' },
+  { en: 'The big liver sits above the right kidney and pushes it a little lower than the left one.', te: 'పెద్ద కాలేయం కుడి మూత్రపిండం పైన ఉండి, దాన్ని ఎడమ దానికంటే కొంచెం కిందికి నెడుతుంది.' },
+  { en: 'Most people have two kidneys, one on each side of the backbone.', te: 'చాలా మందికి వెన్నెముకకు ఇరువైపులా ఒక్కొక్కటి చొప్పున రెండు మూత్రపిండాలు ఉంటాయి.' },
+];
+QUIZ.forEach((q, i) => (q.why = QUIZ_WHY[i]));
+
+// Where each organ lives (spoken in the organ puzzle).
+export const PLACE = {
+  heart: { en: 'Right! The heart sits in the middle of the chest, tilted a little to the left, between the two lungs.', te: 'సరైనది! గుండె ఛాతీ మధ్యలో, రెండు ఊపిరితిత్తుల మధ్య, కొంచెం ఎడమవైపుకు వంగి ఉంటుంది.' },
+  lung: { en: 'Right! The two lungs fill most of the chest, safe inside the rib cage.', te: 'సరైనది! రెండు ఊపిరితిత్తులు పక్కటెముకల లోపల సురక్షితంగా ఛాతీలో ఎక్కువ భాగాన్ని నింపుతాయి.' },
+  liver: { en: 'Right! The liver is on the upper right side of the belly, just under the diaphragm.', te: 'సరైనది! కాలేయం పొట్ట కుడివైపు పైభాగంలో, విభాజక పటలం కింద ఉంటుంది.' },
+  kidney: { en: 'Right! The kidneys are at the back of the belly, one on each side of the backbone.', te: 'సరైనది! మూత్రపిండాలు పొట్ట వెనుక భాగంలో, వెన్నెముకకు ఇరువైపులా ఉంటాయి.' },
+};
+export const HOWTO = {
+  quiz: { en: 'Body quiz. You get ten questions and twenty seconds for each one. Tap the answer you think is right. After every answer, I will tell you the correct answer and explain why.', te: 'శరీర క్విజ్. మీకు పది ప్రశ్నలు, ఒక్కోదానికి ఇరవై సెకన్లు. సరైనదని మీరు అనుకునే జవాబును నొక్కండి. ప్రతి జవాబు తర్వాత సరైన జవాబు ఏమిటో, ఎందుకో నేను చెబుతాను.' },
+  puzzle: { en: 'Organ puzzle. Drag each organ into its correct place in the body, or tap an organ and then tap its place. When you get one right, I will tell you where that organ lives.', te: 'అవయవాల పజిల్. ప్రతి అవయవాన్ని శరీరంలో దాని సరైన స్థానానికి లాగండి, లేదా అవయవాన్ని నొక్కి తర్వాత స్థానాన్ని నొక్కండి. సరిగ్గా పెడితే, ఆ అవయవం ఎక్కడ ఉంటుందో చెబుతాను.' },
+};

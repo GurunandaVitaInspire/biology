@@ -79,7 +79,7 @@ function buildHero() {
   <defs>
     <clipPath id="studentClip">${studentShape('#000')}</clipPath>
     <clipPath id="aboveWater"><rect x="0" y="0" width="760" height="572"/></clipPath>
-    <linearGradient id="landFade" x1="0" y1="0" x2="0" y2="1"><stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset=".64" stop-color="#fff"/></linearGradient>
+    <linearGradient id="landFade" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset=".78" stop-color="#fff"/></linearGradient>
     <mask id="landMask"><rect x="0" y="110" width="440" height="410" fill="url(#landFade)"/></mask>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#faf6ec"/><stop offset="1" stop-color="#f7c9ae"/></linearGradient>
   </defs>
@@ -93,12 +93,12 @@ function buildHero() {
     ${studentShape('var(--ink)')}
     <g clip-path="url(#studentClip)" mask="url(#landMask)">
       <rect x="0" y="110" width="440" height="410" fill="url(#sky)"/>
-      <circle cx="250" cy="392" r="44" fill="var(--sun)"/>
-      <path d="M0 444 C60 414 120 424 170 442 C230 412 300 404 360 432 C400 422 430 432 440 440 V520 H0Z" fill="#2f4a36"/>
-      <path d="M0 474 C80 454 160 468 240 482 C300 472 380 458 440 472 V520 H0Z" fill="var(--ink)"/>
-      <path d="M96 520 C150 500 196 496 220 484 C246 472 292 470 304 478" stroke="var(--sun)" stroke-width="5" fill="none" stroke-linecap="round"/>
-      ${palm({ x: 318, y: 474, h: 108, lean: 0.12, fronds: 9, s: 0.34 })}${palm({ x: 352, y: 478, h: 82, lean: -0.1, fronds: 8, s: 0.28 })}
-      ${bird(196, 352, 0.45)}${bird(222, 336, 0.35)}
+      <circle cx="236" cy="440" r="40" fill="var(--sun)"/>
+      <path d="M0 474 C60 446 120 456 170 470 C230 444 300 438 360 462 C400 454 430 462 440 468 V520 H0Z" fill="#2f4a36"/>
+      <path d="M0 494 C80 478 160 488 240 498 C300 492 380 482 440 492 V520 H0Z" fill="var(--ink)"/>
+      <path d="M96 520 C150 508 196 504 220 496 C246 488 292 486 304 492" stroke="var(--sun)" stroke-width="5" fill="none" stroke-linecap="round"/>
+      ${palm({ x: 318, y: 492, h: 92, lean: 0.12, fronds: 9, s: 0.3 })}${palm({ x: 350, y: 496, h: 70, lean: -0.1, fronds: 8, s: 0.25 })}
+      ${bird(190, 412, 0.4)}${bird(214, 398, 0.3)}
     </g>
   </g>
   <g id="dust"></g>
@@ -150,8 +150,8 @@ function animateHero() {
   const N = reduceMotion ? 0 : 34;
   const P = [];
   const spawn = (p, fresh) => {
-    p.x = 235 + Math.random() * 70;
-    p.y = 190 + Math.random() * 190;
+    p.x = 150 + Math.random() * 60;
+    p.y = 170 + Math.random() * 170;
     p.vx = -18 - Math.random() * 40;
     p.vy = -8 - Math.random() * 22;
     p.r = Math.random() * 360;
@@ -170,6 +170,11 @@ function animateHero() {
   }
   let last = performance.now();
   const tick = (now) => {
+    if ($('#hero').hidden || document.hidden) {
+      last = now;
+      dustRun = requestAnimationFrame(tick);
+      return;
+    }
     const dt = Math.min((now - last) / 1000, 0.05);
     last = now;
     for (const p of P) {
@@ -288,6 +293,7 @@ worlds[0].classList.add('active');
 /* =================== Stage switching =================== */
 function showWorlds(animate) {
   $('#hero').hidden = true;
+  gsap.getTweensOf('#heroSvg *').forEach((tw) => tw.pause());
   $('#worlds').hidden = false;
   window.scrollTo(0, 0);
   if (animate) {
@@ -298,6 +304,7 @@ function showWorlds(animate) {
 function showHero() {
   $('#worlds').hidden = true;
   $('#hero').hidden = false;
+  gsap.getTweensOf('#heroSvg *').forEach((tw) => tw.resume());
 }
 async function begin(x, y) {
   sfx('whoosh');

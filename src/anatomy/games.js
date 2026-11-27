@@ -1,10 +1,11 @@
 // Anatomy quiz (timed, with streaks) and the organ puzzle (drag organs into the body).
 import { gsap } from 'gsap';
-import { lang } from '../shared/i18n.js';
-import { sfx } from '../shared/sound.js';
+import { lang, both } from '../shared/i18n.js';
+import { sfx, narrate, stopSpeak } from '../shared/sound.js';
+import { listenBtn, sayBtn } from '../shared/voiceui.js';
 import { confetti, burst, shuffle, reduceMotion } from '../shared/fx.js';
 import { addXP, unlock } from '../shared/xp.js';
-import { QUIZ, ORGANS } from './data.js';
+import { QUIZ, ORGANS, PLACE, HOWTO } from './data.js';
 import { icon } from '../shared/ink.js';
 
 const QN = 10;
@@ -49,13 +50,28 @@ export function openQuiz(box, t) {
         st.streak = 0;
         sfx('bad');
         render();
+        explain();
       }
     }, 100);
     render();
   }
+  // Say whether the answer was right, what the right answer is, and why.
+  function explain() {
+    const it = st.list[st.idx];
+    const ok = st.chosen === 0;
+    narrate(
+      both((l) => {
+        const ans = it.q[l][1][0];
+        const head = ok ? (l === 'te' ? 'సరైనది! ' : 'Correct! ') : l === 'te' ? `సరైన జవాబు ${ans}. ` : `The correct answer is ${ans}. `;
+        return head + it.q.why[l];
+      }),
+      lang
+    );
+  }
   function render() {
     if (st.stage === 'intro') {
-      box.innerHTML = `<div class="g-center"><div class="g-big">${icon('quiz')}</div><h3>${t('qTitle')}</h3><p class="muted" style="margin:6px 0 16px">${t('qDesc')}</p><button class="btn" id="gStart">${t('qStart')}</button></div>`;
+      box.innerHTML = `<div class="g-center"><div class="g-big">${icon('quiz')}</div><h3>${t('qTitle')}</h3><p class="muted" style="margin:6px 0 16px">${t('qDesc')}</p><button class="btn" id="gStart">${t('qStart')}</button><div id="gHow"></div></div>`;
+      box.querySelector('#gHow').appendChild(sayBtn(HOWTO.quiz));
       box.querySelector('#gStart').onclick = () => {
         sfx('tap');
         start();
@@ -92,7 +108,7 @@ export function openQuiz(box, t) {
           return `<button data-i="${i}" class="${cls}" ${done ? 'disabled' : ''}>${opts[i]}</button>`;
         })
         .join('')}</div>
-      ${done ? `<div class="g-fb ${ok ? 'good' : 'bad'}">${st.timedOut ? t('timeUp') + ' ' : ''}${opts[0]}</div>
+      ${done ? `<div class="g-fb ${ok ? 'good' : 'bad'}"><b>${st.timedOut ? t('timeUp') + ' ' : ''}${ok ? (lang === 'te' ? 'సరైనది' : 'Correct') : (lang === 'te' ? 'సరైన జవాబు' : 'Correct answer')}: ${opts[0]}</b><span class="why">${it.q.why[lang]}</span>${listenBtn()}</div>
       <div style="margin-top:12px;text-align:right"><button class="btn" id="gNext">${st.idx + 1 >= QN ? t('finish') : t('next')}</button></div>` : ''}`;
     if (!done && !reduceMotion) gsap.from(box.querySelectorAll('.g-opts button'), { y: 16, opacity: 0, stagger: 0.06, duration: 0.35, ease: 'power3.out' });
     box.querySelector('.g-opts').onclick = (e) => {
@@ -117,6 +133,7 @@ export function openQuiz(box, t) {
         if (!reduceMotion) gsap.fromTo(b, { x: -8 }, { x: 0, duration: 0.4, ease: 'elastic.out(1,.3)' });
       }
       render();
+      explain();
     };
     const nx = box.querySelector('#gNext');
     if (nx)
@@ -135,7 +152,10 @@ export function openQuiz(box, t) {
   }
   render();
   return {
-    destroy: () => clearInterval(tick),
+    destroy: () => {
+      clearInterval(tick);
+      stopSpeak();
+    },
     relang: render,
   };
 }
@@ -175,7 +195,7 @@ export function openPuzzle(box, t) {
   }
   function render() {
     const order = shuffle(Object.keys(SLOTS));
-    box.innerHTML = `<h3>${t('pzTitle')}</h3><p class="muted" style="margin:4px 0 8px;font-size:15px">${t('pzDesc')}</p>
+    box.innerHTML = `<h3>${t('pzTitle')}</h3><p class="muted" style="margin:4px 0 8px;font-size:15px">${t('pzDesc')} <span id="pzHow"></span></p>
       <div class="g-hud"><span>${icon('timer')} <b id="pzTime">0s</b></span><span>${icon('check')} <b id="pzDone">${placed.size}</b>/4</span><span>${icon('close')} <b id="pzMiss">${mistakes}</b></span></div>
       <div class="pz-wrap">
         <svg class="pz-body" viewBox="0 0 300 560" id="pzBody">
@@ -190,6 +210,7 @@ export function openPuzzle(box, t) {
           .map((k) => `<button class="pz-piece ${placed.has(k) ? 'placed' : ''} ${sel === k ? 'sel' : ''}" data-k="${k}" aria-label="${ORGANS[k].name[lang]}">${ICONS[k]}</button>`)
           .join('')}</div>
       </div>`;
+    box.querySelector('#pzHow').appendChild(sayBtn(HOWTO.puzzle));
     wire();
   }
   const placedIcon = (k) => {
@@ -219,6 +240,7 @@ export function openPuzzle(box, t) {
     if (piece === slot) {
       placed.add(piece);
       sfx('good');
+      narrate(PLACE[piece], lang);
       burst(x, y, { emoji: ['✨', '⭐', ORGANS[piece].icon], n: 12 });
       addXP(3);
       sel = null;
@@ -227,6 +249,7 @@ export function openPuzzle(box, t) {
     } else {
       mistakes++;
       sfx('bad');
+      narrate(both((l) => (l === 'te' ? `అక్కడ కాదు. ${ORGANS[piece].name.te} ఇంకో చోట ఉంటుంది. మళ్ళీ ప్రయత్నించండి.` : `Not there. The ${ORGANS[piece].name.en.toLowerCase()} lives somewhere else. Try again.`)), lang);
       const el = box.querySelector(`[data-slot="${slot}"]`);
       if (el && !reduceMotion) gsap.fromTo(el, { x: -6 }, { x: 0, duration: 0.45, ease: 'elastic.out(1,.3)' });
       box.querySelector('#pzMiss').textContent = mistakes;
@@ -237,6 +260,7 @@ export function openPuzzle(box, t) {
     const secs = Math.round((performance.now() - t0) / 1000);
     const stars = mistakes === 0 && secs < 30 ? 3 : mistakes <= 2 ? 2 : 1;
     confetti();
+    narrate(both((l) => t.in(l, 'pzDone', { s: secs })), lang);
     addXP(10 + stars * 5);
     unlock('puzzle');
     const msg = document.createElement('div');
@@ -294,7 +318,10 @@ export function openPuzzle(box, t) {
   }
   start();
   return {
-    destroy: () => clearInterval(timer),
+    destroy: () => {
+      clearInterval(timer);
+      stopSpeak();
+    },
     relang: render,
   };
 }
