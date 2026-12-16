@@ -93,10 +93,11 @@ function explainTransfusion(donor, patient, bad) {
         ? patient + ' రోగికి లేని యాంటిజెన్ ' + donor + ' దాత కణాలపై ఏదీ లేదు, అందుకే యాంటీబాడీలు దాడి చేయవు.'
         : 'The ' + donor + ' donor cells carry no antigen that the ' + patient + ' patient lacks, so the antibodies do not attack.');
     return bad === 'D' ? tIn(l, 'rhMix') : tIn(l, 'clumpMix', { ag: bad });
-  });
+  }, ['mix.' + (bad || 'safe')]);
 }
 function explainPatient() {
   const safeSet = receivesFrom(game.patient).join(', ');
+  const why = game.ok ? 'safe' : game.timedOut ? 'timeout' : 'danger' + badAntigen(game.chosen, game.patient);
   return both((l) => {
     let msg;
     if (game.ok)
@@ -109,7 +110,7 @@ function explainPatient() {
       msg = ag ? tIn(l, 'dangerABO', { d: game.chosen, ag }) : tIn(l, 'dangerRh', { d: game.chosen });
     }
     return msg + ' ' + tIn(l, 'alsoSafe', { p: game.patient, list: safeSet });
-  });
+  }, ['game.' + why, 'safe.' + game.patient]);
 }
 function familyWhy(l, poss) {
   return l === 'te'
@@ -117,7 +118,7 @@ function familyWhy(l, poss) {
     : 'Mother is group ' + fam.m + ', so her genes can be ' + groupGenes.en[fam.m] + '. Father is group ' + fam.f + ', so his genes can be ' + groupGenes.en[fam.f] + '. The baby gets one gene from each parent, so the possible groups are ' + poss.join(', ') + '.';
 }
 function explainFamily(right, poss) {
-  return both((l) => (right ? tIn(l, 'famRight') : tIn(l, 'famWrong', { x: poss.join(', ') })) + ' ' + familyWhy(l, poss));
+  return both((l) => (right ? tIn(l, 'famRight') : tIn(l, 'famWrong', { x: poss.join(', ') })) + ' ' + familyWhy(l, poss), [right ? 'fam.right' : 'fam.wrong', `fam.${fam.m}.${fam.f}`]);
 }
 
 /* ================= Bloodstream world ================= */
@@ -367,7 +368,7 @@ $('#detAnswers').addEventListener('click', (e) => {
   det.lastOk = ok;
   renderDetFeedback();
   paintDetScore();
-  narrate(both((l) => (ok ? tIn(l, 'detRight') : tIn(l, 'detWrong', { x: det.sample })) + ' ' + explainDetective(det.sample)[l]), lang);
+  narrate(both((l) => (ok ? tIn(l, 'detRight') : tIn(l, 'detWrong', { x: det.sample })) + ' ' + explainDetective(det.sample)[l], [ok ? 'det.right' : 'det.wrong', 'det.' + det.sample]), lang);
 });
 const paintDetScore = () => ($('#detScore').textContent = det.score ? t('detScore', { s: det.score }) + (det.streak >= 2 ? ' · ' + t('streak', { n: det.streak }) : '') : '');
 function renderDetFeedback() {
@@ -434,7 +435,7 @@ function wheelPick(tp) {
   sfx('pop');
   renderWheel();
   const list = (don.mode === 'give' ? givesTo(tp) : receivesFrom(tp)).join(', ');
-  narrate(both((l) => tIn(l, don.mode === 'give' ? 'giveLine' : 'recvLine', { t: tp }) + ' ' + list + '. ' + tIn(l, 'goldenRule')), lang);
+  narrate(both((l) => tIn(l, don.mode === 'give' ? 'giveLine' : 'recvLine', { t: tp }) + ' ' + list + '. ' + tIn(l, 'goldenRule'), [(don.mode === 'give' ? 'give.' : 'recv.') + tp, 'golden']), lang);
   markSeen('wheel', tp);
 }
 $('#wheel').addEventListener('click', (e) => {
@@ -872,7 +873,7 @@ function explainQuiz() {
       const ans = it.q.o[l][0];
       const head = ok ? (l === 'te' ? 'సరైనది! ' : 'Correct! ') : l === 'te' ? 'సరైన జవాబు ' + ans + '. ' : 'The correct answer is ' + ans + '. ';
       return head + it.q.e[l];
-    }),
+    }, [ok ? 'common.correct' : 'rq.ans.' + QUIZ.indexOf(it.q), 'rq.why.' + QUIZ.indexOf(it.q)]),
     lang
   );
 }
@@ -1032,7 +1033,7 @@ document.querySelectorAll('.view').forEach((sec) => {
   const keys = HOWTO_KEYS[v];
   const head = sec.querySelector('.view-head');
   if (!keys || !head) return;
-  head.appendChild(sayBtn(both((l) => tIn(l, keys[0]) + '. ' + tIn(l, keys[1]) + (HOWTO_EXTRA[v] ? ' ' + HOWTO_EXTRA[v][l] : ''))));
+  head.appendChild(sayBtn(both((l) => tIn(l, keys[0]) + '. ' + tIn(l, keys[1]) + (HOWTO_EXTRA[v] ? ' ' + HOWTO_EXTRA[v][l] : ''), ['howto.' + (v === 'quiz' ? 'bloodquiz' : v)])));
 });
 langHooks.push(() => document.querySelectorAll('.view-head .listen-btn span').forEach((s) => (s.textContent = lang === 'te' ? 'వినండి' : 'Listen')));
 addEventListener('hashchange', stopSpeak);

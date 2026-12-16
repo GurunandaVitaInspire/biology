@@ -1,0 +1,1812 @@
+[
+ {
+  "part": "01",
+  "title": "The four organs (Read aloud button)",
+  "lines": [
+   {
+    "n": "001",
+    "key": "organ.heart",
+    "te": "గుండె, అంటే heart. ఇది మీ పిడికిలి అంత పరిమాణంలో ఉండే ఒక కండరం. Blood vessels అనే గొట్టాల ద్వారా శరీరంలోని ప్రతి భాగానికి రక్తాన్ని pump చేస్తుంది. దీనిలో నాలుగు గదులు ఉంటాయి, వాటినే chambers అంటాం. పైన ఉండే రెండు atria, కింద ఉండే రెండు ventricles.",
+    "en": "Heart. The heart is a muscle about the size of your fist. It pumps blood to every part of the body through tubes called blood vessels. It has four rooms (chambers): two atria on top and two ventricles below.",
+    "start": 0,
+    "end": 19.48
+   },
+   {
+    "n": "002",
+    "key": "fact.heart.0",
+    "te": "మీ గుండె ప్రతి నిమిషానికి సుమారు five litres రక్తాన్ని pump చేస్తుంది.",
+    "en": "Your heart pumps about 5 litres of blood every minute.",
+    "start": 20.02,
+    "end": 25.03
+   },
+   {
+    "n": "003",
+    "key": "fact.heart.1",
+    "te": "గుండెలో వినిపించే లబ్ డబ్ అనే శబ్దం, heart valves మూసుకోవడం వల్ల వస్తుంది.",
+    "en": "The \"lub-dub\" sound is made by the heart valves closing.",
+    "start": 25.62,
+    "end": 31.41
+   },
+   {
+    "n": "004",
+    "key": "fact.heart.2",
+    "te": "Left ventricle గోడ అన్నిటికంటే మందంగా ఉంటుంది. ఎందుకంటే అది మొత్తం శరీరానికి రక్తాన్ని pump చేయాలి.",
+    "en": "The left ventricle has the thickest wall because it pumps blood to the whole body.",
+    "start": 31.94,
+    "end": 39.97
+   },
+   {
+    "n": "005",
+    "key": "organ.liver",
+    "te": "కాలేయం, అంటే liver. మన శరీరం లోపల ఉండే అతి పెద్ద organ ఇదే. ఇది పొట్టకు కుడివైపు పైభాగంలో, ribs కింద ఉంటుంది. ఇది రక్తాన్ని శుభ్రం చేస్తుంది, fat జీర్ణం కావడానికి bile తయారు చేస్తుంది, ఇంకా శక్తిని, vitamins ని దాచిపెడుతుంది.",
+    "en": "Liver. The liver is the largest organ inside the body. It sits on the upper right side of the belly, under the ribs. It cleans the blood, makes bile to digest fat, and stores energy and vitamins.",
+    "start": 40.51,
+    "end": 59.31
+   },
+   {
+    "n": "006",
+    "key": "fact.liver.0",
+    "te": "Liver తనను తానే మళ్ళీ పెంచుకోగలదు. ఒక చిన్న ముక్క మిగిలినా, అది తిరిగి పూర్తి size కి పెరుగుతుంది!",
+    "en": "The liver can regrow itself. Even a small piece can grow back to full size!",
+    "start": 59.86,
+    "end": 67.63
+   },
+   {
+    "n": "007",
+    "key": "fact.liver.1",
+    "te": "Bile అనేది gallbladder అనే ఒక చిన్న ఆకుపచ్చ సంచిలో నిల్వ ఉంటుంది.",
+    "en": "Bile is stored in a small green bag called the gallbladder.",
+    "start": 68.18,
+    "end": 73.27
+   },
+   {
+    "n": "008",
+    "key": "fact.liver.2",
+    "te": "Liver ఎక్కువగా ఉన్న చక్కెరని glycogen గా మార్చి దాచుకుంటుంది. మీకు శక్తి కావాల్సినప్పుడు దాన్ని తిరిగి ఇస్తుంది.",
+    "en": "The liver stores extra sugar as glycogen and gives it back when you need energy.",
+    "start": 73.86,
+    "end": 81.99
+   },
+   {
+    "n": "009",
+    "key": "organ.kidney",
+    "te": "మూత్రపిండాలు, అంటే kidneys. మనకు పొట్ట వెనుక భాగంలో, వెన్నెముకకు రెండు వైపులా, చిక్కుడు గింజ ఆకారంలో రెండు kidneys ఉంటాయి. ఇవి రక్తాన్ని filter చేసి, వ్యర్థాలని, ఎక్కువగా ఉన్న నీటిని urine గా బయటకు పంపుతాయి. శరీరంలో ఉప్పు, నీరు సరైన మోతాదులో ఉండేలా కూడా చూసుకుంటాయి.",
+    "en": "Kidneys. We have two bean-shaped kidneys at the back of the belly, one on each side of the backbone. They filter the blood, remove waste and extra water as urine, and keep the right amount of salt and water in the body.",
+    "start": 82.58,
+    "end": 103.81
+   },
+   {
+    "n": "010",
+    "key": "fact.kidney.0",
+    "te": "కుడి kidney, ఎడమ kidney కంటే కొంచెం కిందగా ఉంటుంది. ఎందుకంటే దాని పైన పెద్ద liver ఉంటుంది.",
+    "en": "The right kidney sits a little lower than the left, because the big liver is above it.",
+    "start": 104.35,
+    "end": 111.34
+   },
+   {
+    "n": "011",
+    "key": "fact.kidney.1",
+    "te": "ఒక్కో kidney లో nephrons అనే చిన్న చిన్న filters సుమారు పది లక్షలు ఉంటాయి.",
+    "en": "Each kidney has about 10 lakh tiny filters called nephrons.",
+    "start": 111.88,
+    "end": 117.84
+   },
+   {
+    "n": "012",
+    "key": "fact.kidney.2",
+    "te": "ఒక్క kidney తో కూడా మనిషి healthy గా జీవించగలడు.",
+    "en": "A person can live a healthy life with just one kidney.",
+    "start": 118.42,
+    "end": 121.94
+   },
+   {
+    "n": "013",
+    "key": "organ.lung",
+    "te": "ఊపిరితిత్తులు, అంటే lungs. మన ఛాతీలో ఎక్కువ భాగాన్ని ఈ రెండు lungs నింపుతాయి. గాలి windpipe, అంటే trachea ద్వారా లోపలికి వస్తుంది. అది చిన్న చిన్న గొట్టాలుగా చీలిపోతుంది. వాటి చివర alveoli అనే చిన్న గాలి సంచులు ఉంటాయి. అక్కడే oxygen రక్తంలోకి వెళ్తుంది, carbon dioxide బయటకు వస్తుంది.",
+    "en": "Lungs. The two lungs fill most of the chest. Air comes in through the windpipe (trachea), which splits into smaller and smaller tubes. At the ends are tiny air sacs called alveoli, where oxygen goes into the blood and carbon dioxide comes out.",
+    "start": 122.5,
+    "end": 145.08
+   },
+   {
+    "n": "014",
+    "key": "fact.lung.0",
+    "te": "ఎడమ lung, కుడి lung కంటే చిన్నగా ఉంటుంది. ఎందుకంటే అది గుండెకు చోటు ఇవ్వాలి.",
+    "en": "The left lung is smaller than the right one, to make room for the heart.",
+    "start": 145.64,
+    "end": 151.3
+   },
+   {
+    "n": "015",
+    "key": "fact.lung.1",
+    "te": "Alveoli అన్నింటినీ విప్పి పరిస్తే, అవి ఒక tennis court అంత స్థలాన్ని కప్పేస్తాయి!",
+    "en": "If you spread out all the alveoli, they would cover a tennis court!",
+    "start": 151.87,
+    "end": 157.88
+   },
+   {
+    "n": "016",
+    "key": "fact.lung.2",
+    "te": "Lungs కింద గుమ్మటం ఆకారంలో diaphragm అనే ఒక కండరం ఉంటుంది. మనం ఊపిరి తీసుకోవడానికి అది help చేస్తుంది.",
+    "en": "The diaphragm, a dome-shaped muscle under the lungs, helps you breathe.",
+    "start": 158.42,
+    "end": 167.25
+   }
+  ]
+ },
+ {
+  "part": "02",
+  "title": "Body journey and heart story",
+  "lines": [
+   {
+    "n": "017",
+    "key": "journey.heart",
+    "te": "మొదటి stop, గుండె. ప్రతి heartbeat కి, aorta అనే పెద్ద ఎర్రని గొట్టం ద్వారా రక్తం బయటకు వెళ్తుంది. రండి, ఈ రక్తంతో పాటు మనం కూడా liver వరకు ప్రయాణం చేద్దాం!",
+    "en": "Stop 1: the heart. Every beat pushes blood out through the big red pipe, the aorta. Let us ride the blood down to the liver!",
+    "start": 167.79,
+    "end": 180.61
+   },
+   {
+    "n": "018",
+    "key": "journey.liver",
+    "te": "రెండో stop, liver. ప్రేగుల నుండి ఆహారంతో నిండిన రక్తం ముందుగా ఇక్కడికే వస్తుంది. Liver దాన్ని శుభ్రం చేసి, మంచి పదార్థాలను దాచుకుంటుంది. తర్వాత మనం వెళ్ళేది kidneys దగ్గరికి!",
+    "en": "Stop 2: the liver. Blood full of food from the intestines comes here first. The liver cleans it and keeps the good things. Next, the kidneys!",
+    "start": 181.14,
+    "end": 194.84
+   },
+   {
+    "n": "019",
+    "key": "journey.kidney",
+    "te": "మూడో stop, kidneys. ఇవి రోజుకు చాలాసార్లు మన రక్తం మొత్తాన్ని filter చేసి, వ్యర్థాలని కింద ఉన్న bladder కి పంపుతాయి. ఇప్పుడు రక్తం మళ్ళీ పైకి, గుండె ద్వారా lungs కి వెళ్తుంది!",
+    "en": "Stop 3: the kidneys. They filter all your blood many times a day and send waste down to the bladder. Now the blood goes back up through the heart to the lungs!",
+    "start": 195.38,
+    "end": 208.46
+   },
+   {
+    "n": "020",
+    "key": "journey.lung",
+    "te": "నాలుగో stop, lungs. ఇక్కడ రక్తం తనలోని carbon dioxide ని వదిలేసి, తాజా oxygen ని తీసుకుంటుంది. తర్వాత వేగంగా గుండెకు తిరిగి వెళ్తుంది, మన journey మళ్ళీ మొదలవుతుంది!",
+    "en": "Stop 4: the lungs. Here the blood drops off carbon dioxide and picks up fresh oxygen. Then it rushes back to the heart, and the journey starts again!",
+    "start": 209.06,
+    "end": 222.6
+   },
+   {
+    "n": "021",
+    "key": "story.0",
+    "te": "శరీరం వాడేసిన రక్తం, రెండు vena cava ల ద్వారా గుండెకు తిరిగి వస్తుంది.",
+    "en": "Used blood from the body comes back through the two vena cavas.",
+    "start": 223.14,
+    "end": 228.77
+   },
+   {
+    "n": "022",
+    "key": "story.1",
+    "te": "అది గుండెలో కుడివైపు పై గది అయిన right atrium ని నింపుతుంది.",
+    "en": "It fills the right atrium, the top-right room of the heart.",
+    "start": 229.31,
+    "end": 234.17
+   },
+   {
+    "n": "023",
+    "key": "story.2",
+    "te": "ఒక valve తలుపులా తెరుచుకుంటుంది, రక్తం కింద ఉన్న right ventricle లోకి దిగుతుంది.",
+    "en": "A valve opens like a door and the blood drops into the right ventricle.",
+    "start": 234.75,
+    "end": 241.23
+   },
+   {
+    "n": "024",
+    "key": "story.3",
+    "te": "Right ventricle గట్టిగా నొక్కుతుంది. రక్తం, pulmonary artery ద్వారా oxygen కోసం lungs కి వెళ్తుంది.",
+    "en": "The right ventricle squeezes. Blood goes up the pulmonary artery to the lungs to get oxygen.",
+    "start": 241.78,
+    "end": 249.63
+   },
+   {
+    "n": "025",
+    "key": "story.4",
+    "te": "తాజాగా మారిన ఎర్రని రక్తం, pulmonary veins ద్వారా lungs నుండి తిరిగి వస్తుంది.",
+    "en": "Fresh red blood returns from the lungs through the pulmonary veins.",
+    "start": 250.21,
+    "end": 256.27
+   },
+   {
+    "n": "026",
+    "key": "story.5",
+    "te": "అది left atrium ని నింపుతుంది.",
+    "en": "It fills the left atrium.",
+    "start": 256.83,
+    "end": 259.26
+   },
+   {
+    "n": "027",
+    "key": "story.6",
+    "te": "తర్వాత అన్నిటికంటే మందమైన గోడ ఉన్న, బలమైన left ventricle లోకి దిగుతుంది.",
+    "en": "Then it drops into the strong left ventricle, which has the thickest wall.",
+    "start": 259.79,
+    "end": 266.27
+   },
+   {
+    "n": "028",
+    "key": "story.7",
+    "te": "Left ventricle చాలా గట్టిగా నొక్కి, రక్తాన్ని aorta లోకి, అక్కడి నుండి మొత్తం శరీరానికి పంపుతుంది!",
+    "en": "The left ventricle squeezes hard and pushes the blood into the aorta, out to the whole body!",
+    "start": 266.82,
+    "end": 274.86
+   }
+  ]
+ },
+ {
+  "part": "03",
+  "title": "Inside the heart and lungs (tap a part)",
+  "lines": [
+   {
+    "n": "029",
+    "key": "part.heart.ra",
+    "te": "Right atrium, అంటే కుడి కర్ణిక. శరీరం వాడేసి తిరిగి పంపిన, oxygen తక్కువగా ఉన్న రక్తాన్ని ఇది సేకరిస్తుంది.",
+    "en": "Right atrium. Collects used blood (low in oxygen) coming back from the body.",
+    "start": 275.38,
+    "end": 284.73
+   },
+   {
+    "n": "030",
+    "key": "part.heart.rv",
+    "te": "Right ventricle, అంటే కుడి జఠరిక. వాడేసిన రక్తాన్ని తాజా oxygen కోసం lungs కి pump చేస్తుంది.",
+    "en": "Right ventricle. Pumps used blood to the lungs to get fresh oxygen.",
+    "start": 285.31,
+    "end": 292.9
+   },
+   {
+    "n": "031",
+    "key": "part.heart.la",
+    "te": "Left atrium, అంటే ఎడమ కర్ణిక. Lungs నుండి వచ్చే, oxygen నిండిన తాజా రక్తాన్ని తీసుకుంటుంది.",
+    "en": "Left atrium. Receives fresh, oxygen-rich blood from the lungs.",
+    "start": 293.46,
+    "end": 296.36
+   },
+   {
+    "n": "032",
+    "key": "part.heart.lv",
+    "te": "Left ventricle, అంటే ఎడమ జఠరిక. అన్నిటికంటే బలమైన chamber ఇదే. దీని మందమైన గోడ మొత్తం శరీరానికి రక్తాన్ని pump చేస్తుంది.",
+    "en": "Left ventricle. The strongest chamber. Its thick wall pumps blood to the whole body.",
+    "start": 296.9,
+    "end": 307.18
+   },
+   {
+    "n": "033",
+    "key": "part.heart.aorta",
+    "te": "Aorta, అంటే మహాధమని. ఇది అతి పెద్ద artery. Oxygen నిండిన రక్తాన్ని గుండె నుండి శరీరానికి తీసుకువెళ్తుంది.",
+    "en": "Aorta. The biggest artery. Carries oxygen-rich blood from the heart to the body.",
+    "start": 307.7,
+    "end": 316.62
+   },
+   {
+    "n": "034",
+    "key": "part.heart.vc",
+    "te": "Vena cava, అంటే మహాసిరలు. శరీరం వాడేసిన రక్తాన్ని గుండెలోకి తెచ్చే రెండు పెద్ద veins ఇవి.",
+    "en": "Vena cava. Two big veins that bring used blood from the body into the heart.",
+    "start": 317.14,
+    "end": 324.94
+   },
+   {
+    "n": "035",
+    "key": "part.heart.pa",
+    "te": "Pulmonary artery, అంటే పుపుస ధమని. వాడేసిన రక్తాన్ని గుండె నుండి lungs కి తీసుకువెళ్తుంది.",
+    "en": "Pulmonary artery. Carries used blood from the heart to the lungs.",
+    "start": 325.55,
+    "end": 333.1
+   },
+   {
+    "n": "036",
+    "key": "part.heart.pv",
+    "te": "Pulmonary veins, అంటే పుపుస సిరలు. తాజా రక్తాన్ని lungs నుండి గుండెకు తిరిగి తెస్తాయి.",
+    "en": "Pulmonary veins. Bring fresh blood from the lungs back to the heart.",
+    "start": 333.64,
+    "end": 340.36
+   },
+   {
+    "n": "037",
+    "key": "part.heart.valve",
+    "te": "Valves, అంటే కవాటాలు. రక్తం వెనక్కి వెళ్ళకుండా ఆపే one-way తలుపులు ఇవి. ఇవి మూసుకున్నప్పుడే లబ్ డబ్ అనే శబ్దం వస్తుంది.",
+    "en": "Valves. One-way doors that stop blood flowing backwards. Their closing makes the \"lub-dub\" sound.",
+    "start": 340.9,
+    "end": 350.66
+   },
+   {
+    "n": "038",
+    "key": "part.heart.septum",
+    "te": "Septum, అంటే విభాజకం. తాజా రక్తాన్ని, వాడేసిన రక్తాన్ని కలవకుండా వేరుగా ఉంచే గోడ ఇది.",
+    "en": "Septum. The wall that keeps fresh blood and used blood apart.",
+    "start": 351.22,
+    "end": 358.65
+   },
+   {
+    "n": "039",
+    "key": "part.lung.trachea",
+    "te": "Trachea, అంటే వాయునాళం. దీన్నే windpipe అని కూడా అంటారు. గొంతు నుండి lungs వరకు ఉండే గాలి గొట్టం ఇది. Cartilage ఉంగరాలు దీన్ని ఎప్పుడూ తెరిచి ఉంచుతాయి.",
+    "en": "Trachea (windpipe). The air tube from your throat to the lungs. Rings of cartilage keep it open.",
+    "start": 359.24,
+    "end": 371.38
+   },
+   {
+    "n": "040",
+    "key": "part.lung.bronchi",
+    "te": "Bronchi, అంటే శ్వాసనాళాలు. Windpipe రెండు bronchi గా చీలుతుంది, ఒక్కో lung కి ఒక్కొక్కటి.",
+    "en": "Bronchi. The windpipe splits into two bronchi, one for each lung.",
+    "start": 371.94,
+    "end": 379.58
+   },
+   {
+    "n": "041",
+    "key": "part.lung.bronchioles",
+    "te": "Bronchioles, అంటే శ్వాసనాళికలు. చెట్టు కొమ్మల్లా చీలిపోయే వేల కొద్దీ చిన్న చిన్న గొట్టాలు ఇవి.",
+    "en": "Bronchioles. Thousands of tiny branching tubes, like the branches of a tree.",
+    "start": 380.17,
+    "end": 387.92
+   },
+   {
+    "n": "042",
+    "key": "part.lung.alveoli",
+    "te": "Alveoli, అంటే వాయుకోశాలు. ద్రాక్ష గుత్తుల్లా కనిపించే చిన్న గాలి సంచులు. Oxygen ఇక్కడే రక్తంలోకి చేరుతుంది.",
+    "en": "Alveoli. Tiny air sacs like bunches of grapes. Oxygen enters the blood here.",
+    "start": 388.51,
+    "end": 398.08
+   },
+   {
+    "n": "043",
+    "key": "part.lung.diaphragm",
+    "te": "Diaphragm, అంటే విభాజక పటలం. గుమ్మటం ఆకారంలో ఉండే కండరం ఇది. కిందికి కదిలి గాలిని లోపలికి లాగుతుంది, పైకి కదిలి గాలిని బయటకు పంపుతుంది.",
+    "en": "Diaphragm. A dome-shaped muscle. It moves down to pull air in and up to push air out.",
+    "start": 398.66,
+    "end": 410.15
+   },
+   {
+    "n": "044",
+    "key": "part.lung.rlung",
+    "te": "Right lung, అంటే కుడి ఊపిరితిత్తి. ఇది కొంచెం పెద్దది, దీనిలో మూడు lobes, అంటే మూడు భాగాలు ఉంటాయి.",
+    "en": "Right lung. Bigger, with 3 lobes (parts).",
+    "start": 410.75,
+    "end": 418.69
+   },
+   {
+    "n": "045",
+    "key": "part.lung.llung",
+    "te": "Left lung, అంటే ఎడమ ఊపిరితిత్తి. ఇది కొంచెం చిన్నది, దీనిలో రెండు lobes ఉంటాయి, గుండె కోసం ఒక గుంట కూడా ఉంటుంది.",
+    "en": "Left lung. Smaller, with 2 lobes, and a dent for the heart.",
+    "start": 419.22,
+    "end": 428.41
+   },
+   {
+    "n": "046",
+    "key": "part.lung.capillary",
+    "te": "Capillaries, అంటే రక్త కేశనాళికలు. ప్రతి గాలి సంచి చుట్టూ ఉండే చాలా సన్నని blood vessels ఇవి. Oxygen లోపలికి వెళ్తుంది, carbon dioxide బయటకు వస్తుంది.",
+    "en": "Capillaries. Very thin blood vessels around each air sac. Oxygen goes in, carbon dioxide comes out.",
+    "start": 428.99,
+    "end": 441.13
+   }
+  ]
+ },
+ {
+  "part": "04",
+  "title": "Inside the liver and kidney (tap a part)",
+  "lines": [
+   {
+    "n": "047",
+    "key": "part.liver.rlobe",
+    "te": "Right lobe, అంటే కుడి లంబిక. Liver లో పెద్ద భాగం ఇదే.",
+    "en": "Right lobe. The bigger part of the liver.",
+    "start": 441.72,
+    "end": 445.86
+   },
+   {
+    "n": "048",
+    "key": "part.liver.llobe",
+    "te": "Left lobe, అంటే ఎడమ లంబిక. ఇది చిన్న భాగం, stomach వైపుకు విస్తరించి ఉంటుంది.",
+    "en": "Left lobe. The smaller part, reaching across towards the stomach.",
+    "start": 446.42,
+    "end": 452.85
+   },
+   {
+    "n": "049",
+    "key": "part.liver.gall",
+    "te": "Gallbladder, అంటే పిత్తాశయం. మీరు తినే వరకు bile ని దాచి ఉంచే చిన్న ఆకుపచ్చ సంచి ఇది.",
+    "en": "Gallbladder. A small green bag that stores bile until you eat.",
+    "start": 453.38,
+    "end": 461.03
+   },
+   {
+    "n": "050",
+    "key": "part.liver.portal",
+    "te": "Hepatic portal vein, అంటే కాలేయ నిర్వాహక సిర. జీర్ణమైన ఆహారంతో నిండిన రక్తాన్ని ప్రేగుల నుండి liver కి తెస్తుంది.",
+    "en": "Hepatic portal vein. Brings blood full of digested food from the intestines to the liver.",
+    "start": 461.64,
+    "end": 471.07
+   },
+   {
+    "n": "051",
+    "key": "part.liver.artery",
+    "te": "Hepatic artery, అంటే కాలేయ ధమని. Liver కణాలకు oxygen నిండిన రక్తాన్ని తెస్తుంది.",
+    "en": "Hepatic artery. Brings oxygen-rich blood to the liver cells.",
+    "start": 471.64,
+    "end": 478.69
+   },
+   {
+    "n": "052",
+    "key": "part.liver.ivc",
+    "te": "Inferior vena cava, అంటే అధో మహాసిర. శుభ్రమైన రక్తాన్ని liver నుండి గుండెకు తిరిగి తీసుకువెళ్తుంది.",
+    "en": "Inferior vena cava. Takes cleaned blood from the liver back to the heart.",
+    "start": 479.23,
+    "end": 487.82
+   },
+   {
+    "n": "053",
+    "key": "part.liver.duct",
+    "te": "Bile duct, అంటే పిత్తనాళం. Fat ని విడగొట్టడానికి, bile ని చిన్న ప్రేగుకు తీసుకువెళ్ళే గొట్టం ఇది.",
+    "en": "Bile duct. The tube that carries bile to the small intestine to break down fat.",
+    "start": 488.33,
+    "end": 496.19
+   },
+   {
+    "n": "054",
+    "key": "part.liver.lobule",
+    "te": "Lobules. Liver మొత్తం, lobules అనే లక్షల కొద్దీ చిన్న ఆరు వైపుల భాగాలతో తయారవుతుంది.",
+    "en": "Lobules. The liver is made of millions of tiny six-sided units called lobules.",
+    "start": 496.75,
+    "end": 504.09
+   },
+   {
+    "n": "055",
+    "key": "part.kidney.cortex",
+    "te": "Cortex, అంటే వల్కలం. ఇది kidney బయటి పొర. రక్తం మొదట filter అయ్యేది ఇక్కడే.",
+    "en": "Cortex. The outer layer, where blood is first filtered.",
+    "start": 504.67,
+    "end": 511.02
+   },
+   {
+    "n": "056",
+    "key": "part.kidney.medulla",
+    "te": "Medulla, pyramids. ఇది kidney లోపలి భాగం. చిన్న చిన్న గొట్టాలతో నిండిన, cone ఆకారంలో ఉండే pyramids ఇక్కడ ఉంటాయి.",
+    "en": "Medulla and pyramids. The inner part with cone-shaped pyramids full of tiny tubes.",
+    "start": 511.62,
+    "end": 521.05
+   },
+   {
+    "n": "057",
+    "key": "part.kidney.pelvis",
+    "te": "Renal pelvis, అంటే మూత్రపిండ కటిక. Pyramids నుండి వచ్చే urine ని సేకరించే గరాటు ఇది.",
+    "en": "Renal pelvis. A funnel that collects urine from the pyramids.",
+    "start": 521.62,
+    "end": 528.86
+   },
+   {
+    "n": "058",
+    "key": "part.kidney.ureter",
+    "te": "Ureter, అంటే మూత్రనాళం. Urine ని కింద ఉన్న bladder కి తీసుకువెళ్ళే సన్నని గొట్టం ఇది.",
+    "en": "Ureter. A thin tube that carries urine down to the bladder.",
+    "start": 529.45,
+    "end": 536.51
+   },
+   {
+    "n": "059",
+    "key": "part.kidney.rartery",
+    "te": "Renal artery, అంటే మూత్రపిండ ధమని. వ్యర్థాలు కలిసి ఉన్న రక్తాన్ని kidney లోకి తెస్తుంది.",
+    "en": "Renal artery. Brings blood with waste into the kidney.",
+    "start": 537.07,
+    "end": 544.39
+   },
+   {
+    "n": "060",
+    "key": "part.kidney.rvein",
+    "te": "Renal vein, అంటే మూత్రపిండ సిర. శుభ్రమైన రక్తాన్ని kidney నుండి బయటకు తీసుకువెళ్తుంది.",
+    "en": "Renal vein. Takes the cleaned blood away from the kidney.",
+    "start": 544.99,
+    "end": 551.91
+   },
+   {
+    "n": "061",
+    "key": "part.kidney.bladder",
+    "te": "Bladder, అంటే మూత్రాశయం. మీరు toilet కి వెళ్ళే వరకు urine ని దాచి ఉంచే, సాగే సంచి ఇది.",
+    "en": "Bladder. A stretchy bag that stores urine until you go to the toilet.",
+    "start": 552.49,
+    "end": 560.2
+   },
+   {
+    "n": "062",
+    "key": "part.kidney.nephron",
+    "te": "Nephron. ఇది చాలా చిన్న filter. ఒక్కో kidney లో ఇలాంటివి సుమారు పది లక్షలు ఉంటాయి.",
+    "en": "Nephron. The tiny filter unit. Each kidney has about 10 lakh of them.",
+    "start": 560.75,
+    "end": 567.14
+   },
+   {
+    "n": "063",
+    "key": "part.kidney.glom",
+    "te": "Glomerulus. ఇది capillaries తో చేసిన ఒక చిన్న ఉండ. ఇక్కడే రక్తం నుండి నీరు, వ్యర్థాలు బయటకు పిండబడతాయి.",
+    "en": "Glomerulus. A tiny ball of capillaries where water and waste are squeezed out of the blood.",
+    "start": 567.7,
+    "end": 576.29
+   },
+   {
+    "n": "064",
+    "key": "part.kidney.bowman",
+    "te": "Bowman's capsule. Glomerulus చుట్టూ ఉండే ఒక cup లాంటిది. Filter అయిన ద్రవాన్ని ఇది పట్టుకుంటుంది.",
+    "en": "Bowman's capsule. A cup around the glomerulus that catches the filtered fluid.",
+    "start": 576.81,
+    "end": 584.51
+   },
+   {
+    "n": "065",
+    "key": "part.kidney.tubule",
+    "te": "Tubule, ఇంకా loop of Henle. ఇవి పొడవైన గొట్టాలు. మనకు పనికొచ్చే నీరు, చక్కెర, salts ని మళ్ళీ రక్తంలోకి తీసుకుంటాయి.",
+    "en": "Tubule and loop of Henle. Long tubes that take back useful water, sugar and salts into the blood.",
+    "start": 585.08,
+    "end": 594.61
+   },
+   {
+    "n": "066",
+    "key": "part.kidney.collect",
+    "te": "Collecting duct, అంటే సంగ్రహణ నాళం. మిగిలిపోయిన వ్యర్థ ద్రవాన్ని ఇది సేకరిస్తుంది. ఇదే urine.",
+    "en": "Collecting duct. Collects the leftover waste fluid: this is urine.",
+    "start": 595.15,
+    "end": 602.98
+   }
+  ]
+ },
+ {
+  "part": "05",
+  "title": "Body quiz",
+  "lines": [
+   {
+    "n": "067",
+    "key": "howto.bodyquiz",
+    "te": "Body quiz కి స్వాగతం. మీకు ten questions వస్తాయి, ఒక్కోదానికి twenty seconds time ఉంటుంది. మీకు సరైనది అనిపించిన జవాబుని నొక్కండి. ప్రతి జవాబు తర్వాత, correct answer ఏమిటో, అది ఎందుకు correct అవుతుందో నేను చెబుతాను.",
+    "en": "Body quiz. You get ten questions and twenty seconds for each one. Tap the answer you think is right. After every answer, I will tell you the correct answer and explain why.",
+    "start": 603.54,
+    "end": 619.7
+   },
+   {
+    "n": "068",
+    "key": "common.correct",
+    "te": "Correct! సరిగ్గా చెప్పారు!",
+    "en": "Correct!",
+    "start": 620.27,
+    "end": 622.38
+   },
+   {
+    "n": "069",
+    "key": "bq.ans.0",
+    "te": "సరైన జవాబు, heart, అంటే గుండె.",
+    "en": "The correct answer is Heart.",
+    "start": 622.91,
+    "end": 626.14
+   },
+   {
+    "n": "070",
+    "key": "bq.why.0",
+    "te": "గుండె ఒక కండరం. అది నిమిషానికి సుమారు seventy two సార్లు నొక్కుకుంటూ, blood vessels ద్వారా రక్తాన్ని ముందుకు నెడుతుంది.",
+    "en": "The heart is a muscle that squeezes about 72 times a minute and pushes blood through the blood vessels.",
+    "start": 626.66,
+    "end": 635.18
+   },
+   {
+    "n": "071",
+    "key": "bq.ans.1",
+    "te": "సరైన జవాబు, నాలుగు.",
+    "en": "The correct answer is 4.",
+    "start": 635.7,
+    "end": 637.82
+   },
+   {
+    "n": "072",
+    "key": "bq.why.1",
+    "te": "పైన ఉన్న రెండు atria రక్తాన్ని సేకరిస్తాయి, కింద ఉన్న రెండు ventricles దాన్ని బయటకు pump చేస్తాయి. అందుకే గుండెలో నాలుగు chambers ఉంటాయి.",
+    "en": "Two atria on top collect blood and two ventricles below pump it out, so the heart has four chambers.",
+    "start": 638.36,
+    "end": 648.85
+   },
+   {
+    "n": "073",
+    "key": "bq.ans.2",
+    "te": "సరైన జవాబు, left ventricle, అంటే ఎడమ జఠరిక.",
+    "en": "The correct answer is Left ventricle.",
+    "start": 649.39,
+    "end": 653.81
+   },
+   {
+    "n": "074",
+    "key": "bq.why.2",
+    "te": "Left ventricle మొత్తం శరీరానికి రక్తాన్ని నెట్టాలి. అందుకే దానికి అన్నిటికంటే బలమైన, మందమైన కండరపు గోడ ఉంటుంది.",
+    "en": "The left ventricle must push blood to the whole body, so it needs the strongest and thickest muscle wall.",
+    "start": 654.34,
+    "end": 663.74
+   },
+   {
+    "n": "075",
+    "key": "bq.ans.3",
+    "te": "సరైన జవాబు, aorta, అంటే మహాధమని.",
+    "en": "The correct answer is Aorta.",
+    "start": 664.28,
+    "end": 668.38
+   },
+   {
+    "n": "076",
+    "key": "bq.why.3",
+    "te": "Aorta అతి పెద్ద artery. అది left ventricle నుండి మొదలై, శరీరంలోని ప్రతి భాగానికి కొమ్మల్లా విస్తరిస్తుంది.",
+    "en": "The aorta is the biggest artery. It leaves the left ventricle and branches out to every part of the body.",
+    "start": 668.98,
+    "end": 677.41
+   },
+   {
+    "n": "077",
+    "key": "bq.ans.4",
+    "te": "సరైన జవాబు, valves మూసుకోవడం.",
+    "en": "The correct answer is Valves closing.",
+    "start": 678.03,
+    "end": 680.86
+   },
+   {
+    "n": "078",
+    "key": "bq.why.4",
+    "te": "రక్తం వెనక్కి రాకుండా ఆపడానికి valves టక్కున మూసుకుంటాయి. అప్పుడే లబ్, డబ్ అనే శబ్దాలు వస్తాయి.",
+    "en": "When the valves snap shut to stop blood flowing backwards, they make the lub and the dub sounds.",
+    "start": 681.39,
+    "end": 689.5
+   },
+   {
+    "n": "079",
+    "key": "bq.ans.5",
+    "te": "సరైన జవాబు, alveoli, అంటే వాయుకోశాలు.",
+    "en": "The correct answer is Alveoli.",
+    "start": 690.02,
+    "end": 694.1
+   },
+   {
+    "n": "080",
+    "key": "bq.why.5",
+    "te": "Alveoli అంటే అతి చిన్న గాలి గొట్టాల చివర, ద్రాక్ష గుత్తుల్లా ఉండే చిన్న చిన్న air sacs.",
+    "en": "Alveoli are tiny air sacs at the ends of the smallest air tubes, shaped like bunches of grapes.",
+    "start": 694.66,
+    "end": 702.2
+   },
+   {
+    "n": "081",
+    "key": "bq.ans.6",
+    "te": "సరైన జవాబు, oxygen.",
+    "en": "The correct answer is Oxygen.",
+    "start": 702.75,
+    "end": 705.24
+   },
+   {
+    "n": "082",
+    "key": "bq.why.6",
+    "te": "మనం oxygen ని లోపలికి పీలుస్తాం. Alveoli లో అది రక్తంలోకి వెళ్తుంది. అదే సమయంలో carbon dioxide బయటకు వచ్చి, మన ఊపిరితో వెళ్ళిపోతుంది.",
+    "en": "We breathe in oxygen. In the alveoli it passes into the blood, while carbon dioxide passes out to be breathed away.",
+    "start": 705.78,
+    "end": 716.77
+   },
+   {
+    "n": "083",
+    "key": "bq.ans.7",
+    "te": "సరైన జవాబు, diaphragm, అంటే విభాజక పటలం.",
+    "en": "The correct answer is Diaphragm.",
+    "start": 717.3,
+    "end": 721.73
+   },
+   {
+    "n": "084",
+    "key": "bq.why.7",
+    "te": "Diaphragm కిందికి కదిలి గాలిని lungs లోకి లాగుతుంది, పైకి కదిలి గాలిని బయటకు నెడుతుంది.",
+    "en": "The diaphragm moves down to pull air into the lungs, and moves up to push air out.",
+    "start": 722.25,
+    "end": 728.94
+   },
+   {
+    "n": "085",
+    "key": "bq.ans.8",
+    "te": "సరైన జవాబు, గుండెకు చోటు ఇవ్వడానికి.",
+    "en": "The correct answer is To make room for the heart.",
+    "start": 729.54,
+    "end": 732.66
+   },
+   {
+    "n": "086",
+    "key": "bq.why.8",
+    "te": "గుండె కొంచెం ఎడమవైపుకు ఉంటుంది. అందుకే ఎడమ lung లో దాని కోసం ఒక గుంట ఉంటుంది, రెండు lobes మాత్రమే ఉంటాయి.",
+    "en": "The heart sits slightly to the left, so the left lung has a dent for it and only two lobes.",
+    "start": 733.22,
+    "end": 742.1
+   },
+   {
+    "n": "087",
+    "key": "bq.ans.9",
+    "te": "సరైన జవాబు, windpipe, అంటే గాలి గొట్టం.",
+    "en": "The correct answer is Windpipe.",
+    "start": 742.66,
+    "end": 746.82
+   },
+   {
+    "n": "088",
+    "key": "bq.why.9",
+    "te": "Trachea గాలిని తీసుకువెళ్తుంది, అందుకే దాన్ని windpipe అంటారు. Cartilage ఉంగరాలు దాన్ని తెరిచి ఉంచుతాయి.",
+    "en": "The trachea carries air, so it is called the windpipe. Rings of cartilage keep it open.",
+    "start": 747.4,
+    "end": 755.49
+   },
+   {
+    "n": "089",
+    "key": "bq.ans.10",
+    "te": "సరైన జవాబు, liver, అంటే కాలేయం.",
+    "en": "The correct answer is Liver.",
+    "start": 756.02,
+    "end": 759.26
+   },
+   {
+    "n": "090",
+    "key": "bq.why.10",
+    "te": "Liver బరువు సుమారు ఒకటిన్నర kilo లు ఉంటుంది. శరీరం లోపల ఉండే వేరే ఏ organ కూడా అంత బరువు ఉండదు.",
+    "en": "The liver weighs about one and a half kilograms, more than any other organ inside the body.",
+    "start": 759.77,
+    "end": 767.99
+   },
+   {
+    "n": "091",
+    "key": "bq.ans.11",
+    "te": "సరైన జవాబు, liver, అంటే కాలేయం.",
+    "en": "The correct answer is Liver.",
+    "start": 768.59,
+    "end": 771.6
+   },
+   {
+    "n": "092",
+    "key": "bq.why.11",
+    "te": "Liver కణాలు bile ని తయారు చేస్తాయి. అది fat ని చిన్న చిన్న చుక్కలుగా విడగొడుతుంది, అప్పుడు fat సులభంగా జీర్ణం అవుతుంది.",
+    "en": "Liver cells make bile, which breaks fat into tiny drops so that it can be digested.",
+    "start": 772.18,
+    "end": 780.96
+   },
+   {
+    "n": "093",
+    "key": "bq.ans.12",
+    "te": "సరైన జవాబు, gallbladder, అంటే పిత్తాశయం.",
+    "en": "The correct answer is Gallbladder.",
+    "start": 781.54,
+    "end": 785.36
+   },
+   {
+    "n": "094",
+    "key": "bq.why.12",
+    "te": "Gallbladder అనేది liver కింద ఉండే ఒక చిన్న సంచి. మనం తినే వరకు అది bile ని దాచి ఉంచుతుంది.",
+    "en": "The gallbladder is a small bag under the liver. It stores bile until we eat.",
+    "start": 785.93,
+    "end": 793.26
+   },
+   {
+    "n": "095",
+    "key": "bq.ans.13",
+    "te": "సరైన జవాబు, liver, అంటే కాలేయం.",
+    "en": "The correct answer is Liver.",
+    "start": 793.79,
+    "end": 796.93
+   },
+   {
+    "n": "096",
+    "key": "bq.why.13",
+    "te": "Liver కణాలు విభజన చెంది, పోయిన భాగాన్ని మళ్ళీ తయారు చేయగలవు. అందుకే liver తిరిగి పెరుగుతుంది.",
+    "en": "Liver cells can divide and replace lost parts, so the liver can grow back.",
+    "start": 797.47,
+    "end": 804.77
+   },
+   {
+    "n": "097",
+    "key": "bq.ans.14",
+    "te": "సరైన జవాబు, glycogen.",
+    "en": "The correct answer is Glycogen.",
+    "start": 805.31,
+    "end": 807.59
+   },
+   {
+    "n": "098",
+    "key": "bq.why.14",
+    "te": "ఎక్కువగా ఉన్న glucose, glycogen అనే పొడవైన గొలుసులుగా కలుస్తుంది. తర్వాత శక్తి కోసం అది liver లో నిల్వ ఉంటుంది.",
+    "en": "Extra glucose is joined into long chains called glycogen and stored in the liver for later energy.",
+    "start": 808.18,
+    "end": 816.68
+   },
+   {
+    "n": "099",
+    "key": "bq.ans.15",
+    "te": "సరైన జవాబు, kidney, అంటే మూత్రపిండం.",
+    "en": "The correct answer is Kidney.",
+    "start": 817.22,
+    "end": 820.62
+   },
+   {
+    "n": "100",
+    "key": "bq.why.15",
+    "te": "Kidneys, రక్తంలో ఉన్న వ్యర్థాలని, ఎక్కువ నీటిని filter చేసి, urine గా బయటకు పంపుతాయి.",
+    "en": "Kidneys filter waste and extra water out of the blood and send it out as urine.",
+    "start": 821.15,
+    "end": 828.4
+   },
+   {
+    "n": "101",
+    "key": "bq.ans.16",
+    "te": "సరైన జవాబు, nephron.",
+    "en": "The correct answer is Nephron.",
+    "start": 828.98,
+    "end": 831.33
+   },
+   {
+    "n": "102",
+    "key": "bq.why.16",
+    "te": "ఒక్కో kidney లో సుమారు పది లక్షల nephrons ఉంటాయి. ఒక్కో nephron ఒక చిన్న filter లాంటిది.",
+    "en": "Each kidney has about ten lakh nephrons, and each nephron is one tiny filter.",
+    "start": 831.95,
+    "end": 838.83
+   },
+   {
+    "n": "103",
+    "key": "bq.ans.17",
+    "te": "సరైన జవాబు, ureter, అంటే మూత్రనాళం.",
+    "en": "The correct answer is Ureter.",
+    "start": 839.38,
+    "end": 843.42
+   },
+   {
+    "n": "104",
+    "key": "bq.why.17",
+    "te": "ఒక్కో kidney కి ureter అనే ఒక సన్నని గొట్టం ఉంటుంది. అది urine ని కింద ఉన్న bladder కి తీసుకువెళ్తుంది.",
+    "en": "Each kidney has a thin tube called the ureter that carries urine down to the bladder.",
+    "start": 843.95,
+    "end": 852.16
+   },
+   {
+    "n": "105",
+    "key": "bq.ans.18",
+    "te": "సరైన జవాబు, right kidney, అంటే కుడి మూత్రపిండం.",
+    "en": "The correct answer is Right kidney.",
+    "start": 852.37,
+    "end": 856.71
+   },
+   {
+    "n": "106",
+    "key": "bq.why.18",
+    "te": "పెద్దగా ఉండే liver, కుడి kidney పైన ఉంటుంది. అది కుడి kidney ని, ఎడమ kidney కంటే కొంచెం కిందికి నెడుతుంది.",
+    "en": "The big liver sits above the right kidney and pushes it a little lower than the left one.",
+    "start": 857.24,
+    "end": 865.5
+   },
+   {
+    "n": "107",
+    "key": "bq.ans.19",
+    "te": "సరైన జవాబు, రెండు.",
+    "en": "The correct answer is 2.",
+    "start": 866.02,
+    "end": 868.01
+   },
+   {
+    "n": "108",
+    "key": "bq.why.19",
+    "te": "చాలా మందికి రెండు kidneys ఉంటాయి. వెన్నెముకకు ఒక్కో వైపు ఒక్కొక్కటి.",
+    "en": "Most people have two kidneys, one on each side of the backbone.",
+    "start": 868.6,
+    "end": 873.74
+   }
+  ]
+ },
+ {
+  "part": "06",
+  "title": "Organ puzzle",
+  "lines": [
+   {
+    "n": "109",
+    "key": "howto.puzzle",
+    "te": "Organ puzzle కి స్వాగతం. ప్రతి organ ని శరీరంలో దాని correct place కి drag చేయండి. లేదా organ ని నొక్కి, తర్వాత దాని place ని నొక్కండి. మీరు సరిగ్గా పెడితే, ఆ organ ఎక్కడ ఉంటుందో నేను చెబుతాను.",
+    "en": "Organ puzzle. Drag each organ into its correct place in the body, or tap an organ and then tap its place. When you get one right, I will tell you where that organ lives.",
+    "start": 874.26,
+    "end": 889.43
+   },
+   {
+    "n": "110",
+    "key": "place.heart",
+    "te": "Correct! గుండె ఛాతీ మధ్యలో, రెండు lungs కి మధ్యన, కొంచెం ఎడమవైపుకు వంగి ఉంటుంది.",
+    "en": "Right! The heart sits in the middle of the chest, tilted a little to the left, between the two lungs.",
+    "start": 889.96,
+    "end": 896.61
+   },
+   {
+    "n": "111",
+    "key": "place.lung",
+    "te": "Correct! రెండు lungs మన ఛాతీలో ఎక్కువ భాగాన్ని నింపుతాయి. Rib cage లోపల safe గా ఉంటాయి.",
+    "en": "Right! The two lungs fill most of the chest, safe inside the rib cage.",
+    "start": 897.16,
+    "end": 903.83
+   },
+   {
+    "n": "112",
+    "key": "place.liver",
+    "te": "Correct! Liver పొట్టకు కుడివైపు పైభాగంలో, diaphragm కి సరిగ్గా కింద ఉంటుంది.",
+    "en": "Right! The liver is on the upper right side of the belly, just under the diaphragm.",
+    "start": 904.44,
+    "end": 910.38
+   },
+   {
+    "n": "113",
+    "key": "place.kidney",
+    "te": "Correct! Kidneys పొట్ట వెనుక భాగంలో, వెన్నెముకకు ఒక్కో వైపు ఒక్కొక్కటి ఉంటాయి.",
+    "en": "Right! The kidneys are at the back of the belly, one on each side of the backbone.",
+    "start": 910.92,
+    "end": 916.94
+   },
+   {
+    "n": "114",
+    "key": "miss.heart",
+    "te": "అక్కడ కాదు. Heart వేరే చోట ఉంటుంది. మళ్ళీ try చేయండి.",
+    "en": "Not there. The heart lives somewhere else. Try again.",
+    "start": 917.54,
+    "end": 922.45
+   },
+   {
+    "n": "115",
+    "key": "miss.lung",
+    "te": "అక్కడ కాదు. Lungs వేరే చోట ఉంటాయి. మళ్ళీ try చేయండి.",
+    "en": "Not there. The lungs lives somewhere else. Try again.",
+    "start": 923.06,
+    "end": 927.69
+   },
+   {
+    "n": "116",
+    "key": "miss.liver",
+    "te": "అక్కడ కాదు. Liver వేరే చోట ఉంటుంది. మళ్ళీ try చేయండి.",
+    "en": "Not there. The liver lives somewhere else. Try again.",
+    "start": 928.27,
+    "end": 933.1
+   },
+   {
+    "n": "117",
+    "key": "miss.kidney",
+    "te": "అక్కడ కాదు. Kidneys వేరే చోట ఉంటాయి. మళ్ళీ try చేయండి.",
+    "en": "Not there. The kidneys lives somewhere else. Try again.",
+    "start": 933.62,
+    "end": 938.29
+   },
+   {
+    "n": "118",
+    "key": "puzzle.done",
+    "te": "Super! అన్ని organs ని సరైన చోట పెట్టేశారు!",
+    "en": "All organs in place!",
+    "start": 938.82,
+    "end": 942.73
+   }
+  ]
+ },
+ {
+  "part": "07",
+  "title": "Blood: section introductions, transfusion test, typing detective",
+  "lines": [
+   {
+    "n": "119",
+    "key": "howto.learn",
+    "te": "Three D Cell Lab కి స్వాగతం. ఒక blood group ని select చేయండి. Cell మీద antigens ఎలా వస్తాయో, plasma లో antibodies ఎలా తేలుతాయో చూడండి. Cell కింద transfusion test కూడా ఉంది. Donor రక్తాన్ని patient రక్తంలో పోసి, antibodies ఆ కణాలని గుంపుగా అతికిస్తాయో లేదో చూడండి. తర్వాత blood typing detective ఆడండి.",
+    "en": "3D Cell Lab. Choose a blood group. Watch the antigens appear on the cell and the antibodies float in the plasma. Below the cell, try the transfusion test: pour a donor into the patient and see whether the antibodies clump the cells. Then play the typing detective.",
+    "start": 943.31,
+    "end": 968.94
+   },
+   {
+    "n": "120",
+    "key": "howto.donate",
+    "te": "ఎవరు ఎవరికి రక్తం ఇవ్వొచ్చు? చక్రంలో మీకు నచ్చిన ఏదైనా blood group ని నొక్కండి.",
+    "en": "Who Can Give to Whom?. Tap any blood group on the wheel.",
+    "start": 969.54,
+    "end": 975.25
+   },
+   {
+    "n": "121",
+    "key": "howto.game",
+    "te": "Blood Bank Hero కి స్వాగతం. ఒక patient కి రక్తం కావాలి! Safe గా ఉండే blood bag ని patient దగ్గరకు drag చేయండి, లేదా ఆ bag ని నొక్కండి. మీకు three lives ఉంటాయి. Safe bag ఇస్తే patient ప్రాణం కాపాడినట్టే. ప్రతి patient తర్వాత, ఆ bag ఎందుకు safe అవుతుందో, ఎందుకు danger అవుతుందో నేను వివరిస్తాను.",
+    "en": "Blood Bank Hero . A patient needs blood! Drag a SAFE blood bag onto the patient, or just tap the bag. You have three lives. A safe bag saves the patient. After each patient I will explain why the bag was safe or dangerous.",
+    "start": 975.77,
+    "end": 998.18
+   },
+   {
+    "n": "122",
+    "key": "howto.family",
+    "te": "Family Genes. ప్రతి బిడ్డకు blood group gene అమ్మ నుండి ఒకటి, నాన్న నుండి ఒకటి వస్తుంది. బిడ్డకు రావడానికి అవకాశం ఉన్న అన్ని groups ని select చేసి, check చేయండి. అమ్మ, నాన్న ఏ genes ఇవ్వగలరో నేను వివరిస్తాను.",
+    "en": "Family Genes . Every child gets one blood group gene from the mother and one from the father. Pick every group the baby could have, then check. I will explain which genes each parent can pass on.",
+    "start": 998.78,
+    "end": 1014.26
+   },
+   {
+    "n": "123",
+    "key": "howto.bloodquiz",
+    "te": "Blood quiz కి స్వాగతం. Ten questions, ఒక్కోదానికి twenty seconds. Ready నా? ప్రతి జవాబు తర్వాత, correct answer ఏమిటో, అది ఎందుకు correct అవుతుందో నేను చెబుతాను.",
+    "en": "Blood Quiz . 10 questions, 20 seconds each. Ready? After every answer I will tell you the correct answer and why it is correct.",
+    "start": 1014.81,
+    "end": 1026.65
+   },
+   {
+    "n": "124",
+    "key": "howto.india",
+    "te": "మన India లో blood groups. మన దేశంలో O positive, B positive groups ఎక్కువ మందికి ఉంటాయి. R H negative groups చాలా అరుదు. వంద మందిలో సుమారు ఐదుగురికే ఉంటాయి.",
+    "en": "Blood Groups in India 🇮🇳. In India, O+ and B+ are the most common groups. Rh-negative groups are rare: only about 5 out of every 100 people.",
+    "start": 1027.21,
+    "end": 1039.9
+   },
+   {
+    "n": "125",
+    "key": "mix.safe",
+    "te": "Safe! Donor కణాలు హాయిగా తేలుతున్నాయి. Patient దగ్గర లేని antigen ఏదీ donor కణాల మీద లేదు. అందుకే antibodies వాటిపై దాడి చేయవు.",
+    "en": "Safe! The donor cells float freely The donor cells carry no antigen that the patient lacks, so the antibodies do not attack.",
+    "start": 1040.5,
+    "end": 1051.48
+   },
+   {
+    "n": "126",
+    "key": "mix.A",
+    "te": "Danger! Anti A antibodies, donor కణాలని పట్టుకుంటాయి. దాంతో ఆ కణాలన్నీ గుంపుగా అతుక్కుపోతాయి. దీన్నే agglutination అంటారు.",
+    "en": "Danger! Anti-A antibodies grab the donor cells and they clump together (agglutination)",
+    "start": 1052.01,
+    "end": 1063.69
+   },
+   {
+    "n": "127",
+    "key": "mix.B",
+    "te": "Danger! Anti B antibodies, donor కణాలని పట్టుకుంటాయి. దాంతో ఆ కణాలన్నీ గుంపుగా అతుక్కుపోతాయి. దీన్నే agglutination అంటారు.",
+    "en": "Danger! Anti-B antibodies grab the donor cells and they clump together (agglutination)",
+    "start": 1064.26,
+    "end": 1074.56
+   },
+   {
+    "n": "128",
+    "key": "mix.D",
+    "te": "Danger! Donor కణాల మీద D antigen ఉంది. R H negative patient కి R H negative రక్తం మాత్రమే ఇవ్వాలి.",
+    "en": "Danger! The donor cells carry the D antigen. An Rh− patient must get Rh− blood",
+    "start": 1075.14,
+    "end": 1083.7
+   },
+   {
+    "n": "129",
+    "key": "det.right",
+    "te": "Correct! మీరు అద్భుతమైన detective!",
+    "en": "Correct! Great detective work",
+    "start": 1084.29,
+    "end": 1086.75
+   },
+   {
+    "n": "130",
+    "key": "det.wrong",
+    "te": "కాదు, కొంచెం తప్పింది. ఏ చుక్కల్లో కణాలు అతుక్కున్నాయో ఒకసారి గమనించండి.",
+    "en": "Not quite. Look at which drops clumped.",
+    "start": 1087.32,
+    "end": 1093.27
+   },
+   {
+    "n": "131",
+    "key": "det.A+",
+    "te": "Anti A చుక్కలో కణాలు అతుక్కున్నాయి, అంటే A antigen ఉంది. Anti B చుక్కలో అతుక్కోలేదు, అంటే B antigen లేదు. Anti D చుక్కలో అతుక్కున్నాయి, అంటే రక్తం R H positive. అందుకే ఈ blood group, A positive.",
+    "en": "Anti-A clumped, so the cells have the A antigen. Anti-B did not clump, so there is no B antigen. Anti-D clumped, so the blood is Rh positive. That makes the blood group A+.",
+    "start": 1093.86,
+    "end": 1109.65
+   },
+   {
+    "n": "132",
+    "key": "det.A−",
+    "te": "Anti A చుక్కలో కణాలు అతుక్కున్నాయి, అంటే A antigen ఉంది. Anti B చుక్కలో అతుక్కోలేదు, అంటే B antigen లేదు. Anti D చుక్కలో కూడా అతుక్కోలేదు, అంటే రక్తం R H negative. అందుకే ఈ blood group, A negative.",
+    "en": "Anti-A clumped, so the cells have the A antigen. Anti-B did not clump, so there is no B antigen. Anti-D did not clump, so the blood is Rh negative. That makes the blood group A−.",
+    "start": 1110.18,
+    "end": 1126.86
+   },
+   {
+    "n": "133",
+    "key": "det.B+",
+    "te": "Anti A చుక్కలో కణాలు అతుక్కోలేదు, అంటే A antigen లేదు. Anti B చుక్కలో అతుక్కున్నాయి, అంటే B antigen ఉంది. Anti D చుక్కలో కూడా అతుక్కున్నాయి, అంటే రక్తం R H positive. అందుకే ఈ blood group, B positive.",
+    "en": "Anti-A did not clump, so there is no A antigen. Anti-B clumped, so the cells have the B antigen. Anti-D clumped, so the blood is Rh positive. That makes the blood group B+.",
+    "start": 1127.46,
+    "end": 1144.6
+   },
+   {
+    "n": "134",
+    "key": "det.B−",
+    "te": "Anti A చుక్కలో కణాలు అతుక్కోలేదు, అంటే A antigen లేదు. Anti B చుక్కలో అతుక్కున్నాయి, అంటే B antigen ఉంది. Anti D చుక్కలో అతుక్కోలేదు, అంటే రక్తం R H negative. అందుకే ఈ blood group, B negative.",
+    "en": "Anti-A did not clump, so there is no A antigen. Anti-B clumped, so the cells have the B antigen. Anti-D did not clump, so the blood is Rh negative. That makes the blood group B−.",
+    "start": 1145.22,
+    "end": 1161.6
+   },
+   {
+    "n": "135",
+    "key": "det.AB+",
+    "te": "Anti A చుక్కలో కణాలు అతుక్కున్నాయి, అంటే A antigen ఉంది. Anti B చుక్కలో కూడా అతుక్కున్నాయి, అంటే B antigen ఉంది. Anti D చుక్కలో కూడా అతుక్కున్నాయి, అంటే రక్తం R H positive. అందుకే ఈ blood group, A B positive.",
+    "en": "Anti-A clumped, so the cells have the A antigen. Anti-B clumped, so the cells have the B antigen. Anti-D clumped, so the blood is Rh positive. That makes the blood group AB+.",
+    "start": 1162.18,
+    "end": 1180.02
+   },
+   {
+    "n": "136",
+    "key": "det.AB−",
+    "te": "Anti A చుక్కలో కణాలు అతుక్కున్నాయి, అంటే A antigen ఉంది. Anti B చుక్కలో కూడా అతుక్కున్నాయి, అంటే B antigen ఉంది. Anti D చుక్కలో అతుక్కోలేదు, అంటే రక్తం R H negative. అందుకే ఈ blood group, A B negative.",
+    "en": "Anti-A clumped, so the cells have the A antigen. Anti-B clumped, so the cells have the B antigen. Anti-D did not clump, so the blood is Rh negative. That makes the blood group AB−.",
+    "start": 1180.59,
+    "end": 1197.35
+   },
+   {
+    "n": "137",
+    "key": "det.O+",
+    "te": "Anti A చుక్కలో కణాలు అతుక్కోలేదు, అంటే A antigen లేదు. Anti B చుక్కలో కూడా అతుక్కోలేదు, అంటే B antigen లేదు. Anti D చుక్కలో అతుక్కున్నాయి, అంటే రక్తం R H positive. అందుకే ఈ blood group, O positive.",
+    "en": "Anti-A did not clump, so there is no A antigen. Anti-B did not clump, so there is no B antigen. Anti-D clumped, so the blood is Rh positive. That makes the blood group O+.",
+    "start": 1197.98,
+    "end": 1215.01
+   },
+   {
+    "n": "138",
+    "key": "det.O−",
+    "te": "Anti A చుక్కలో కణాలు అతుక్కోలేదు, అంటే A antigen లేదు. Anti B చుక్కలో కూడా అతుక్కోలేదు, అంటే B antigen లేదు. Anti D చుక్కలో కూడా అతుక్కోలేదు, అంటే రక్తం R H negative. అందుకే ఈ blood group, O negative.",
+    "en": "Anti-A did not clump, so there is no A antigen. Anti-B did not clump, so there is no B antigen. Anti-D did not clump, so the blood is Rh negative. That makes the blood group O−.",
+    "start": 1215.54,
+    "end": 1232.43
+   }
+  ]
+ },
+ {
+  "part": "08",
+  "title": "Blood: who gives to whom",
+  "lines": [
+   {
+    "n": "139",
+    "key": "give.A+",
+    "te": "A positive వాళ్ళు ఎర్ర కణాలు ఇవ్వగలిగేది, A positive, A B positive వాళ్ళకి.",
+    "en": "A+ can give red cells to: A+, AB+",
+    "start": 1232.97,
+    "end": 1239.8
+   },
+   {
+    "n": "140",
+    "key": "give.A−",
+    "te": "A negative వాళ్ళు ఎర్ర కణాలు ఇవ్వగలిగేది, A positive, A negative, A B positive, A B negative వాళ్ళకి.",
+    "en": "A− can give red cells to: A+, A−, AB+, AB−",
+    "start": 1240.34,
+    "end": 1249.36
+   },
+   {
+    "n": "141",
+    "key": "give.B+",
+    "te": "B positive వాళ్ళు ఎర్ర కణాలు ఇవ్వగలిగేది, B positive, A B positive వాళ్ళకి.",
+    "en": "B+ can give red cells to: B+, AB+",
+    "start": 1249.94,
+    "end": 1256.31
+   },
+   {
+    "n": "142",
+    "key": "give.B−",
+    "te": "B negative వాళ్ళు ఎర్ర కణాలు ఇవ్వగలిగేది, B positive, B negative, A B positive, A B negative వాళ్ళకి.",
+    "en": "B− can give red cells to: B+, B−, AB+, AB−",
+    "start": 1256.82,
+    "end": 1266.13
+   },
+   {
+    "n": "143",
+    "key": "give.AB+",
+    "te": "A B positive వాళ్ళు ఎర్ర కణాలు ఇవ్వగలిగేది, A B positive వాళ్ళకి మాత్రమే.",
+    "en": "AB+ can give red cells to: AB+",
+    "start": 1266.66,
+    "end": 1272.28
+   },
+   {
+    "n": "144",
+    "key": "give.AB−",
+    "te": "A B negative వాళ్ళు ఎర్ర కణాలు ఇవ్వగలిగేది, A B positive, A B negative వాళ్ళకి.",
+    "en": "AB− can give red cells to: AB+, AB−",
+    "start": 1272.83,
+    "end": 1280.25
+   },
+   {
+    "n": "145",
+    "key": "give.O+",
+    "te": "O positive వాళ్ళు ఎర్ర కణాలు ఇవ్వగలిగేది, A positive, B positive, A B positive, O positive వాళ్ళకి.",
+    "en": "O+ can give red cells to: A+, B+, AB+, O+",
+    "start": 1280.82,
+    "end": 1288.51
+   },
+   {
+    "n": "146",
+    "key": "give.O−",
+    "te": "O negative వాళ్ళు ఎర్ర కణాలు ఇవ్వగలిగేది, A positive, A negative, B positive, B negative, A B positive, A B negative, O positive, O negative, అంటే అందరికీ.",
+    "en": "O− can give red cells to: A+, A−, B+, B−, AB+, AB−, O+, O−",
+    "start": 1289.06,
+    "end": 1302.38
+   },
+   {
+    "n": "147",
+    "key": "recv.A+",
+    "te": "A positive వాళ్ళు ఎర్ర కణాలు తీసుకోగలిగేది, A positive, A negative, O positive, O negative వాళ్ళ నుండి.",
+    "en": "A+ can receive red cells from: A+, A−, O+, O−",
+    "start": 1302.9,
+    "end": 1311.08
+   },
+   {
+    "n": "148",
+    "key": "recv.A−",
+    "te": "A negative వాళ్ళు ఎర్ర కణాలు తీసుకోగలిగేది, A negative, O negative వాళ్ళ నుండి.",
+    "en": "A− can receive red cells from: A−, O−",
+    "start": 1311.63,
+    "end": 1317.64
+   },
+   {
+    "n": "149",
+    "key": "recv.B+",
+    "te": "B positive వాళ్ళు ఎర్ర కణాలు తీసుకోగలిగేది, B positive, B negative, O positive, O negative వాళ్ళ నుండి.",
+    "en": "B+ can receive red cells from: B+, B−, O+, O−",
+    "start": 1318.18,
+    "end": 1326.61
+   },
+   {
+    "n": "150",
+    "key": "recv.B−",
+    "te": "B negative వాళ్ళు ఎర్ర కణాలు తీసుకోగలిగేది, B negative, O negative వాళ్ళ నుండి.",
+    "en": "B− can receive red cells from: B−, O−",
+    "start": 1327.13,
+    "end": 1333.98
+   },
+   {
+    "n": "151",
+    "key": "recv.AB+",
+    "te": "A B positive వాళ్ళు ఎర్ర కణాలు తీసుకోగలిగేది, A positive, A negative, B positive, B negative, A B positive, A B negative, O positive, O negative, అంటే అందరి నుండి.",
+    "en": "AB+ can receive red cells from: A+, A−, B+, B−, AB+, AB−, O+, O−",
+    "start": 1334.58,
+    "end": 1348.03
+   },
+   {
+    "n": "152",
+    "key": "recv.AB−",
+    "te": "A B negative వాళ్ళు ఎర్ర కణాలు తీసుకోగలిగేది, A negative, B negative, A B negative, O negative వాళ్ళ నుండి.",
+    "en": "AB− can receive red cells from: A−, B−, AB−, O−",
+    "start": 1348.57,
+    "end": 1357.39
+   },
+   {
+    "n": "153",
+    "key": "recv.O+",
+    "te": "O positive వాళ్ళు ఎర్ర కణాలు తీసుకోగలిగేది, O positive, O negative వాళ్ళ నుండి.",
+    "en": "O+ can receive red cells from: O+, O−",
+    "start": 1357.96,
+    "end": 1364.57
+   },
+   {
+    "n": "154",
+    "key": "recv.O−",
+    "te": "O negative వాళ్ళు ఎర్ర కణాలు తీసుకోగలిగేది, O negative వాళ్ళ నుండి మాత్రమే.",
+    "en": "O− can receive red cells from: O−",
+    "start": 1364.74,
+    "end": 1370.55
+   },
+   {
+    "n": "155",
+    "key": "golden",
+    "te": "Golden rule గుర్తుంచుకోండి. Patient కణాల మీద లేని antigen ఏదీ, donor కణాల మీద ఉండకూడదు.",
+    "en": "Golden rule: the donor’s cells must not carry any antigen that the patient’s own cells don’t have.",
+    "start": 1371.06,
+    "end": 1379.1
+   }
+  ]
+ },
+ {
+  "part": "09",
+  "title": "Blood Bank Hero game",
+  "lines": [
+   {
+    "n": "156",
+    "key": "game.safe",
+    "te": "Safe! మీరు patient ప్రాణం కాపాడారు. ఈ రక్తం ఎందుకు safe అంటే, patient దగ్గర లేని antigen ఏదీ donor కణాల మీద లేదు.",
+    "en": "Safe! Patient saved The donor cells carry no antigen the patient lacks.",
+    "start": 1379.62,
+    "end": 1389.42
+   },
+   {
+    "n": "157",
+    "key": "game.timeout",
+    "te": "అయ్యో, late అయిపోయింది! Patient కి ఇంకా త్వరగా రక్తం కావాలి.",
+    "en": "Too slow! The patient needed blood faster.",
+    "start": 1389.94,
+    "end": 1394.45
+   },
+   {
+    "n": "158",
+    "key": "game.dangerA",
+    "te": "Danger! మీరు ఇచ్చిన రక్తంలో A antigen ఉంది. Patient plasma లో anti A antibodies ఉన్నాయి. అందుకే కణాలన్నీ గుంపుగా అతుక్కుపోతాయి.",
+    "en": "Danger! This blood has the A antigen. The patient’s plasma has anti-A antibodies, so the cells clump together.",
+    "start": 1394.97,
+    "end": 1406.41
+   },
+   {
+    "n": "159",
+    "key": "game.dangerB",
+    "te": "Danger! మీరు ఇచ్చిన రక్తంలో B antigen ఉంది. Patient plasma లో anti B antibodies ఉన్నాయి. అందుకే కణాలన్నీ గుంపుగా అతుక్కుపోతాయి.",
+    "en": "Danger! This blood has the B antigen. The patient’s plasma has anti-B antibodies, so the cells clump together.",
+    "start": 1406.97,
+    "end": 1418.26
+   },
+   {
+    "n": "160",
+    "key": "game.dangerD",
+    "te": "Danger! మీరు ఇచ్చిన రక్తం R H positive, అంటే దానిలో D antigen ఉంది. R H negative patient కి R H negative రక్తం మాత్రమే ఇవ్వాలి.",
+    "en": "Danger! This blood is Rh+ (it has the D antigen). An Rh− patient should get Rh− blood.",
+    "start": 1418.81,
+    "end": 1429.79
+   },
+   {
+    "n": "161",
+    "key": "safe.A+",
+    "te": "A positive patient కి safe గా ఉండే bags, A positive, A negative, O positive, O negative.",
+    "en": "All safe bags for A+: A+, A−, O+, O−",
+    "start": 1430.34,
+    "end": 1437.78
+   },
+   {
+    "n": "162",
+    "key": "safe.A−",
+    "te": "A negative patient కి safe గా ఉండే bags, A negative, O negative.",
+    "en": "All safe bags for A−: A−, O−",
+    "start": 1438.33,
+    "end": 1443.36
+   },
+   {
+    "n": "163",
+    "key": "safe.B+",
+    "te": "B positive patient కి safe గా ఉండే bags, B positive, B negative, O positive, O negative.",
+    "en": "All safe bags for B+: B+, B−, O+, O−",
+    "start": 1443.94,
+    "end": 1451.3
+   },
+   {
+    "n": "164",
+    "key": "safe.B−",
+    "te": "B negative patient కి safe గా ఉండే bags, B negative, O negative.",
+    "en": "All safe bags for B−: B−, O−",
+    "start": 1451.86,
+    "end": 1457.3
+   },
+   {
+    "n": "165",
+    "key": "safe.AB+",
+    "te": "A B positive patient కి safe గా ఉండే bags, A positive, A negative, B positive, B negative, A B positive, A B negative, O positive, O negative. అంటే అన్నీ safe.",
+    "en": "All safe bags for AB+: A+, A−, B+, B−, AB+, AB−, O+, O−",
+    "start": 1457.86,
+    "end": 1471.3
+   },
+   {
+    "n": "166",
+    "key": "safe.AB−",
+    "te": "A B negative patient కి safe గా ఉండే bags, A negative, B negative, A B negative, O negative.",
+    "en": "All safe bags for AB−: A−, B−, AB−, O−",
+    "start": 1471.86,
+    "end": 1479.29
+   },
+   {
+    "n": "167",
+    "key": "safe.O+",
+    "te": "O positive patient కి safe గా ఉండే bags, O positive, O negative.",
+    "en": "All safe bags for O+: O+, O−",
+    "start": 1479.86,
+    "end": 1486.03
+   },
+   {
+    "n": "168",
+    "key": "safe.O−",
+    "te": "O negative patient కి safe గా ఉండేది, O negative bag ఒక్కటే.",
+    "en": "All safe bags for O−: O−",
+    "start": 1486.58,
+    "end": 1491.48
+   }
+  ]
+ },
+ {
+  "part": "10",
+  "title": "Family genes",
+  "lines": [
+   {
+    "n": "169",
+    "key": "fam.right",
+    "te": "Perfect! అన్నీ సరిగ్గా చెప్పారు!",
+    "en": "Perfect!",
+    "start": 1492.03,
+    "end": 1494.08
+   },
+   {
+    "n": "170",
+    "key": "fam.wrong",
+    "te": "పూర్తిగా correct కాదు. ఎందుకో చూద్దాం.",
+    "en": "Not quite!",
+    "start": 1494.67,
+    "end": 1497.36
+   },
+   {
+    "n": "171",
+    "key": "fam.A.A",
+    "te": "అమ్మది A group, అంటే అమ్మ genes A A లేదా A O కావచ్చు. నాన్నది కూడా A group, అంటే నాన్న genes A A లేదా A O కావచ్చు. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, O.",
+    "en": "Mother is group A, so her genes can be AA or AO. Father is group A, so his genes can be AA or AO. The baby gets one gene from each parent, so the possible groups are A, O.",
+    "start": 1497.94,
+    "end": 1516.81
+   },
+   {
+    "n": "172",
+    "key": "fam.A.B",
+    "te": "అమ్మది A group, అంటే అమ్మ genes A A లేదా A O కావచ్చు. నాన్నది B group, అంటే నాన్న genes B B లేదా B O కావచ్చు. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, B, A B, O.",
+    "en": "Mother is group A, so her genes can be AA or AO. Father is group B, so his genes can be BB or BO. The baby gets one gene from each parent, so the possible groups are A, B, AB, O.",
+    "start": 1517.31,
+    "end": 1535.36
+   },
+   {
+    "n": "173",
+    "key": "fam.A.AB",
+    "te": "అమ్మది A group, అంటే అమ్మ genes A A లేదా A O కావచ్చు. నాన్నది A B group, అంటే నాన్న genes A B. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, B, A B.",
+    "en": "Mother is group A, so her genes can be AA or AO. Father is group AB, so his genes can be AB. The baby gets one gene from each parent, so the possible groups are A, B, AB.",
+    "start": 1535.87,
+    "end": 1553.31
+   },
+   {
+    "n": "174",
+    "key": "fam.A.O",
+    "te": "అమ్మది A group, అంటే అమ్మ genes A A లేదా A O కావచ్చు. నాన్నది O group, అంటే నాన్న genes O O. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, O.",
+    "en": "Mother is group A, so her genes can be AA or AO. Father is group O, so his genes can be OO. The baby gets one gene from each parent, so the possible groups are A, O.",
+    "start": 1553.86,
+    "end": 1570.64
+   },
+   {
+    "n": "175",
+    "key": "fam.B.A",
+    "te": "అమ్మది B group, అంటే అమ్మ genes B B లేదా B O కావచ్చు. నాన్నది A group, అంటే నాన్న genes A A లేదా A O కావచ్చు. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, B, A B, O.",
+    "en": "Mother is group B, so her genes can be BB or BO. Father is group A, so his genes can be AA or AO. The baby gets one gene from each parent, so the possible groups are A, B, AB, O.",
+    "start": 1571.14,
+    "end": 1589.05
+   },
+   {
+    "n": "176",
+    "key": "fam.B.B",
+    "te": "అమ్మది B group, అంటే అమ్మ genes B B లేదా B O కావచ్చు. నాన్నది కూడా B group, అంటే నాన్న genes B B లేదా B O కావచ్చు. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, B, O.",
+    "en": "Mother is group B, so her genes can be BB or BO. Father is group B, so his genes can be BB or BO. The baby gets one gene from each parent, so the possible groups are B, O.",
+    "start": 1589.62,
+    "end": 1606.74
+   },
+   {
+    "n": "177",
+    "key": "fam.B.AB",
+    "te": "అమ్మది B group, అంటే అమ్మ genes B B లేదా B O కావచ్చు. నాన్నది A B group, అంటే నాన్న genes A B. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, B, A B.",
+    "en": "Mother is group B, so her genes can be BB or BO. Father is group AB, so his genes can be AB. The baby gets one gene from each parent, so the possible groups are A, B, AB.",
+    "start": 1607.31,
+    "end": 1627.1
+   },
+   {
+    "n": "178",
+    "key": "fam.B.O",
+    "te": "అమ్మది B group, అంటే అమ్మ genes B B లేదా B O కావచ్చు. నాన్నది O group, అంటే నాన్న genes O O. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, B, O.",
+    "en": "Mother is group B, so her genes can be BB or BO. Father is group O, so his genes can be OO. The baby gets one gene from each parent, so the possible groups are B, O.",
+    "start": 1627.63,
+    "end": 1644.94
+   },
+   {
+    "n": "179",
+    "key": "fam.AB.A",
+    "te": "అమ్మది A B group, అంటే అమ్మ genes A B. నాన్నది A group, అంటే నాన్న genes A A లేదా A O కావచ్చు. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, B, A B.",
+    "en": "Mother is group AB, so her genes can be AB. Father is group A, so his genes can be AA or AO. The baby gets one gene from each parent, so the possible groups are A, B, AB.",
+    "start": 1645.46,
+    "end": 1662.31
+   },
+   {
+    "n": "180",
+    "key": "fam.AB.B",
+    "te": "అమ్మది A B group, అంటే అమ్మ genes A B. నాన్నది B group, అంటే నాన్న genes B B లేదా B O కావచ్చు. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, B, A B.",
+    "en": "Mother is group AB, so her genes can be AB. Father is group B, so his genes can be BB or BO. The baby gets one gene from each parent, so the possible groups are A, B, AB.",
+    "start": 1662.91,
+    "end": 1679.53
+   },
+   {
+    "n": "181",
+    "key": "fam.AB.AB",
+    "te": "అమ్మది A B group, అంటే అమ్మ genes A B. నాన్నది కూడా A B group, అంటే నాన్న genes A B. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, B, A B.",
+    "en": "Mother is group AB, so her genes can be AB. Father is group AB, so his genes can be AB. The baby gets one gene from each parent, so the possible groups are A, B, AB.",
+    "start": 1680.1,
+    "end": 1695.6
+   },
+   {
+    "n": "182",
+    "key": "fam.AB.O",
+    "te": "అమ్మది A B group, అంటే అమ్మ genes A B. నాన్నది O group, అంటే నాన్న genes O O. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, B.",
+    "en": "Mother is group AB, so her genes can be AB. Father is group O, so his genes can be OO. The baby gets one gene from each parent, so the possible groups are A, B.",
+    "start": 1696.19,
+    "end": 1709.73
+   },
+   {
+    "n": "183",
+    "key": "fam.O.A",
+    "te": "అమ్మది O group, అంటే అమ్మ genes O O. నాన్నది A group, అంటే నాన్న genes A A లేదా A O కావచ్చు. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, O.",
+    "en": "Mother is group O, so her genes can be OO. Father is group A, so his genes can be AA or AO. The baby gets one gene from each parent, so the possible groups are A, O.",
+    "start": 1710.27,
+    "end": 1725.91
+   },
+   {
+    "n": "184",
+    "key": "fam.O.B",
+    "te": "అమ్మది O group, అంటే అమ్మ genes O O. నాన్నది B group, అంటే నాన్న genes B B లేదా B O కావచ్చు. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, B, O.",
+    "en": "Mother is group O, so her genes can be OO. Father is group B, so his genes can be BB or BO. The baby gets one gene from each parent, so the possible groups are B, O.",
+    "start": 1726.1,
+    "end": 1743.49
+   },
+   {
+    "n": "185",
+    "key": "fam.O.AB",
+    "te": "అమ్మది O group, అంటే అమ్మ genes O O. నాన్నది A B group, అంటే నాన్న genes A B. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న groups, A, B.",
+    "en": "Mother is group O, so her genes can be OO. Father is group AB, so his genes can be AB. The baby gets one gene from each parent, so the possible groups are A, B.",
+    "start": 1744.03,
+    "end": 1758.03
+   },
+   {
+    "n": "186",
+    "key": "fam.O.O",
+    "te": "అమ్మది O group, అంటే అమ్మ genes O O. నాన్నది కూడా O group, అంటే నాన్న genes O O. బిడ్డకు ఒక్కొక్కరి నుండి ఒక gene వస్తుంది. కాబట్టి రావడానికి అవకాశం ఉన్న group, O మాత్రమే.",
+    "en": "Mother is group O, so her genes can be OO. Father is group O, so his genes can be OO. The baby gets one gene from each parent, so the possible groups are O.",
+    "start": 1758.58,
+    "end": 1774.17
+   }
+  ]
+ },
+ {
+  "part": "11",
+  "title": "Blood quiz",
+  "lines": [
+   {
+    "n": "187",
+    "key": "rq.ans.0",
+    "te": "సరైన జవాబు, Karl Landsteiner.",
+    "en": "The correct answer is Karl Landsteiner.",
+    "start": 1774.75,
+    "end": 1777.46
+   },
+   {
+    "n": "188",
+    "key": "rq.why.0",
+    "te": "Karl Landsteiner, nineteen hundred and one లో ఈ blood groups ని కనిపెట్టారు.",
+    "en": "Karl Landsteiner found them in 1901.",
+    "start": 1778.04,
+    "end": 1783.99
+   },
+   {
+    "n": "189",
+    "key": "rq.ans.1",
+    "te": "సరైన జవాబు, O negative.",
+    "en": "The correct answer is O−.",
+    "start": 1784.51,
+    "end": 1786.97
+   },
+   {
+    "n": "190",
+    "key": "rq.why.1",
+    "te": "O negative కణాల మీద A, B, D antigens ఏవీ ఉండవు.",
+    "en": "O− cells have no A, B or D antigens.",
+    "start": 1787.54,
+    "end": 1792.78
+   },
+   {
+    "n": "191",
+    "key": "rq.ans.2",
+    "te": "సరైన జవాబు, A B positive.",
+    "en": "The correct answer is AB+.",
+    "start": 1793.3,
+    "end": 1796.22
+   },
+   {
+    "n": "192",
+    "key": "rq.why.2",
+    "te": "A B positive లో A, B, D antigens మూడూ ఉంటాయి. అందుకే donor కణాల మీద దాడి చేసే antibodies ఏవీ ఉండవు.",
+    "en": "AB+ has A, B and D antigens, so no antibodies attack donor cells.",
+    "start": 1796.75,
+    "end": 1805.85
+   },
+   {
+    "n": "193",
+    "key": "rq.ans.3",
+    "te": "సరైన జవాబు, anti B.",
+    "en": "The correct answer is Anti-B.",
+    "start": 1806.43,
+    "end": 1808.62
+   },
+   {
+    "n": "194",
+    "key": "rq.why.3",
+    "te": "మన శరీరం, తన సొంత antigen కి వ్యతిరేకంగా ఎప్పుడూ antibodies తయారు చేయదు.",
+    "en": "The body never makes antibodies against its own antigen.",
+    "start": 1809.14,
+    "end": 1815.83
+   },
+   {
+    "n": "195",
+    "key": "rq.ans.4",
+    "te": "సరైన జవాబు, O group.",
+    "en": "The correct answer is O.",
+    "start": 1816.34,
+    "end": 1818.45
+   },
+   {
+    "n": "196",
+    "key": "rq.why.4",
+    "te": "O కణాలు plain గా ఉంటాయి. వాటి మీద A antigen కానీ, B antigen కానీ ఉండవు.",
+    "en": "O cells are ‘plain’, with no A or B antigens.",
+    "start": 1818.99,
+    "end": 1826.06
+   },
+   {
+    "n": "197",
+    "key": "rq.ans.5",
+    "te": "సరైన జవాబు, O మాత్రమే.",
+    "en": "The correct answer is Only O.",
+    "start": 1826.68,
+    "end": 1829.67
+   },
+   {
+    "n": "198",
+    "key": "rq.why.5",
+    "te": "అమ్మ genes O O, నాన్న genes O O అయితే, బిడ్డకు O O మాత్రమే వస్తుంది.",
+    "en": "OO × OO can only give OO.",
+    "start": 1830.26,
+    "end": 1839.33
+   },
+   {
+    "n": "199",
+    "key": "rq.ans.6",
+    "te": "సరైన జవాబు, అవును. ఇద్దరిలోనూ కనిపించకుండా దాగి ఉన్న O gene ఉంటే, బిడ్డ O కావచ్చు.",
+    "en": "The correct answer is Yes, if both carry a hidden O gene.",
+    "start": 1839.87,
+    "end": 1847.45
+   },
+   {
+    "n": "200",
+    "key": "rq.why.6",
+    "te": "ఒకరి genes A O, ఇంకొకరి genes B O అయితే, బిడ్డకు O O రావచ్చు. నాలుగింటిలో ఒక chance ఉంటుంది.",
+    "en": "AO × BO can give OO (1 chance in 4).",
+    "start": 1848.02,
+    "end": 1857.55
+   },
+   {
+    "n": "201",
+    "key": "rq.ans.7",
+    "te": "సరైన జవాబు, O group.",
+    "en": "The correct answer is O.",
+    "start": 1858.11,
+    "end": 1859.91
+   },
+   {
+    "n": "202",
+    "key": "rq.why.7",
+    "te": "A B parents దగ్గర, బిడ్డకు ఇవ్వడానికి O gene ఉండదు.",
+    "en": "AB parents have no O gene to pass on.",
+    "start": 1860.5,
+    "end": 1865.01
+   },
+   {
+    "n": "203",
+    "key": "rq.ans.8",
+    "te": "సరైన జవాబు, D antigen.",
+    "en": "The correct answer is D antigen.",
+    "start": 1865.55,
+    "end": 1867.95
+   },
+   {
+    "n": "204",
+    "key": "rq.why.8",
+    "te": "R H positive అంటే, D antigen ఉంది అని అర్థం.",
+    "en": "Rh+ means the D antigen is present.",
+    "start": 1868.5,
+    "end": 1872.54
+   },
+   {
+    "n": "205",
+    "key": "rq.ans.9",
+    "te": "సరైన జవాబు, O negative.",
+    "en": "The correct answer is O−.",
+    "start": 1873.07,
+    "end": 1875.22
+   },
+   {
+    "n": "206",
+    "key": "rq.why.9",
+    "te": "B positive వాళ్ళు B positive, B negative, O positive, O negative రక్తం తీసుకోవచ్చు.",
+    "en": "B+ can take B+, B−, O+ and O−.",
+    "start": 1875.77,
+    "end": 1882.71
+   },
+   {
+    "n": "207",
+    "key": "rq.ans.10",
+    "te": "సరైన జవాబు, Bombay blood group.",
+    "en": "The correct answer is Bombay blood group.",
+    "start": 1883.31,
+    "end": 1885.89
+   },
+   {
+    "n": "208",
+    "key": "rq.why.10",
+    "te": "Doctor Y M Bhende దీన్ని Bombay లో, అంటే ఇప్పటి Mumbai లో గుర్తించారు.",
+    "en": "Dr. Y. M. Bhende described it in Bombay (Mumbai).",
+    "start": 1886.5,
+    "end": 1892.06
+   },
+   {
+    "n": "209",
+    "key": "rq.ans.11",
+    "te": "సరైన జవాబు, eighteen years.",
+    "en": "The correct answer is 18 years.",
+    "start": 1892.58,
+    "end": 1895.04
+   },
+   {
+    "n": "210",
+    "key": "rq.why.11",
+    "te": "Eighteen నుండి sixty five ఏళ్ల వయసు ఉన్న, healthy గా ఉండే వాళ్ళు blood donate చేయవచ్చు.",
+    "en": "Healthy people aged 18 to 65 can donate.",
+    "start": 1895.62,
+    "end": 1902.49
+   },
+   {
+    "n": "211",
+    "key": "rq.ans.12",
+    "te": "సరైన జవాబు, hundred and twenty days, అంటే నూట ఇరవై రోజులు.",
+    "en": "The correct answer is 120 days.",
+    "start": 1903.06,
+    "end": 1908.26
+   },
+   {
+    "n": "212",
+    "key": "rq.why.12",
+    "te": "పాతబడిన ఎర్ర కణాలని, ముఖ్యంగా spleen, liver తొలగిస్తాయి.",
+    "en": "Old red cells are removed mainly by the spleen and liver.",
+    "start": 1908.84,
+    "end": 1914.02
+   },
+   {
+    "n": "213",
+    "key": "rq.ans.13",
+    "te": "సరైన జవాబు, surface, అంటే ఉపరితలం.",
+    "en": "The correct answer is Surface.",
+    "start": 1914.58,
+    "end": 1918.24
+   },
+   {
+    "n": "214",
+    "key": "rq.why.13",
+    "te": "ఎర్ర రక్త కణాలకి nucleus ఉండదు. Antigens కణం surface మీద ఉంటాయి.",
+    "en": "Red blood cells have no nucleus; antigens sit on the cell surface.",
+    "start": 1918.76,
+    "end": 1924.23
+   },
+   {
+    "n": "215",
+    "key": "rq.ans.14",
+    "te": "సరైన జవాబు, O positive, ఇంకా B positive.",
+    "en": "The correct answer is O+ and B+.",
+    "start": 1924.36,
+    "end": 1928.1
+   },
+   {
+    "n": "216",
+    "key": "rq.why.14",
+    "te": "O positive, B positive రెండూ కలిపి, పది మంది Indians లో సుమారు ఆరుగురికి ఉంటాయి.",
+    "en": "Together, O+ and B+ make up about 6 in 10 Indians.",
+    "start": 1928.66,
+    "end": 1934.99
+   },
+   {
+    "n": "217",
+    "key": "rq.ans.15",
+    "te": "సరైన జవాబు, October first.",
+    "en": "The correct answer is 1 October.",
+    "start": 1935.55,
+    "end": 1938.14
+   },
+   {
+    "n": "218",
+    "key": "rq.why.15",
+    "te": "ప్రతి సంవత్సరం October first న దీన్ని జరుపుకుంటారు.",
+    "en": "It is celebrated every year on 1 October.",
+    "start": 1938.68,
+    "end": 1942.7
+   }
+  ]
+ }
+]
