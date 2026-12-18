@@ -1,0 +1,3581 @@
+[
+ {
+  "n": "001",
+  "key": "organ.heart",
+  "en": "Let's start with the heart. Make a fist with your hand and look at it. That's roughly how big your heart is! The heart is a strong muscle that pumps blood to every part of your body, through tubes called blood vessels. Inside, it has four rooms, called chambers. The two on top are the atria, and the two at the bottom are the ventricles. Think of it like a house with two rooms upstairs and two rooms downstairs.",
+  "before": 18.74,
+  "after": 48.14,
+  "start": 19.02,
+  "end": 47.2,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "bio",
+   "explorer",
+   "english",
+   "narration",
+   "script",
+   "each",
+   "numbered",
+   "paragraph",
+   "is",
+   "1",
+   "audio",
+   "clip",
+   "read",
+   "them",
+   "in",
+   "order",
+   "clean",
+   "text",
+   "for",
+   "each",
+   "part",
+   "without",
+   "numbers",
+   "is",
+   "in",
+   "the",
+   "paste",
+   "folder",
+   "part",
+   "0",
+   "1",
+   "the",
+   "4",
+   "organs",
+   "0",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "n": "002",
+  "key": "fact.heart.0",
+  "en": "Here's a cool fact. Your heart pumps about five litres of blood every single minute. That's like filling five one-litre water bottles, every minute, all day and all night, without ever taking a break!",
+  "before": 49.26,
+  "after": 63.9,
+  "start": 49.44,
+  "end": 63.16,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "0",
+   "2"
+  ]
+ },
+ {
+  "n": "003",
+  "key": "fact.heart.1",
+  "en": "Put your ear on a friend's chest, and you'll hear lub-dub, lub-dub. That sound is not the muscle squeezing. It's the heart valves snapping shut, like doors closing behind the blood.",
+  "before": 64.8,
+  "after": 78.14,
+  "start": 65.12,
+  "end": 77.52,
+  "score": 0.97,
+  "missing": [
+   "youll"
+  ],
+  "extra": [
+   "0",
+   "0",
+   "3",
+   "will"
+  ]
+ },
+ {
+  "n": "004",
+  "key": "fact.heart.2",
+  "en": "Did you know? The left ventricle has the thickest wall of all. Why? Because it has the hardest job. It pushes blood all the way up to your head and down to your toes. It's like a water pump that has to send water to the top floor of a tall building, so it needs to be extra strong.",
+  "before": 79.22,
+  "after": 97.84,
+  "start": 79.48,
+  "end": 97.16,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "0",
+   "4"
+  ]
+ },
+ {
+  "n": "005",
+  "key": "organ.liver",
+  "en": "Now meet the liver. It's the biggest organ inside your body, about as heavy as a one and a half litre bottle of water. It sits on the upper right side of your belly, tucked under your ribs. The liver is like the body's busy factory. It cleans the blood, makes a juice called bile to help digest oily food, and stores energy and vitamins for later.",
+  "before": 98.78,
+  "after": 121.98,
+  "start": 99.26,
+  "end": 121.32,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "n": "006",
+  "key": "fact.liver.0",
+  "en": "Here's something amazing. The liver can grow back! Even if only a small piece is left, it can grow back to nearly full size. That's why a parent can donate part of their liver to their child, and both livers grow back.",
+  "before": 122.98,
+  "after": 137.1,
+  "start": 123.52,
+  "end": 136.38,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "0",
+   "6"
+  ]
+ },
+ {
+  "n": "007",
+  "key": "fact.liver.1",
+  "en": "When you eat something oily, like a samosa or a puri, your body needs bile to break down the fat. Bile is stored in a small green bag called the gallbladder, which waits under the liver and squeezes the bile out when food arrives.",
+  "before": 138.28,
+  "after": 154.9,
+  "start": 138.86,
+  "end": 153.98,
+  "score": 0.98,
+  "missing": [
+   "gallbladder"
+  ],
+  "extra": [
+   "0",
+   "0",
+   "7",
+   "bladder"
+  ]
+ },
+ {
+  "n": "008",
+  "key": "fact.liver.2",
+  "en": "The liver is like a savings bank for sugar. When you eat more sugar than you need, the liver stores it as glycogen. Later, when you're running a race or you've skipped a meal, the liver turns it back into sugar to give you energy.",
+  "before": 155.96,
+  "after": 171.66,
+  "start": 156.32,
+  "end": 170.96,
+  "score": 0.96,
+  "missing": [
+   "youre",
+   "youve"
+  ],
+  "extra": [
+   "0",
+   "0",
+   "8",
+   "are",
+   "have"
+  ]
+ },
+ {
+  "n": "009",
+  "key": "organ.kidney",
+  "en": "These are the kidneys. You have two of them, shaped like beans, at the back of your belly, one on each side of your backbone. Put your hands on your waist with your thumbs pointing back. Your kidneys are just above your thumbs. They work like the water purifier in your kitchen. They clean the blood, take out waste and extra water, and send it out as urine. They also keep just the right amount of salt and water in your body.",
+  "before": 172.7,
+  "after": 199.14,
+  "start": 173.04,
+  "end": 198.42,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "0",
+   "9"
+  ]
+ },
+ {
+  "n": "010",
+  "key": "fact.kidney.0",
+  "en": "Fun fact. Your right kidney sits a little lower than your left one. That's because the big liver sits right on top of it, and pushes it down a little, like a heavy bag on a shelf.",
+  "before": 199.98,
+  "after": 212.18,
+  "start": 200.38,
+  "end": 211.4,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "1",
+   "0"
+  ]
+ },
+ {
+  "n": "011",
+  "key": "fact.kidney.1",
+  "en": "Each kidney has about ten lakh tiny filters, called nephrons. Ten lakh! If you counted one every second without stopping, it would take you more than eleven days.",
+  "before": 213.18,
+  "after": 225.88,
+  "start": 213.62,
+  "end": 225.16,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "1",
+   "1"
+  ]
+ },
+ {
+  "n": "012",
+  "key": "fact.kidney.2",
+  "en": "Did you know that a person can live a completely healthy life with just one kidney? That's why someone can give one of their kidneys to save a family member's life.",
+  "before": 226.72,
+  "after": 237.74,
+  "start": 227.18,
+  "end": 237.06,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "1",
+   "2"
+  ]
+ },
+ {
+  "n": "013",
+  "key": "organ.lung",
+  "en": "These are your lungs. Take a deep breath in, and feel your chest rise. That's your two lungs filling up with air. Air comes in through your windpipe, called the trachea. Then it splits into smaller and smaller tubes, like the branches of a tree. At the very ends are tiny air bags called alveoli. That's where oxygen goes into your blood, and carbon dioxide comes out, so you can breathe it away.",
+  "before": 238.68,
+  "after": 265.56,
+  "start": 238.98,
+  "end": 264.86,
+  "score": 0.95,
+  "missing": [
+   "very",
+   "ends",
+   "air",
+   "bags"
+  ],
+  "extra": [
+   "0",
+   "1",
+   "3"
+  ]
+ },
+ {
+  "n": "014",
+  "key": "fact.lung.0",
+  "en": "Your left lung is a little smaller than your right lung. Why? It has to share space with the heart, which leans slightly to the left. It's like two friends sharing a bench, and one moves over to make room.",
+  "before": 266.46,
+  "after": 280.78,
+  "start": 266.9,
+  "end": 280.16,
+  "score": 0.7,
+  "missing": [
+   "little",
+   "smaller",
+   "than",
+   "your",
+   "right",
+   "lung",
+   "why",
+   "it",
+   "has",
+   "to",
+   "share",
+   "space"
+  ],
+  "extra": [
+   "0",
+   "1",
+   "4"
+  ]
+ },
+ {
+  "n": "015",
+  "key": "fact.lung.1",
+  "en": "If you could open up all the tiny alveoli in your lungs and spread them out flat, they would cover a huge area, about as big as a tennis court!",
+  "before": 281.78,
+  "after": 293.02,
+  "start": 282.26,
+  "end": 292.3,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "1",
+   "5"
+  ]
+ },
+ {
+  "n": "016",
+  "key": "fact.lung.2",
+  "en": "Under your lungs is a dome-shaped muscle called the diaphragm. Every time you breathe in, it pulls down and air rushes in. Have you ever had hiccups? That's your diaphragm suddenly jumping!",
+  "before": 293.9,
+  "after": 306.8,
+  "start": 294.34,
+  "end": 306.12,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "1",
+   "6"
+  ]
+ },
+ {
+  "n": "017",
+  "key": "journey.heart",
+  "en": "Stop one, the heart! Every time it beats, it pushes blood out through a big red pipe called the aorta. Hold on tight, we're riding along with the blood. Next stop, the liver!",
+  "before": 311.88,
+  "after": 324.28,
+  "start": 312.28,
+  "end": 323.64,
+  "score": 0.97,
+  "missing": [
+   "were"
+  ],
+  "extra": [
+   "part",
+   "0",
+   "2",
+   "body",
+   "journey",
+   "and",
+   "heart",
+   "story",
+   "0",
+   "1",
+   "7",
+   "are"
+  ]
+ },
+ {
+  "n": "018",
+  "key": "journey.liver",
+  "en": "Stop two, the liver! After you eat, blood full of food from your intestines comes straight here first. The liver is like the security check at an airport. It cleans the blood, removes harmful things, and keeps the useful nutrients. Next stop, the kidneys!",
+  "before": 325.16,
+  "after": 343.36,
+  "start": 325.64,
+  "end": 342.4,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "1",
+   "8"
+  ]
+ },
+ {
+  "n": "019",
+  "key": "journey.kidney",
+  "en": "Stop three, the kidneys! They filter all of your blood many times every day, like a water purifier that never switches off. The waste goes down to the bladder. Now the blood travels back up, through the heart, to the lungs!",
+  "before": 344.16,
+  "after": 359.24,
+  "start": 344.46,
+  "end": 358.58,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "1",
+   "9"
+  ]
+ },
+ {
+  "n": "020",
+  "key": "journey.lung",
+  "en": "Stop four, the lungs! Here the blood drops off carbon dioxide, like dropping off the rubbish, and picks up fresh oxygen. Then it rushes back to the heart, and the whole journey starts again. Your blood makes this full trip about once every minute!",
+  "before": 360.2,
+  "after": 376.7,
+  "start": 360.52,
+  "end": 376.06,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "2",
+   "0"
+  ]
+ },
+ {
+  "n": "021",
+  "key": "story.0",
+  "en": "Our story begins here. Used blood, which has already given away its oxygen, comes back from the body through two big veins called the vena cava.",
+  "before": 377.58,
+  "after": 388.48,
+  "start": 377.94,
+  "end": 387.8,
+  "score": 0.96,
+  "missing": [
+   "cava"
+  ],
+  "extra": [
+   "0",
+   "2",
+   "1"
+  ]
+ },
+ {
+  "n": "022",
+  "key": "story.1",
+  "en": "The blood flows into the right atrium, the top right room of the heart. Think of it as the waiting room.",
+  "before": 389.28,
+  "after": 396.58,
+  "start": 389.64,
+  "end": 395.86,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "2",
+   "2"
+  ]
+ },
+ {
+  "n": "023",
+  "key": "story.2",
+  "en": "Now a valve opens, like a one-way door, and the blood drops down into the right ventricle.",
+  "before": 397.32,
+  "after": 404.12,
+  "start": 397.72,
+  "end": 403.6,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "n": "024",
+  "key": "story.3",
+  "en": "The right ventricle squeezes! It pushes the blood up the pulmonary artery to the lungs, to pick up fresh oxygen.",
+  "before": 405.02,
+  "after": 413.36,
+  "start": 405.42,
+  "end": 412.66,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "2",
+   "4"
+  ]
+ },
+ {
+  "n": "025",
+  "key": "story.4",
+  "en": "Now the blood is fresh and bright red, full of oxygen. It comes back from the lungs through the pulmonary veins.",
+  "before": 414.16,
+  "after": 422.04,
+  "start": 414.66,
+  "end": 421.24,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "2",
+   "5"
+  ]
+ },
+ {
+  "n": "026",
+  "key": "story.5",
+  "en": "It fills the left atrium, the top left room of the heart.",
+  "before": 423,
+  "after": 428.14,
+  "start": 423.56,
+  "end": 427.56,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "2",
+   "6"
+  ]
+ },
+ {
+  "n": "027",
+  "key": "story.6",
+  "en": "Then it drops down into the left ventricle, the strongest room of the heart, with the thickest wall.",
+  "before": 429.14,
+  "after": 435.84,
+  "start": 429.48,
+  "end": 435.28,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "2",
+   "7"
+  ]
+ },
+ {
+  "n": "028",
+  "key": "story.7",
+  "en": "And now, the big squeeze! The left ventricle pushes the blood hard into the aorta, and out to your whole body, from your brain to your toes. And then the story starts all over again!",
+  "before": 436.76,
+  "after": 450.32,
+  "start": 437.08,
+  "end": 449.76,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "2",
+   "8"
+  ]
+ },
+ {
+  "n": "029",
+  "key": "part.heart.ra",
+  "en": "This is the right atrium. It's the collecting room for used blood, blood that has already given away its oxygen, coming back from the body.",
+  "before": 455.2,
+  "after": 464.6,
+  "start": 455.66,
+  "end": 463.94,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "part",
+   "0",
+   "3",
+   "inside",
+   "the",
+   "heart",
+   "and",
+   "lungs",
+   "0",
+   "2",
+   "9"
+  ]
+ },
+ {
+  "n": "030",
+  "key": "part.heart.rv",
+  "en": "This is the right ventricle. It pumps the used blood to the lungs, so it can pick up fresh oxygen. The lungs are right next door, so its wall doesn't need to be very thick.",
+  "before": 465.56,
+  "after": 477.82,
+  "start": 465.86,
+  "end": 477.14,
+  "score": 0.97,
+  "missing": [
+   "doesnt"
+  ],
+  "extra": [
+   "0",
+   "3",
+   "0",
+   "not"
+  ]
+ },
+ {
+  "n": "031",
+  "key": "part.heart.la",
+  "en": "This is the left atrium. It receives fresh, oxygen-rich blood coming back from the lungs.",
+  "before": 478.62,
+  "after": 485.56,
+  "start": 479.12,
+  "end": 484.86,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "3",
+   "1"
+  ]
+ },
+ {
+  "n": "032",
+  "key": "part.heart.lv",
+  "en": "This is the left ventricle, the strongest room of the heart. Its thick muscle wall pumps blood all the way around your body. It's the heart's main engine.",
+  "before": 486.46,
+  "after": 496.72,
+  "start": 486.88,
+  "end": 496,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "3",
+   "2"
+  ]
+ },
+ {
+  "n": "033",
+  "key": "part.heart.aorta",
+  "en": "This is the aorta, the biggest artery in your body, about as wide as your thumb. It carries oxygen-rich blood from the heart out to the whole body.",
+  "before": 497.62,
+  "after": 508.54,
+  "start": 498.12,
+  "end": 507.82,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "3",
+   "3"
+  ]
+ },
+ {
+  "n": "034",
+  "key": "part.heart.vc",
+  "en": "This is the vena cava. These two big veins bring used blood back into the heart. One brings blood from your head and arms, and the other from the lower part of your body.",
+  "before": 509.48,
+  "after": 521.18,
+  "start": 509.9,
+  "end": 520.5,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "n": "035",
+  "key": "part.heart.pa",
+  "en": "This is the pulmonary artery. It carries used blood from the heart to the lungs. Here's a fun twist: it's an artery, but the blood inside it is low in oxygen.",
+  "before": 522.18,
+  "after": 534.22,
+  "start": 522.72,
+  "end": 533.4,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "3",
+   "5"
+  ]
+ },
+ {
+  "n": "036",
+  "key": "part.heart.pv",
+  "en": "These are the pulmonary veins. They bring fresh, oxygen-rich blood from the lungs back to the heart. Unlike most veins, they carry blood that is full of oxygen.",
+  "before": 535.02,
+  "after": 547.02,
+  "start": 535.52,
+  "end": 546.26,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "3",
+   "6"
+  ]
+ },
+ {
+  "n": "037",
+  "key": "part.heart.valve",
+  "en": "These are the valves. They are one-way doors that stop blood from flowing backwards, like a gate that only swings one way. When they snap shut, they make the lub-dub sound that doctors hear through a stethoscope.",
+  "before": 548.08,
+  "after": 562.66,
+  "start": 548.44,
+  "end": 561.88,
+  "score": 0.95,
+  "missing": [
+   "lub",
+   "dub"
+  ],
+  "extra": [
+   "0",
+   "3",
+   "7"
+  ]
+ },
+ {
+  "n": "038",
+  "key": "part.heart.septum",
+  "en": "This is the septum. It's a wall down the middle of the heart that keeps fresh blood and used blood apart, like a wall between two rooms, so they never mix.",
+  "before": 563.54,
+  "after": 574.78,
+  "start": 563.9,
+  "end": 574.02,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "3",
+   "8"
+  ]
+ },
+ {
+  "n": "039",
+  "key": "part.lung.trachea",
+  "en": "This is the trachea, also called the windpipe. It's the air tube from your throat down to your lungs. Gently feel the front of your neck. Those bumpy rings are made of cartilage, and they keep the tube open, like the rings on a vacuum cleaner pipe.",
+  "before": 575.62,
+  "after": 592.92,
+  "start": 576.06,
+  "end": 592.26,
+  "score": 0.98,
+  "missing": [
+   "windpipe"
+  ],
+  "extra": [
+   "0",
+   "3",
+   "9",
+   "pipe"
+  ]
+ },
+ {
+  "n": "040",
+  "key": "part.lung.bronchi",
+  "en": "These are the bronchi. At the bottom, the windpipe splits into two tubes, one for each lung, like a road splitting in two.",
+  "before": 593.94,
+  "after": 602.82,
+  "start": 594.22,
+  "end": 602.22,
+  "score": 0.96,
+  "missing": [
+   "windpipe"
+  ],
+  "extra": [
+   "0",
+   "4",
+   "0",
+   "pipe"
+  ]
+ },
+ {
+  "n": "041",
+  "key": "part.lung.bronchioles",
+  "en": "These are the bronchioles. Thousands of tiny tubes that keep branching, like the branches of a tree turned upside down.",
+  "before": 603.78,
+  "after": 612.64,
+  "start": 604.3,
+  "end": 611.94,
+  "score": 0.95,
+  "missing": [
+   "bronchioles"
+  ],
+  "extra": [
+   "0",
+   "4",
+   "1"
+  ]
+ },
+ {
+  "n": "042",
+  "key": "part.lung.alveoli",
+  "en": "These are the alveoli. Tiny air sacs that look like bunches of grapes. This is where the magic happens. Oxygen from the air you breathe passes into your blood, right here.",
+  "before": 613.64,
+  "after": 626.32,
+  "start": 614.02,
+  "end": 625.7,
+  "score": 0.97,
+  "missing": [
+   "sacs"
+  ],
+  "extra": [
+   "0",
+   "4",
+   "2"
+  ]
+ },
+ {
+  "n": "043",
+  "key": "part.lung.diaphragm",
+  "en": "This is the diaphragm, a dome-shaped muscle under your lungs. When it moves down, air is pulled in. When it moves up, air is pushed out. Put your hand on your tummy and breathe deeply. You can feel it working!",
+  "before": 627.22,
+  "after": 641.58,
+  "start": 627.78,
+  "end": 640.86,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "4",
+   "3"
+  ]
+ },
+ {
+  "n": "044",
+  "key": "part.lung.rlung",
+  "en": "This is the right lung. It's the bigger one, with three parts called lobes.",
+  "before": 642.54,
+  "after": 648.78,
+  "start": 643.02,
+  "end": 648.2,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "4",
+   "4"
+  ]
+ },
+ {
+  "n": "045",
+  "key": "part.lung.llung",
+  "en": "This is the left lung. It's smaller, with only two lobes, and it has a little dent where the heart fits in.",
+  "before": 649.78,
+  "after": 658.16,
+  "start": 650.3,
+  "end": 657.52,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "n": "046",
+  "key": "part.lung.capillary",
+  "en": "These are capillaries, super thin blood vessels wrapped around each air sac. They're so thin that red blood cells pass through them in single file, one at a time. Here, oxygen goes into the blood, and carbon dioxide comes out.",
+  "before": 658.98,
+  "after": 675.96,
+  "start": 659.36,
+  "end": 675.3,
+  "score": 0.97,
+  "missing": [
+   "theyre"
+  ],
+  "extra": [
+   "0",
+   "4",
+   "6",
+   "are"
+  ]
+ },
+ {
+  "n": "047",
+  "key": "part.liver.rlobe",
+  "en": "This is the right lobe, the bigger part of the liver. It does most of the liver's work.",
+  "before": 680.46,
+  "after": 686.76,
+  "start": 680.84,
+  "end": 686.12,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "part",
+   "0",
+   "4",
+   "inside",
+   "the",
+   "liver",
+   "and",
+   "kidney",
+   "0",
+   "4",
+   "7"
+  ]
+ },
+ {
+  "n": "048",
+  "key": "part.liver.llobe",
+  "en": "This is the left lobe, the smaller part of the liver. It reaches across towards the stomach.",
+  "before": 687.72,
+  "after": 693.74,
+  "start": 688.22,
+  "end": 693.02,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "4",
+   "8"
+  ]
+ },
+ {
+  "n": "049",
+  "key": "part.liver.gall",
+  "en": "This is the gallbladder, a small green bag under the liver. It stores bile and waits. When you eat something oily, like a vada or fried chips, it squeezes the bile out to help digest the fat.",
+  "before": 694.74,
+  "after": 709.3,
+  "start": 695.28,
+  "end": 708.68,
+  "score": 0.92,
+  "missing": [
+   "waits",
+   "a",
+   "vada"
+  ],
+  "extra": [
+   "0",
+   "4",
+   "9"
+  ]
+ },
+ {
+  "n": "050",
+  "key": "part.liver.portal",
+  "en": "This is the hepatic portal vein. It brings blood full of digested food from the intestines straight to the liver, so the liver can check it first, before it goes to the rest of the body.",
+  "before": 710.2,
+  "after": 722.44,
+  "start": 710.72,
+  "end": 721.76,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "0"
+  ]
+ },
+ {
+  "n": "051",
+  "key": "part.liver.artery",
+  "en": "This is the hepatic artery. It brings fresh, oxygen-rich blood to the liver cells, because the hard-working liver needs oxygen too.",
+  "before": 723.58,
+  "after": 734,
+  "start": 724.16,
+  "end": 733.34,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "1"
+  ]
+ },
+ {
+  "n": "052",
+  "key": "part.liver.ivc",
+  "en": "This is the inferior vena cava. It takes the cleaned blood from the liver back up to the heart.",
+  "before": 734.98,
+  "after": 742.34,
+  "start": 735.36,
+  "end": 741.6,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "2"
+  ]
+ },
+ {
+  "n": "053",
+  "key": "part.liver.duct",
+  "en": "This is the bile duct. It's the tube that carries bile to the small intestine. Bile breaks fat into tiny drops, just like soap breaks up the grease on an oily plate.",
+  "before": 743.18,
+  "after": 755.38,
+  "start": 743.58,
+  "end": 754.74,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "3"
+  ]
+ },
+ {
+  "n": "054",
+  "key": "part.liver.lobule",
+  "en": "These are the lobules. The liver is made of millions of tiny six-sided units, a bit like the cells of a honeycomb. Each one is a small workshop that cleans the blood.",
+  "before": 756.56,
+  "after": 769.12,
+  "start": 757.04,
+  "end": 768.44,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "4"
+  ]
+ },
+ {
+  "n": "055",
+  "key": "part.kidney.cortex",
+  "en": "This is the cortex, the outer layer of the kidney. This is where the blood is first filtered.",
+  "before": 770.04,
+  "after": 776.56,
+  "start": 770.52,
+  "end": 775.78,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "5"
+  ]
+ },
+ {
+  "n": "056",
+  "key": "part.kidney.medulla",
+  "en": "This is the medulla, with its cone-shaped pyramids. They are packed with tiny tubes that carry the filtered fluid inwards.",
+  "before": 777.46,
+  "after": 786.54,
+  "start": 777.92,
+  "end": 785.76,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "n": "057",
+  "key": "part.kidney.pelvis",
+  "en": "This is the renal pelvis. It works like a funnel, collecting urine from all the pyramids.",
+  "before": 787.5,
+  "after": 794.52,
+  "start": 787.92,
+  "end": 793.74,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "7"
+  ]
+ },
+ {
+  "n": "058",
+  "key": "part.kidney.ureter",
+  "en": "This is the ureter, a thin tube that carries urine down from the kidney to the bladder, drop by drop.",
+  "before": 795.42,
+  "after": 803.56,
+  "start": 796.06,
+  "end": 802.8,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "8"
+  ]
+ },
+ {
+  "n": "059",
+  "key": "part.kidney.rartery",
+  "en": "This is the renal artery. It brings blood that is carrying waste into the kidney, to be cleaned.",
+  "before": 804.98,
+  "after": 812.54,
+  "start": 805.56,
+  "end": 811.8,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "5",
+   "9"
+  ]
+ },
+ {
+  "n": "060",
+  "key": "part.kidney.rvein",
+  "en": "This is the renal vein. It carries the cleaned blood away from the kidney and back into the body.",
+  "before": 813.88,
+  "after": 821.14,
+  "start": 814.34,
+  "end": 820.34,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "6",
+   "0"
+  ]
+ },
+ {
+  "n": "061",
+  "key": "part.kidney.bladder",
+  "en": "This is the bladder, a stretchy bag that stores urine, like a balloon that fills up slowly. When it's full, you feel the need to go to the toilet.",
+  "before": 821.96,
+  "after": 832.32,
+  "start": 822.56,
+  "end": 831.56,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "6",
+   "1"
+  ]
+ },
+ {
+  "n": "062",
+  "key": "part.kidney.nephron",
+  "en": "This is a nephron, the tiny filter unit of the kidney. Each kidney has about ten lakh of them, all working at the same time.",
+  "before": 833.12,
+  "after": 842.8,
+  "start": 833.5,
+  "end": 842.14,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "6",
+   "2"
+  ]
+ },
+ {
+  "n": "063",
+  "key": "part.kidney.glom",
+  "en": "This is the glomerulus, a tiny ball of capillaries. Here, water and waste are squeezed out of the blood, a bit like tea passing through a strainer.",
+  "before": 843.76,
+  "after": 853.58,
+  "start": 844.34,
+  "end": 852.92,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "6",
+   "3"
+  ]
+ },
+ {
+  "n": "064",
+  "key": "part.kidney.bowman",
+  "en": "This is Bowman's capsule, a little cup wrapped around the glomerulus. It catches all the fluid that gets filtered out of the blood.",
+  "before": 854.5,
+  "after": 863.9,
+  "start": 854.88,
+  "end": 863.2,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "6",
+   "4"
+  ]
+ },
+ {
+  "n": "065",
+  "key": "part.kidney.tubule",
+  "en": "These are the tubule and the loop of Henle. These long tubes are smart. They take back the useful things, like water, sugar and salts, into the blood, so nothing good is wasted.",
+  "before": 864.78,
+  "after": 877.4,
+  "start": 865.24,
+  "end": 876.82,
+  "score": 0.97,
+  "missing": [
+   "henle"
+  ],
+  "extra": [
+   "0",
+   "6",
+   "5"
+  ]
+ },
+ {
+  "n": "066",
+  "key": "part.kidney.collect",
+  "en": "This is the collecting duct. It collects the leftover waste fluid. And that fluid is urine.",
+  "before": 879.16,
+  "after": 886.38,
+  "start": 879.72,
+  "end": 885.9,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "6",
+   "6"
+  ]
+ },
+ {
+  "n": "067",
+  "key": "howto.bodyquiz",
+  "en": "Welcome to the body quiz! You'll get ten questions, and twenty seconds for each one. Tap the answer you think is right. Don't worry if you get one wrong. After every answer, I'll tell you the right answer, and explain why. Ready? Let's go!",
+  "before": 890.58,
+  "after": 907.08,
+  "start": 890.92,
+  "end": 906.38,
+  "score": 0.91,
+  "missing": [
+   "youll",
+   "twenty",
+   "dont",
+   "ill"
+  ],
+  "extra": [
+   "0",
+   "5",
+   "body",
+   "quiz",
+   "0",
+   "6",
+   "7",
+   "will",
+   "not",
+   "i"
+  ]
+ },
+ {
+  "n": "068",
+  "key": "common.correct",
+  "en": "Correct! Well done!",
+  "before": 907.88,
+  "after": 910.58,
+  "start": 908.28,
+  "end": 909.88,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "6",
+   "8"
+  ]
+ },
+ {
+  "n": "069",
+  "key": "bq.ans.0",
+  "en": "Not quite. The right answer is the heart.",
+  "before": 911.68,
+  "after": 915.4,
+  "start": 912.14,
+  "end": 914.7,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "6",
+   "9"
+  ]
+ },
+ {
+  "n": "070",
+  "key": "bq.why.0",
+  "en": "The heart is a muscle that squeezes about seventy-two times every minute, pushing blood through your blood vessels. Put two fingers on your wrist, and you can feel each push as your pulse.",
+  "before": 916.38,
+  "after": 929.06,
+  "start": 916.78,
+  "end": 928.42,
+  "score": 0.94,
+  "missing": [
+   "seventy",
+   "2"
+  ],
+  "extra": [
+   "0",
+   "7",
+   "0"
+  ]
+ },
+ {
+  "n": "071",
+  "key": "bq.ans.1",
+  "en": "Good try! The right answer is four.",
+  "before": 930.14,
+  "after": 934.04,
+  "start": 930.4,
+  "end": 933.38,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "7",
+   "1"
+  ]
+ },
+ {
+  "n": "072",
+  "key": "bq.why.1",
+  "en": "The heart has four chambers. Two atria on top collect the blood, and two ventricles below pump it out. Just remember: two upstairs, two downstairs.",
+  "before": 934.92,
+  "after": 945.98,
+  "start": 935.2,
+  "end": 945.12,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "7",
+   "2"
+  ]
+ },
+ {
+  "n": "073",
+  "key": "bq.ans.2",
+  "en": "Oops, not this one. The right answer is the left ventricle.",
+  "before": 947.1,
+  "after": 951.84,
+  "start": 947.38,
+  "end": 951.32,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "7",
+   "3"
+  ]
+ },
+ {
+  "n": "074",
+  "key": "bq.why.2",
+  "en": "The left ventricle has to push blood to your whole body, from your head to your toes. That big job needs the strongest, thickest muscle wall.",
+  "before": 952.92,
+  "after": 963.62,
+  "start": 953.2,
+  "end": 962.9,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "7",
+   "4"
+  ]
+ },
+ {
+  "n": "075",
+  "key": "bq.ans.3",
+  "en": "Not quite. The right answer is the aorta.",
+  "before": 964.6,
+  "after": 969.24,
+  "start": 965.1,
+  "end": 968.38,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "7",
+   "5"
+  ]
+ },
+ {
+  "n": "076",
+  "key": "bq.why.3",
+  "en": "The aorta is the biggest artery in the body. It starts at the left ventricle and branches out to every part of you, like a main road splitting into smaller streets.",
+  "before": 970.18,
+  "after": 981.64,
+  "start": 970.7,
+  "end": 980.88,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "7",
+   "6"
+  ]
+ },
+ {
+  "n": "077",
+  "key": "bq.ans.4",
+  "en": "Good try! The right answer is the valves closing.",
+  "before": 982.76,
+  "after": 987.22,
+  "start": 983.1,
+  "end": 986.5,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "7",
+   "7"
+  ]
+ },
+ {
+  "n": "078",
+  "key": "bq.why.4",
+  "en": "When the valves snap shut to stop blood flowing backwards, they make the lub and the dub sounds. It's just like hearing a door shut.",
+  "before": 988.06,
+  "after": 997.82,
+  "start": 988.5,
+  "end": 997.12,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "7",
+   "8"
+  ]
+ },
+ {
+  "n": "079",
+  "key": "bq.ans.5",
+  "en": "Oops, not this one. The right answer is alveoli.",
+  "before": 998.72,
+  "after": 1003.44,
+  "start": 999.1,
+  "end": 1002.76,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "7",
+   "9"
+  ]
+ },
+ {
+  "n": "080",
+  "key": "bq.why.5",
+  "en": "Alveoli are tiny air sacs at the ends of the smallest air tubes. They look just like bunches of grapes, and your lungs have crores of them.",
+  "before": 1004.5,
+  "after": 1014.36,
+  "start": 1005.02,
+  "end": 1013.82,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "0"
+  ]
+ },
+ {
+  "n": "081",
+  "key": "bq.ans.6",
+  "en": "Not quite. The right answer is oxygen.",
+  "before": 1015.32,
+  "after": 1019.24,
+  "start": 1015.82,
+  "end": 1018.56,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "1"
+  ]
+ },
+ {
+  "n": "082",
+  "key": "bq.why.6",
+  "en": "We breathe in oxygen. In the alveoli, oxygen passes into the blood, and carbon dioxide passes out, so we can breathe it away. In with the good, out with the waste.",
+  "before": 1020.06,
+  "after": 1032.04,
+  "start": 1020.46,
+  "end": 1031.32,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "2"
+  ]
+ },
+ {
+  "n": "083",
+  "key": "bq.ans.7",
+  "en": "Good try! The right answer is the diaphragm.",
+  "before": 1033.14,
+  "after": 1036.88,
+  "start": 1033.54,
+  "end": 1036.38,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "3"
+  ]
+ },
+ {
+  "n": "084",
+  "key": "bq.why.7",
+  "en": "The diaphragm moves down to pull air into the lungs, and moves up to push air out. When you get hiccups, that's your diaphragm jumping suddenly.",
+  "before": 1037.94,
+  "after": 1048.5,
+  "start": 1038.28,
+  "end": 1047.68,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "4"
+  ]
+ },
+ {
+  "n": "085",
+  "key": "bq.ans.8",
+  "en": "Oops, not this one. The right answer is to make room for the heart.",
+  "before": 1049.46,
+  "after": 1055.32,
+  "start": 1050.06,
+  "end": 1054.58,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "5"
+  ]
+ },
+ {
+  "n": "086",
+  "key": "bq.why.8",
+  "en": "The heart sits slightly to the left of your chest, so the left lung makes room for it. That's why the left lung has a small dent and only two lobes, while the right lung has three.",
+  "before": 1056.16,
+  "after": 1068.4,
+  "start": 1056.7,
+  "end": 1067.78,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "6"
+  ]
+ },
+ {
+  "n": "087",
+  "key": "bq.ans.9",
+  "en": "Not quite. The right answer is the windpipe.",
+  "before": 1069.42,
+  "after": 1073.16,
+  "start": 1069.82,
+  "end": 1072.5,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "7"
+  ]
+ },
+ {
+  "n": "088",
+  "key": "bq.why.9",
+  "en": "The trachea carries air, so it's called the windpipe. Rings of cartilage keep it open, so it never gets squashed flat like a pinched straw.",
+  "before": 1074.06,
+  "after": 1085.28,
+  "start": 1074.56,
+  "end": 1084.62,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "8"
+  ]
+ },
+ {
+  "n": "089",
+  "key": "bq.ans.10",
+  "en": "Good try! The right answer is the liver.",
+  "before": 1086.16,
+  "after": 1090.22,
+  "start": 1086.66,
+  "end": 1089.6,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "8",
+   "9"
+  ]
+ },
+ {
+  "n": "090",
+  "key": "bq.why.10",
+  "en": "The liver is the biggest organ inside your body. It weighs about one and a half kilograms, about as heavy as a big bottle of water.",
+  "before": 1091.26,
+  "after": 1101.36,
+  "start": 1091.7,
+  "end": 1100.62,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "0"
+  ]
+ },
+ {
+  "n": "091",
+  "key": "bq.ans.11",
+  "en": "Oops, not this one. The right answer is the liver.",
+  "before": 1102.22,
+  "after": 1107.34,
+  "start": 1102.56,
+  "end": 1106.62,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "1"
+  ]
+ },
+ {
+  "n": "092",
+  "key": "bq.why.11",
+  "en": "The liver makes bile. Bile breaks fat into tiny drops so it can be digested, just like dish soap breaks up the oil on a plate.",
+  "before": 1108.16,
+  "after": 1117.72,
+  "start": 1108.6,
+  "end": 1116.98,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "2"
+  ]
+ },
+ {
+  "n": "093",
+  "key": "bq.ans.12",
+  "en": "Not quite. The right answer is the gallbladder.",
+  "before": 1118.78,
+  "after": 1122.92,
+  "start": 1119.14,
+  "end": 1122.22,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "3"
+  ]
+ },
+ {
+  "n": "094",
+  "key": "bq.why.12",
+  "en": "Bile is made in the liver, but it's stored in the gallbladder, a small bag under the liver. It waits there until you eat, especially oily food.",
+  "before": 1123.74,
+  "after": 1134.28,
+  "start": 1124.04,
+  "end": 1133.64,
+  "score": 0.96,
+  "missing": [
+   "waits"
+  ],
+  "extra": [
+   "0",
+   "9",
+   "4"
+  ]
+ },
+ {
+  "n": "095",
+  "key": "bq.ans.13",
+  "en": "Good try! The right answer is the liver.",
+  "before": 1135.18,
+  "after": 1139.12,
+  "start": 1135.76,
+  "end": 1138.62,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "5"
+  ]
+ },
+ {
+  "n": "096",
+  "key": "bq.why.13",
+  "en": "The liver is the organ that can grow back. Its cells can divide and replace lost parts. That is why a parent can donate part of their liver to their child, and both livers grow back.",
+  "before": 1140.32,
+  "after": 1152.98,
+  "start": 1140.92,
+  "end": 1152.26,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "6"
+  ]
+ },
+ {
+  "n": "097",
+  "key": "bq.ans.14",
+  "en": "Oops, not this one. The right answer is glycogen.",
+  "before": 1154.02,
+  "after": 1158.54,
+  "start": 1154.36,
+  "end": 1157.9,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "7"
+  ]
+ },
+ {
+  "n": "098",
+  "key": "bq.why.14",
+  "en": "Extra sugar from your food is joined into long chains called glycogen, and stored in the liver. It's like keeping a snack in your bag for later. When you need energy, the liver turns it back into sugar.",
+  "before": 1159.56,
+  "after": 1173.1,
+  "start": 1160.06,
+  "end": 1172.42,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "8"
+  ]
+ },
+ {
+  "n": "099",
+  "key": "bq.ans.15",
+  "en": "Not quite. The right answer is the kidney.",
+  "before": 1174.1,
+  "after": 1178.62,
+  "start": 1174.5,
+  "end": 1177.9,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "9"
+  ]
+ },
+ {
+  "n": "100",
+  "key": "bq.why.15",
+  "en": "The kidneys filter waste and extra water out of your blood, and send it out as urine. That's why drinking enough water keeps your kidneys happy.",
+  "before": 1179.34,
+  "after": 1190.6,
+  "start": 1179.8,
+  "end": 1189.5,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "100"
+  ]
+ },
+ {
+  "n": "101",
+  "key": "bq.ans.16",
+  "en": "Good try! The right answer is the nephron.",
+  "before": 1191.28,
+  "after": 1195.44,
+  "start": 1191.6,
+  "end": 1194.82,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "9",
+   "9"
+  ]
+ },
+ {
+  "n": "102",
+  "key": "bq.why.16",
+  "en": "Each kidney has about ten lakh nephrons, and every nephron is one tiny filter. Together, they clean all your blood many times a day.",
+  "before": 1196.56,
+  "after": 1206.84,
+  "start": 1196.9,
+  "end": 1206.16,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "10",
+   "2"
+  ]
+ },
+ {
+  "n": "103",
+  "key": "bq.ans.17",
+  "en": "Oops, not this one. The right answer is the ureter.",
+  "before": 1207.72,
+  "after": 1212.28,
+  "start": 1208,
+  "end": 1211.58,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "10",
+   "3"
+  ]
+ },
+ {
+  "n": "104",
+  "key": "bq.why.17",
+  "en": "The ureter is a thin tube that runs from each kidney down to the bladder. Don't mix it up with the urethra, which carries urine out of the body.",
+  "before": 1213.26,
+  "after": 1223.94,
+  "start": 1213.64,
+  "end": 1223.22,
+  "score": 0.93,
+  "missing": [
+   "dont",
+   "urethra"
+  ],
+  "extra": [
+   "0",
+   "10",
+   "4",
+   "not"
+  ]
+ },
+ {
+  "n": "105",
+  "key": "bq.ans.18",
+  "en": "Not quite. The right answer is the right kidney.",
+  "before": 1225.32,
+  "after": 1230,
+  "start": 1225.98,
+  "end": 1229.16,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "10",
+   "5"
+  ]
+ },
+ {
+  "n": "106",
+  "key": "bq.why.18",
+  "en": "The right kidney sits a little lower, because the big liver sits right above it and pushes it down.",
+  "before": 1231.22,
+  "after": 1239.02,
+  "start": 1231.8,
+  "end": 1238.34,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "10",
+   "6"
+  ]
+ },
+ {
+  "n": "107",
+  "key": "bq.ans.19",
+  "en": "Good try! The right answer is two.",
+  "before": 1239.98,
+  "after": 1242.86,
+  "start": 1240.38,
+  "end": 1242.86,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "0",
+   "10",
+   "7"
+  ]
+ },
+ {
+  "n": "108",
+  "key": "bq.why.19",
+  "en": "Most people have two kidneys, one on each side of the backbone. But even one healthy kidney is enough to live a normal life.",
+  "before": 1244.14,
+  "after": 1253.88,
+  "start": 1244.96,
+  "end": 1253.28,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "108"
+  ]
+ },
+ {
+  "n": "109",
+  "key": "howto.puzzle",
+  "en": "Time for the organ puzzle! Drag each organ to its correct place in the body. Or, tap an organ first, and then tap where it goes. Each time you get one right, I'll tell you where that organ lives.",
+  "before": 1258.16,
+  "after": 1272.32,
+  "start": 1258.56,
+  "end": 1271.48,
+  "score": 0.97,
+  "missing": [
+   "ill"
+  ],
+  "extra": [
+   "0",
+   "6",
+   "organ",
+   "puzzle",
+   "109",
+   "i"
+  ]
+ },
+ {
+  "n": "110",
+  "key": "place.heart",
+  "en": "Yes, that's right! The heart sits in the middle of your chest, tilted a little to the left, between your two lungs. That's why you feel your heartbeat best just left of the middle of your chest.",
+  "before": 1272.88,
+  "after": 1287.1,
+  "start": 1273.66,
+  "end": 1285.5,
+  "score": 0.97,
+  "missing": [
+   "tilted"
+  ],
+  "extra": [
+   "110",
+   "it"
+  ]
+ },
+ {
+  "n": "111",
+  "key": "place.lung",
+  "en": "Yes! The two lungs fill most of your chest. They sit safe inside your rib cage, which works like a strong helmet for them.",
+  "before": 1287.66,
+  "after": 1296.28,
+  "start": 1287.94,
+  "end": 1295.66,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "111"
+  ]
+ },
+ {
+  "n": "112",
+  "key": "place.liver",
+  "en": "Correct! The liver is on the upper right side of your belly, just under the diaphragm, and protected by your lower ribs.",
+  "before": 1296.86,
+  "after": 1306.4,
+  "start": 1297.62,
+  "end": 1305.04,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "112"
+  ]
+ },
+ {
+  "n": "113",
+  "key": "place.kidney",
+  "en": "Correct! The kidneys sit at the back of your belly, one on each side of your backbone, just around your waist.",
+  "before": 1307.04,
+  "after": 1315.4,
+  "start": 1307.46,
+  "end": 1314.2,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "113"
+  ]
+ },
+ {
+  "n": "114",
+  "key": "miss.heart",
+  "en": "Hmm, not there. The heart lives somewhere else. Think about where you feel your heartbeat. Try again!",
+  "before": 1316.04,
+  "after": 1324.3,
+  "start": 1316.58,
+  "end": 1323.6,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "114"
+  ]
+ },
+ {
+  "n": "115",
+  "key": "miss.lung",
+  "en": "Not there. The lungs live somewhere else. Take a deep breath, and notice which part of you rises. Try again!",
+  "before": 1324.96,
+  "after": 1333.78,
+  "start": 1325.78,
+  "end": 1332.88,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "115"
+  ]
+ },
+ {
+  "n": "116",
+  "key": "miss.liver",
+  "en": "Not there. The liver lives somewhere else. Here's a hint: it's on the right side, under the ribs. Try again!",
+  "before": 1334.5,
+  "after": 1343.28,
+  "start": 1335.16,
+  "end": 1342.34,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "116"
+  ]
+ },
+ {
+  "n": "117",
+  "key": "miss.kidney",
+  "en": "Not there. The kidneys live somewhere else. Here's a hint: they're at the back, near your waist. Try again!",
+  "before": 1344,
+  "after": 1353.48,
+  "start": 1344.66,
+  "end": 1352.32,
+  "score": 0.95,
+  "missing": [
+   "theyre"
+  ],
+  "extra": [
+   "117",
+   "are"
+  ]
+ },
+ {
+  "n": "118",
+  "key": "puzzle.done",
+  "en": "Brilliant! All the organs are in the right place. You'd make a great doctor!",
+  "before": 1354.2,
+  "after": 1360.08,
+  "start": 1354.6,
+  "end": 1359.42,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "118"
+  ]
+ },
+ {
+  "n": "119",
+  "key": "howto.learn",
+  "en": "Welcome to the 3D Cell Lab! Choose a blood group, and watch closely. You'll see little markers called antigens appear on the red blood cell, and antibodies floating in the plasma around it. Think of antigens as name tags on the cell, and antibodies as security guards that attack any name tag they don't recognise. Below the cell, try the transfusion test. Pour donor blood into the patient, and see if the guards attack and clump the cells. Then, become a typing detective, and work out a mystery blood group!",
+  "before": 1368.14,
+  "after": 1404.86,
+  "start": 1368.56,
+  "end": 1403.98,
+  "score": 0.96,
+  "missing": [
+   "3d",
+   "youll",
+   "dont",
+   "recognise"
+  ],
+  "extra": [
+   "part",
+   "07",
+   "blood",
+   "introductions",
+   "transfusion",
+   "test",
+   "and",
+   "typing",
+   "detective",
+   "119",
+   "3",
+   "will",
+   "not"
+  ]
+ },
+ {
+  "n": "120",
+  "key": "howto.donate",
+  "en": "Who can give blood to whom? Tap any blood group on the wheel, and I'll tell you who that person can give blood to, and who they can receive blood from.",
+  "before": 1405.46,
+  "after": 1416.88,
+  "start": 1406.04,
+  "end": 1415.24,
+  "score": 0.97,
+  "missing": [
+   "ill"
+  ],
+  "extra": [
+   "120",
+   "i"
+  ]
+ },
+ {
+  "n": "121",
+  "key": "howto.game",
+  "en": "Welcome to Blood Bank Hero! A patient urgently needs blood, and you're in charge. Drag a safe blood bag onto the patient, or just tap the bag. You have three lives, so choose carefully. A safe bag saves the patient. After each patient, I'll explain why that bag was safe or dangerous.",
+  "before": 1417.48,
+  "after": 1440.02,
+  "start": 1417.76,
+  "end": 1438.5,
+  "score": 0.96,
+  "missing": [
+   "youre",
+   "ill"
+  ],
+  "extra": [
+   "121",
+   "are",
+   "i"
+  ]
+ },
+ {
+  "n": "122",
+  "key": "howto.family",
+  "en": "Welcome to Family Genes! Every child gets one blood group gene from their mother, and one from their father. That's why a child can sometimes have a different blood group from both parents. Pick every blood group the baby could have, then press check. I'll explain which genes each parent can pass on.",
+  "before": 1440.7,
+  "after": 1462.08,
+  "start": 1441.04,
+  "end": 1461.2,
+  "score": 0.98,
+  "missing": [
+   "ill"
+  ],
+  "extra": [
+   "122",
+   "i"
+  ]
+ },
+ {
+  "n": "123",
+  "key": "howto.bloodquiz",
+  "en": "Welcome to the Blood Quiz! You'll get ten questions, with twenty seconds for each one. After every answer, I'll tell you the right answer, and why it's right. Ready? Let's begin!",
+  "before": 1462.76,
+  "after": 1476.86,
+  "start": 1463.54,
+  "end": 1475.46,
+  "score": 0.9,
+  "missing": [
+   "youll",
+   "twenty",
+   "ill"
+  ],
+  "extra": [
+   "123",
+   "will",
+   "i"
+  ]
+ },
+ {
+  "n": "124",
+  "key": "howto.india",
+  "en": "Blood groups in India. Here, O positive and B positive are the most common blood groups. Together, they make up about six out of every ten people. Rh negative groups are rare, only about five out of every hundred people. That's why blood banks are always looking for Rh negative donors.",
+  "before": 1477.54,
+  "after": 1498.82,
+  "start": 1477.86,
+  "end": 1498,
+  "score": 0.94,
+  "missing": [
+   "rh",
+   "hundred",
+   "rh"
+  ],
+  "extra": [
+   "124",
+   "edge",
+   "edge"
+  ]
+ },
+ {
+  "n": "125",
+  "key": "mix.safe",
+  "en": "Safe! Look, the donor cells are floating freely. They don't carry any antigen that the patient's own cells don't already have, so the antibodies have nothing to attack. This transfusion is safe.",
+  "before": 1499.58,
+  "after": 1516.32,
+  "start": 1500.38,
+  "end": 1514.82,
+  "score": 0.94,
+  "missing": [
+   "dont",
+   "dont"
+  ],
+  "extra": [
+   "125",
+   "not",
+   "not"
+  ]
+ },
+ {
+  "n": "126",
+  "key": "mix.A",
+  "en": "Danger! The patient's anti-A antibodies grab hold of the donor cells, and the cells clump together. This clumping is called agglutination. In a real hospital, it could block blood vessels and make the patient very sick.",
+  "before": 1517.08,
+  "after": 1533.52,
+  "start": 1517.68,
+  "end": 1532.54,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "126"
+  ]
+ },
+ {
+  "n": "127",
+  "key": "mix.B",
+  "en": "Danger! The patient's anti-B antibodies grab hold of the donor cells, and the cells clump together. This clumping is called agglutination. In a real hospital, it could block blood vessels and make the patient very sick.",
+  "before": 1534.24,
+  "after": 1550.48,
+  "start": 1535.3,
+  "end": 1549.64,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "127"
+  ]
+ },
+ {
+  "n": "128",
+  "key": "mix.D",
+  "en": "Danger! The donor cells carry the D antigen, which means they're Rh positive. An Rh negative patient's body can make antibodies against it. So an Rh negative patient must get Rh negative blood.",
+  "before": 1551.2,
+  "after": 1567.8,
+  "start": 1552.28,
+  "end": 1566.14,
+  "score": 0.85,
+  "missing": [
+   "theyre",
+   "rh",
+   "rh",
+   "rh",
+   "rh"
+  ],
+  "extra": [
+   "128",
+   "are",
+   "edge",
+   "edge",
+   "edge",
+   "edge"
+  ]
+ },
+ {
+  "n": "129",
+  "key": "det.right",
+  "en": "Correct! Great detective work!",
+  "before": 1568.52,
+  "after": 1571.4,
+  "start": 1568.76,
+  "end": 1570.7,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "129"
+  ]
+ },
+ {
+  "n": "130",
+  "key": "det.wrong",
+  "en": "Not quite. Look carefully at which drops clumped, and which stayed smooth.",
+  "before": 1571.92,
+  "after": 1579.84,
+  "start": 1572.88,
+  "end": 1578.26,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "130"
+  ]
+ },
+ {
+  "n": "131",
+  "key": "det.A+",
+  "en": "Here's how we know. Anti-A clumped, so the cells have the A antigen. Anti-B stayed smooth, so there is no B antigen. Anti-D clumped, so the blood is Rh positive. Put it all together, and the blood group is A positive. This is exactly how a hospital lab tests your blood group.",
+  "before": 1580.48,
+  "after": 1602.24,
+  "start": 1580.82,
+  "end": 1600.86,
+  "score": 0.98,
+  "missing": [
+   "rh"
+  ],
+  "extra": [
+   "131",
+   "edge"
+  ]
+ },
+ {
+  "n": "132",
+  "key": "det.A−",
+  "en": "Here's how we know. Anti-A clumped, so the cells have the A antigen. Anti-B stayed smooth, so there is no B antigen. Anti-D stayed smooth, so the blood is Rh negative. Put it all together, and the blood group is A negative. This is exactly how a hospital lab tests your blood group.",
+  "before": 1602.88,
+  "after": 1624.52,
+  "start": 1603.1,
+  "end": 1623.32,
+  "score": 0.98,
+  "missing": [
+   "rh"
+  ],
+  "extra": [
+   "132",
+   "edge"
+  ]
+ },
+ {
+  "n": "133",
+  "key": "det.B+",
+  "en": "Here's how we know. Anti-A stayed smooth, so the cells have no A antigen. Anti-B clumped, so there is a B antigen. Anti-D clumped, so the blood is Rh positive. Put it all together, and the blood group is B positive. This is exactly how a hospital lab tests your blood group.",
+  "before": 1625.16,
+  "after": 1646.88,
+  "start": 1625.46,
+  "end": 1645.62,
+  "score": 0.98,
+  "missing": [
+   "rh"
+  ],
+  "extra": [
+   "133",
+   "edge"
+  ]
+ },
+ {
+  "n": "134",
+  "key": "det.B−",
+  "en": "Here's how we know. Anti-A stayed smooth, so the cells have no A antigen. Anti-B clumped, so there is a B antigen. Anti-D stayed smooth, so the blood is Rh negative. Put it all together, and the blood group is B negative. This is exactly how a hospital lab tests your blood group.",
+  "before": 1647.52,
+  "after": 1670.26,
+  "start": 1647.74,
+  "end": 1669.1,
+  "score": 0.98,
+  "missing": [
+   "rh"
+  ],
+  "extra": [
+   "134",
+   "edge"
+  ]
+ },
+ {
+  "n": "135",
+  "key": "det.AB+",
+  "en": "Here's how we know. Anti-A clumped, so the cells have the A antigen. Anti-B clumped, so there is a B antigen. Anti-D clumped, so the blood is Rh positive. Put it all together, and the blood group is AB positive. This is exactly how a hospital lab tests your blood group.",
+  "before": 1670.82,
+  "after": 1692.54,
+  "start": 1671.62,
+  "end": 1690.84,
+  "score": 0.98,
+  "missing": [
+   "rh"
+  ],
+  "extra": [
+   "135",
+   "edge"
+  ]
+ },
+ {
+  "n": "136",
+  "key": "det.AB−",
+  "en": "Here's how we know. Anti-A clumped, so the cells have the A antigen. Anti-B clumped, so there is a B antigen. Anti-D stayed smooth, so the blood is Rh negative. Put it all together, and the blood group is AB negative. This is exactly how a hospital lab tests your blood group.",
+  "before": 1693.1,
+  "after": 1714.68,
+  "start": 1693.38,
+  "end": 1713.4,
+  "score": 0.98,
+  "missing": [
+   "rh"
+  ],
+  "extra": [
+   "136",
+   "edge"
+  ]
+ },
+ {
+  "n": "137",
+  "key": "det.O+",
+  "en": "Here's how we know. Anti-A stayed smooth, so the cells have no A antigen. Anti-B stayed smooth, so there is no B antigen. Anti-D clumped, so the blood is Rh positive. Put it all together, and the blood group is O positive. This is exactly how a hospital lab tests your blood group.",
+  "before": 1715.3,
+  "after": 1738.48,
+  "start": 1715.58,
+  "end": 1737.1,
+  "score": 0.98,
+  "missing": [
+   "rh"
+  ],
+  "extra": [
+   "137",
+   "edge"
+  ]
+ },
+ {
+  "n": "138",
+  "key": "det.O−",
+  "en": "Here's how we know. Anti-A stayed smooth, so the cells have no A antigen. Anti-B stayed smooth, so there is no B antigen. Anti-D stayed smooth, so the blood is Rh negative. Put it all together, and the blood group is O negative. This is exactly how a hospital lab tests your blood group.",
+  "before": 1739.08,
+  "after": 1760.54,
+  "start": 1739.3,
+  "end": 1760.14,
+  "score": 0.98,
+  "missing": [
+   "rh"
+  ],
+  "extra": [
+   "138",
+   "edge"
+  ]
+ },
+ {
+  "n": "139",
+  "key": "give.A+",
+  "en": "A positive can give red blood cells to A positive and AB positive. That's because A positive cells carry the A and D antigens, so only people whose own cells already have all of these can receive them safely.",
+  "before": 1765.84,
+  "after": 1782.22,
+  "start": 1766.24,
+  "end": 1781.44,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "part",
+   "08",
+   "blood",
+   "who",
+   "gives",
+   "to",
+   "whom",
+   "139"
+  ]
+ },
+ {
+  "n": "140",
+  "key": "give.A−",
+  "en": "A negative can give red blood cells to A positive, A negative, AB positive and AB negative. That's because A negative cells carry the A antigen, so only people whose own cells already have it can receive them safely.",
+  "before": 1782.78,
+  "after": 1800.6,
+  "start": 1783.68,
+  "end": 1799.14,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "140"
+  ]
+ },
+ {
+  "n": "141",
+  "key": "give.B+",
+  "en": "B positive can give red blood cells to B positive and AB positive. That's because B positive cells carry the B and D antigens, so only people whose own cells already have all of these can receive them safely.",
+  "before": 1801.3,
+  "after": 1818.58,
+  "start": 1801.66,
+  "end": 1817.48,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "141"
+  ]
+ },
+ {
+  "n": "142",
+  "key": "give.B−",
+  "en": "B negative can give red blood cells to B positive, B negative, AB positive and AB negative. That's because B negative cells carry the B antigen, so only people whose own cells already have it can receive them safely.",
+  "before": 1819.34,
+  "after": 1837.4,
+  "start": 1819.84,
+  "end": 1835.62,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "142"
+  ]
+ },
+ {
+  "n": "143",
+  "key": "give.AB+",
+  "en": "AB positive can give red blood cells to AB positive. That's because AB positive cells carry the A, B and D antigens, so only people whose own cells already have all of these can receive them safely.",
+  "before": 1838.14,
+  "after": 1854.36,
+  "start": 1838.42,
+  "end": 1853.24,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "143"
+  ]
+ },
+ {
+  "n": "144",
+  "key": "give.AB−",
+  "en": "AB negative can give red blood cells to AB positive and AB negative. That's because AB negative cells carry the A and B antigens, so only people whose own cells already have all of these can receive them safely.",
+  "before": 1855.1,
+  "after": 1872.78,
+  "start": 1855.9,
+  "end": 1871.32,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "144"
+  ]
+ },
+ {
+  "n": "145",
+  "key": "give.O+",
+  "en": "O positive can give red blood cells to A positive, B positive, AB positive and O positive. That's because O positive cells carry the D antigen, so only people whose own cells already have it can receive them safely.",
+  "before": 1873.5,
+  "after": 1890.7,
+  "start": 1873.82,
+  "end": 1889.42,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "145"
+  ]
+ },
+ {
+  "n": "146",
+  "key": "give.O−",
+  "en": "O negative can give red blood cells to everyone: A positive, A negative, B positive, B negative, AB positive, AB negative, O positive and O negative. That's why O negative is called the universal donor. Its cells carry no A, B or D antigens, so nobody's antibodies attack them.",
+  "before": 1891.42,
+  "after": 1915.64,
+  "start": 1891.76,
+  "end": 1914.52,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "146"
+  ]
+ },
+ {
+  "n": "147",
+  "key": "recv.A+",
+  "en": "A positive can receive red blood cells from A positive, A negative, O positive and O negative. Its cells already have the A and D antigens, so its body accepts donor cells that carry these antigens, or none at all.",
+  "before": 1916.4,
+  "after": 1933.9,
+  "start": 1916.76,
+  "end": 1932.68,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "147"
+  ]
+ },
+ {
+  "n": "148",
+  "key": "recv.A−",
+  "en": "A negative can receive red blood cells from A negative and O negative. Its cells already have the A antigen, so its body accepts donor cells that carry this antigen, or none at all.",
+  "before": 1934.66,
+  "after": 1948.66,
+  "start": 1935.12,
+  "end": 1947.56,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "148"
+  ]
+ },
+ {
+  "n": "149",
+  "key": "recv.B+",
+  "en": "B positive can receive red blood cells from B positive, B negative, O positive and O negative. Its cells already have the B and D antigens, so its body accepts donor cells that carry these antigens, or none at all.",
+  "before": 1949.42,
+  "after": 1967.56,
+  "start": 1949.86,
+  "end": 1966.88,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "149"
+  ]
+ },
+ {
+  "n": "150",
+  "key": "recv.B−",
+  "en": "B negative can receive red blood cells from B negative and O negative. Its cells already have the B antigen, so its body accepts donor cells that carry this antigen, or none at all.",
+  "before": 1968.36,
+  "after": 1983.02,
+  "start": 1968.86,
+  "end": 1981.88,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "150"
+  ]
+ },
+ {
+  "n": "151",
+  "key": "recv.AB+",
+  "en": "AB positive can receive red blood cells from every group: A positive, A negative, B positive, B negative, AB positive, AB negative, O positive and O negative. That's why AB positive is called the universal recipient. Its cells already have the A, B and D antigens, so its body has nothing to attack.",
+  "before": 1983.74,
+  "after": 2008.9,
+  "start": 1984.16,
+  "end": 2007.78,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "151"
+  ]
+ },
+ {
+  "n": "152",
+  "key": "recv.AB−",
+  "en": "AB negative can receive red blood cells from A negative, B negative, AB negative and O negative. Its cells already have the A and B antigens, so its body accepts donor cells that carry these antigens, or none at all.",
+  "before": 2009.66,
+  "after": 2027.82,
+  "start": 2009.98,
+  "end": 2026.68,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "152"
+  ]
+ },
+ {
+  "n": "153",
+  "key": "recv.O+",
+  "en": "O positive can receive red blood cells from O positive and O negative. Its cells already have the D antigen, so its body accepts donor cells that carry this antigen, or none at all.",
+  "before": 2028.58,
+  "after": 2043.58,
+  "start": 2028.86,
+  "end": 2042.12,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "153"
+  ]
+ },
+ {
+  "n": "154",
+  "key": "recv.O−",
+  "en": "O negative can receive red blood cells only from O negative. Its cells have no A, B or D antigens, so its body would attack any donor cells that carry them.",
+  "before": 2044.34,
+  "after": 2058.36,
+  "start": 2044.76,
+  "end": 2056.98,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "154"
+  ]
+ },
+ {
+  "n": "155",
+  "key": "golden",
+  "en": "Remember the golden rule. The donor's red cells must never carry an antigen that the patient's own cells don't have. If they do, the patient's body treats them as strangers, and attacks them.",
+  "before": 2059.04,
+  "after": 2073.22,
+  "start": 2059.36,
+  "end": 2072.24,
+  "score": 0.97,
+  "missing": [
+   "dont"
+  ],
+  "extra": [
+   "155",
+   "not"
+  ]
+ },
+ {
+  "n": "156",
+  "key": "game.safe",
+  "en": "Safe! Patient saved! The donor cells carry no antigen that the patient lacks, so the patient's body accepts them. Great job, hero!",
+  "before": 2077.88,
+  "after": 2089.02,
+  "start": 2078.46,
+  "end": 2087.52,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "109",
+   "blood",
+   "bank",
+   "hero",
+   "game",
+   "156"
+  ]
+ },
+ {
+  "n": "157",
+  "key": "game.timeout",
+  "en": "Too slow! The patient needed blood faster. In a real emergency, every minute counts. Try to be quicker next time.",
+  "before": 2089.78,
+  "after": 2099.22,
+  "start": 2090.14,
+  "end": 2097.78,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "157"
+  ]
+ },
+ {
+  "n": "158",
+  "key": "game.dangerA",
+  "en": "Danger! This blood has the A antigen. The patient's plasma has anti-A antibodies, which would attack these cells and clump them together. Choose a bag without the A antigen.",
+  "before": 2099.9,
+  "after": 2113.64,
+  "start": 2100.48,
+  "end": 2112.38,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "158"
+  ]
+ },
+ {
+  "n": "159",
+  "key": "game.dangerB",
+  "en": "Danger! This blood has the B antigen. The patient's plasma has anti-B antibodies, which would attack these cells and clump them together. Choose a bag without the B antigen.",
+  "before": 2114.32,
+  "after": 2127.62,
+  "start": 2115.1,
+  "end": 2126.76,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "159"
+  ]
+ },
+ {
+  "n": "160",
+  "key": "game.dangerD",
+  "en": "Danger! This blood is Rh positive, which means it has the D antigen. An Rh negative patient should only get Rh negative blood.",
+  "before": 2128.38,
+  "after": 2140.22,
+  "start": 2128.92,
+  "end": 2139.06,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "160"
+  ]
+ },
+ {
+  "n": "161",
+  "key": "safe.A+",
+  "en": "All the safe bags for a A positive patient are: A positive, A negative, O positive and O negative. Any of these would have saved the patient.",
+  "before": 2140.98,
+  "after": 2152.88,
+  "start": 2141.42,
+  "end": 2151.12,
+  "score": 0.96,
+  "missing": [
+   "a"
+  ],
+  "extra": [
+   "161"
+  ]
+ },
+ {
+  "n": "162",
+  "key": "safe.A−",
+  "en": "All the safe bags for a A negative patient are: A negative and O negative. Any of these would have saved the patient.",
+  "before": 2153.58,
+  "after": 2163.6,
+  "start": 2153.82,
+  "end": 2161.86,
+  "score": 0.96,
+  "missing": [
+   "a"
+  ],
+  "extra": [
+   "162"
+  ]
+ },
+ {
+  "n": "163",
+  "key": "safe.B+",
+  "en": "All the safe bags for a B positive patient are: B positive, B negative, O positive and O negative. Any of these would have saved the patient.",
+  "before": 2164.3,
+  "after": 2176.36,
+  "start": 2164.58,
+  "end": 2174.82,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "163"
+  ]
+ },
+ {
+  "n": "164",
+  "key": "safe.B−",
+  "en": "All the safe bags for a B negative patient are: B negative and O negative. Any of these would have saved the patient.",
+  "before": 2177.06,
+  "after": 2187.06,
+  "start": 2177.4,
+  "end": 2185.54,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "164"
+  ]
+ },
+ {
+  "n": "165",
+  "key": "safe.AB+",
+  "en": "All the safe bags for a AB positive patient are: A positive, A negative, B positive, B negative, AB positive, AB negative, O positive and O negative. Any of these would have saved the patient.",
+  "before": 2187.74,
+  "after": 2204.74,
+  "start": 2188,
+  "end": 2203.32,
+  "score": 0.82,
+  "missing": [
+   "a",
+   "a",
+   "b",
+   "a",
+   "b",
+   "a",
+   "b"
+  ],
+  "extra": [
+   "165"
+  ]
+ },
+ {
+  "n": "166",
+  "key": "safe.AB−",
+  "en": "All the safe bags for a AB negative patient are: A negative, B negative, AB negative and O negative. Any of these would have saved the patient.",
+  "before": 2205.44,
+  "after": 2218.38,
+  "start": 2205.8,
+  "end": 2216.44,
+  "score": 0.83,
+  "missing": [
+   "a",
+   "a",
+   "b",
+   "a",
+   "b"
+  ],
+  "extra": [
+   "166"
+  ]
+ },
+ {
+  "n": "167",
+  "key": "safe.O+",
+  "en": "All the safe bags for a O positive patient are: O positive and O negative. Any of these would have saved the patient.",
+  "before": 2219.08,
+  "after": 2228.74,
+  "start": 2219.42,
+  "end": 2227.34,
+  "score": 0.96,
+  "missing": [
+   "a"
+  ],
+  "extra": [
+   "167"
+  ]
+ },
+ {
+  "n": "168",
+  "key": "safe.O−",
+  "en": "All the safe bags for a O negative patient are: O negative. Any of these would have saved the patient.",
+  "before": 2229.38,
+  "after": 2237,
+  "start": 2229.68,
+  "end": 2236.36,
+  "score": 0.95,
+  "missing": [
+   "a"
+  ],
+  "extra": [
+   "168"
+  ]
+ },
+ {
+  "n": "169",
+  "key": "fam.right",
+  "en": "Perfect! You got it!",
+  "before": 2240.96,
+  "after": 2243.76,
+  "start": 2241.3,
+  "end": 2242.74,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "part",
+   "10",
+   "family",
+   "genes",
+   "169"
+  ]
+ },
+ {
+  "n": "170",
+  "key": "fam.wrong",
+  "en": "Not quite! Let's work it out together.",
+  "before": 2244.4,
+  "after": 2249.1,
+  "start": 2245.18,
+  "end": 2247.6,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "170"
+  ]
+ },
+ {
+  "n": "171",
+  "key": "fam.A.A",
+  "en": "Let's work it out. The mother is group A, so her genes could be A A, or A O. The father is group A, so his genes could be A A, or A O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or O. Yes, even O is possible! If both parents carry a hidden O gene, the baby can get one O from each of them.",
+  "before": 2249.74,
+  "after": 2280.8,
+  "start": 2250.12,
+  "end": 2279.38,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "171"
+  ]
+ },
+ {
+  "n": "172",
+  "key": "fam.A.B",
+  "en": "Let's work it out. The mother is group A, so her genes could be A A, or A O. The father is group B, so his genes could be B B, or B O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B, AB or O. Yes, even O is possible! If both parents carry a hidden O gene, the baby can get one O from each of them.",
+  "before": 2281.4,
+  "after": 2314.96,
+  "start": 2281.68,
+  "end": 2313.58,
+  "score": 0.97,
+  "missing": [
+   "b",
+   "o",
+   "or"
+  ],
+  "extra": [
+   "172"
+  ]
+ },
+ {
+  "n": "173",
+  "key": "fam.A.AB",
+  "en": "Let's work it out. The mother is group A, so her genes could be A A, or A O. The father is group AB, so his genes could be A B. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.",
+  "before": 2315.52,
+  "after": 2342.64,
+  "start": 2315.8,
+  "end": 2341.2,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "173"
+  ]
+ },
+ {
+  "n": "174",
+  "key": "fam.A.O",
+  "en": "Let's work it out. The mother is group A, so her genes could be A A, or A O. The father is group O, so his genes could be O O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or O.",
+  "before": 2343.2,
+  "after": 2363.3,
+  "start": 2343.44,
+  "end": 2362.44,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "174"
+  ]
+ },
+ {
+  "n": "175",
+  "key": "fam.B.A",
+  "en": "Let's work it out. The mother is group B, so her genes could be B B, or B O. The father is group A, so his genes could be A A, or A O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B, AB or O. Yes, even O is possible! If both parents carry a hidden O gene, the baby can get one O from each of them.",
+  "before": 2363.9,
+  "after": 2395.94,
+  "start": 2364.72,
+  "end": 2394.26,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "175"
+  ]
+ },
+ {
+  "n": "176",
+  "key": "fam.B.B",
+  "en": "Let's work it out. The mother is group B, so her genes could be B B, or B O. The father is group B, so his genes could be B B, or B O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be B or O. Yes, even O is possible! If both parents carry a hidden O gene, the baby can get one O from each of them.",
+  "before": 2396.48,
+  "after": 2427.42,
+  "start": 2396.9,
+  "end": 2425.78,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "176"
+  ]
+ },
+ {
+  "n": "177",
+  "key": "fam.B.AB",
+  "en": "Let's work it out. The mother is group B, so her genes could be B B, or B O. The father is group AB, so his genes could be A B. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.",
+  "before": 2428.1,
+  "after": 2456.72,
+  "start": 2428.36,
+  "end": 2455.14,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "177"
+  ]
+ },
+ {
+  "n": "178",
+  "key": "fam.B.O",
+  "en": "Let's work it out. The mother is group B, so her genes could be B B, or B O. The father is group O, so his genes could be O O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be B or O.",
+  "before": 2457.28,
+  "after": 2478.44,
+  "start": 2457.48,
+  "end": 2477,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "178"
+  ]
+ },
+ {
+  "n": "179",
+  "key": "fam.AB.A",
+  "en": "Let's work it out. The mother is group AB, so her genes could be A B. The father is group A, so his genes could be A A, or A O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.",
+  "before": 2479,
+  "after": 2506.86,
+  "start": 2479.4,
+  "end": 2505.7,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "179"
+  ]
+ },
+ {
+  "n": "180",
+  "key": "fam.AB.B",
+  "en": "Let's work it out. The mother is group AB, so her genes could be A B. The father is group B, so his genes could be B B, or B O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.",
+  "before": 2507.42,
+  "after": 2536,
+  "start": 2507.74,
+  "end": 2534.6,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "180"
+  ]
+ },
+ {
+  "n": "181",
+  "key": "fam.AB.AB",
+  "en": "Let's work it out. The mother is group AB, so her genes could be A B. The father is group AB, so his genes could be A B. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.",
+  "before": 2536.56,
+  "after": 2562.96,
+  "start": 2536.9,
+  "end": 2561.52,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "181"
+  ]
+ },
+ {
+  "n": "182",
+  "key": "fam.AB.O",
+  "en": "Let's work it out. The mother is group AB, so her genes could be A B. The father is group O, so his genes could be O O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or B. The baby can never be O here, because the AB parent has no O gene to pass on.",
+  "before": 2563.52,
+  "after": 2589.06,
+  "start": 2563.76,
+  "end": 2587.64,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "182"
+  ]
+ },
+ {
+  "n": "183",
+  "key": "fam.O.A",
+  "en": "Let's work it out. The mother is group O, so her genes could be O O. The father is group A, so his genes could be A A, or A O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or O.",
+  "before": 2589.62,
+  "after": 2610.58,
+  "start": 2589.92,
+  "end": 2609.24,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "183"
+  ]
+ },
+ {
+  "n": "184",
+  "key": "fam.O.B",
+  "en": "Let's work it out. The mother is group O, so her genes could be O O. The father is group B, so his genes could be B B, or B O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be B or O.",
+  "before": 2611.14,
+  "after": 2631.7,
+  "start": 2611.44,
+  "end": 2630.38,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "184"
+  ]
+ },
+ {
+  "n": "185",
+  "key": "fam.O.AB",
+  "en": "Let's work it out. The mother is group O, so her genes could be O O. The father is group AB, so his genes could be A B. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or B. The baby can never be O here, because the AB parent has no O gene to pass on.",
+  "before": 2632.26,
+  "after": 2657.84,
+  "start": 2632.42,
+  "end": 2656.38,
+  "score": 0.97,
+  "missing": [
+   "a",
+   "b"
+  ],
+  "extra": [
+   "185"
+  ]
+ },
+ {
+  "n": "186",
+  "key": "fam.O.O",
+  "en": "Let's work it out. The mother is group O, so her genes could be O O. The father is group O, so his genes could be O O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group can only be O. Both parents only have O genes, so O is the only possibility.",
+  "before": 2658.44,
+  "after": 2680.2,
+  "start": 2658.76,
+  "end": 2680.2,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "186"
+  ]
+ },
+ {
+  "n": "187",
+  "key": "rq.ans.0",
+  "en": "Not quite. The right answer is Karl Landsteiner.",
+  "before": 2685.14,
+  "after": 2690.56,
+  "start": 2685.5,
+  "end": 2689.14,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "part",
+   "11",
+   "blood",
+   "quiz",
+   "187"
+  ]
+ },
+ {
+  "n": "188",
+  "key": "rq.why.0",
+  "en": "Karl Landsteiner, an Austrian scientist, discovered the A, B and O blood groups in 1901. His discovery made blood transfusions safe, and he later won the Nobel Prize for it.",
+  "before": 2691.32,
+  "after": 2705.8,
+  "start": 2691.7,
+  "end": 2704.54,
+  "score": 0.9,
+  "missing": [
+   "a",
+   "b",
+   "1901"
+  ],
+  "extra": [
+   "188"
+  ]
+ },
+ {
+  "n": "189",
+  "key": "rq.ans.1",
+  "en": "Good try! The right answer is O negative.",
+  "before": 2706.56,
+  "after": 2711.22,
+  "start": 2707.1,
+  "end": 2709.94,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "189"
+  ]
+ },
+ {
+  "n": "190",
+  "key": "rq.why.1",
+  "en": "O negative red cells carry no A, B or D antigens, so nobody's antibodies attack them. That's why hospitals keep O negative blood ready for emergencies, when there's no time to test the patient's blood group.",
+  "before": 2711.98,
+  "after": 2728.32,
+  "start": 2712.6,
+  "end": 2726.94,
+  "score": 0.94,
+  "missing": [
+   "a",
+   "b"
+  ],
+  "extra": [
+   "190"
+  ]
+ },
+ {
+  "n": "191",
+  "key": "rq.ans.2",
+  "en": "Oops, not this one. The right answer is AB positive.",
+  "before": 2729.08,
+  "after": 2735.5,
+  "start": 2729.34,
+  "end": 2733.8,
+  "score": 0.82,
+  "missing": [
+   "a",
+   "b"
+  ],
+  "extra": [
+   "191"
+  ]
+ },
+ {
+  "n": "192",
+  "key": "rq.why.2",
+  "en": "AB positive cells already have the A, B and D antigens. So the patient's body has no antibodies against any of them, and can safely receive red cells from every group.",
+  "before": 2736.26,
+  "after": 2750.46,
+  "start": 2736.26,
+  "end": 2748.9,
+  "score": 0.94,
+  "missing": [
+   "a",
+   "b"
+  ],
+  "extra": [
+   "192"
+  ]
+ },
+ {
+  "n": "193",
+  "key": "rq.ans.3",
+  "en": "Not quite. The right answer is anti-B.",
+  "before": 2751.18,
+  "after": 2755.64,
+  "start": 2751.54,
+  "end": 2754.74,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "193"
+  ]
+ },
+ {
+  "n": "194",
+  "key": "rq.why.3",
+  "en": "A person with group A has the A antigen on their cells. The body never makes antibodies against its own antigen, so it makes anti-B instead, to fight off B cells.",
+  "before": 2756.36,
+  "after": 2770.12,
+  "start": 2757.1,
+  "end": 2769.1,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "194"
+  ]
+ },
+ {
+  "n": "195",
+  "key": "rq.ans.4",
+  "en": "Good try! The right answer is group O.",
+  "before": 2770.8,
+  "after": 2774.82,
+  "start": 2771.62,
+  "end": 2774.82,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "195"
+  ]
+ },
+ {
+  "n": "196",
+  "key": "rq.why.4",
+  "en": "Group O cells are plain. They have no A or B antigens at all. Think of O as zero: zero A, and zero B.",
+  "before": 2776.38,
+  "after": 2787.42,
+  "start": 2777.36,
+  "end": 2786.38,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "196"
+  ]
+ },
+ {
+  "n": "197",
+  "key": "rq.ans.5",
+  "en": "Oops, not this one. The right answer is only group O.",
+  "before": 2788.1,
+  "after": 2793.1,
+  "start": 2788.98,
+  "end": 2793.1,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "197"
+  ]
+ },
+ {
+  "n": "198",
+  "key": "rq.why.5",
+  "en": "Both parents are group O, so each of them has two O genes. Whichever gene the baby gets from each parent, it will be an O. So O and O can only make O.",
+  "before": 2794.62,
+  "after": 2807.76,
+  "start": 2795.48,
+  "end": 2806.86,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "198"
+  ]
+ },
+ {
+  "n": "199",
+  "key": "rq.ans.6",
+  "en": "Not quite. The right answer is yes, if both parents carry a hidden O gene.",
+  "before": 2808.44,
+  "after": 2815.3,
+  "start": 2809.28,
+  "end": 2814.68,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "199"
+  ]
+ },
+ {
+  "n": "200",
+  "key": "rq.why.6",
+  "en": "Yes! If the mother is A O and the father is B O, each of them carries a hidden O gene. If the baby gets the O gene from both parents, the baby will be group O. There is a one in four chance of that happening.",
+  "before": 2815.58,
+  "after": 2831.74,
+  "start": 2816.24,
+  "end": 2831.02,
+  "score": 0.91,
+  "missing": [
+   "a",
+   "o",
+   "b",
+   "o"
+  ],
+  "extra": [
+   "200"
+  ]
+ },
+ {
+  "n": "201",
+  "key": "rq.ans.7",
+  "en": "Good try! The right answer is group O.",
+  "before": 2832.38,
+  "after": 2836,
+  "start": 2833.02,
+  "end": 2836,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "201"
+  ]
+ },
+ {
+  "n": "202",
+  "key": "rq.why.7",
+  "en": "AB parents each have one A gene and one B gene. They have no O gene to pass on, so their child can be A, B or AB, but never O.",
+  "before": 2837.84,
+  "after": 2849.9,
+  "start": 2838,
+  "end": 2848.94,
+  "score": 0.88,
+  "missing": [
+   "a",
+   "b",
+   "a",
+   "b"
+  ],
+  "extra": [
+   "202"
+  ]
+ },
+ {
+  "n": "203",
+  "key": "rq.ans.8",
+  "en": "Oops, not this one. The right answer is the D antigen.",
+  "before": 2850.54,
+  "after": 2855.08,
+  "start": 2850.84,
+  "end": 2855.08,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "203"
+  ]
+ },
+ {
+  "n": "204",
+  "key": "rq.why.8",
+  "en": "Rh positive simply means the D antigen is present on the red cells. Rh negative means it is missing. The name Rh comes from the rhesus monkey, which was used in the early experiments.",
+  "before": 2856.84,
+  "after": 2872.58,
+  "start": 2857.22,
+  "end": 2871.44,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "204"
+  ]
+ },
+ {
+  "n": "205",
+  "key": "rq.ans.9",
+  "en": "Not quite. The right answer is O negative.",
+  "before": 2873.34,
+  "after": 2878.06,
+  "start": 2873.96,
+  "end": 2876.98,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "205"
+  ]
+ },
+ {
+  "n": "206",
+  "key": "rq.why.9",
+  "en": "A B positive patient can safely receive B positive, B negative, O positive and O negative blood. Of the options given, O negative is the safe one, because its cells carry no antigens at all.",
+  "before": 2878.82,
+  "after": 2895.24,
+  "start": 2879.32,
+  "end": 2894.26,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "206"
+  ]
+ },
+ {
+  "n": "207",
+  "key": "rq.ans.10",
+  "en": "Good try! The right answer is the Bombay blood group.",
+  "before": 2895.92,
+  "after": 2900.3,
+  "start": 2896.24,
+  "end": 2899.42,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "207"
+  ]
+ },
+ {
+  "n": "208",
+  "key": "rq.why.10",
+  "en": "The Bombay blood group was discovered in 1952 in Mumbai, which was then called Bombay, by Doctor Y. M. Bhende. People with this group can only receive blood from another Bombay group donor. It is very rare, but it is found more often in India than anywhere else.",
+  "before": 2900.98,
+  "after": 2920.68,
+  "start": 2901.48,
+  "end": 2919.26,
+  "score": 0.96,
+  "missing": [
+   "doctor",
+   "bhende"
+  ],
+  "extra": [
+   "208"
+  ]
+ },
+ {
+  "n": "209",
+  "key": "rq.ans.11",
+  "en": "Oops, not this one. The right answer is 18 years.",
+  "before": 2921.36,
+  "after": 2926.22,
+  "start": 2921.86,
+  "end": 2925.48,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "209"
+  ]
+ },
+ {
+  "n": "210",
+  "key": "rq.why.11",
+  "en": "In India, healthy people from 18 to 65 years old can donate blood. It is safe, it takes only about ten minutes, and one donation can help save up to three lives.",
+  "before": 2926.82,
+  "after": 2941.16,
+  "start": 2927.72,
+  "end": 2940.02,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "210"
+  ]
+ },
+ {
+  "n": "211",
+  "key": "rq.ans.12",
+  "en": "Not quite. The right answer is 120 days.",
+  "before": 2941.8,
+  "after": 2947.46,
+  "start": 2942.2,
+  "end": 2946.28,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "211"
+  ]
+ },
+ {
+  "n": "212",
+  "key": "rq.why.12",
+  "en": "A red blood cell lives for about 120 days, roughly four months. After that, old cells are removed mainly by the spleen and the liver, while your bone marrow keeps making new ones, millions every second.",
+  "before": 2948.1,
+  "after": 2964.4,
+  "start": 2948.7,
+  "end": 2963.3,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "212"
+  ]
+ },
+ {
+  "n": "213",
+  "key": "rq.ans.13",
+  "en": "Good try! The right answer is the surface.",
+  "before": 2965.08,
+  "after": 2969.96,
+  "start": 2965.52,
+  "end": 2968.78,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "213"
+  ]
+ },
+ {
+  "n": "214",
+  "key": "rq.why.13",
+  "en": "Blood group antigens sit on the surface of red blood cells, like name tags pinned on a shirt. That is where antibodies can see them and grab on.",
+  "before": 2970.64,
+  "after": 2981.94,
+  "start": 2971.18,
+  "end": 2980.62,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "214"
+  ]
+ },
+ {
+  "n": "215",
+  "key": "rq.ans.14",
+  "en": "Oops, not this one. The right answer is O positive and B positive.",
+  "before": 2982.62,
+  "after": 2989.6,
+  "start": 2983.12,
+  "end": 2988.52,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "215"
+  ]
+ },
+ {
+  "n": "216",
+  "key": "rq.why.14",
+  "en": "In India, O positive and B positive are the most common groups. Together, they make up about six out of every ten people. So in a class of thirty students, around eighteen would be O positive or B positive.",
+  "before": 2990.3,
+  "after": 3005.84,
+  "start": 2990.76,
+  "end": 3004.64,
+  "score": 1,
+  "missing": [],
+  "extra": [
+   "216"
+  ]
+ },
+ {
+  "n": "217",
+  "key": "rq.ans.15",
+  "en": "Not quite. The right answer is the first of October.",
+  "before": 3006.54,
+  "after": 3011.78,
+  "start": 3007,
+  "end": 3010.82,
+  "score": 0.9,
+  "missing": [
+   "first"
+  ],
+  "extra": [
+   "217",
+   "1"
+  ]
+ },
+ {
+  "n": "218",
+  "key": "rq.why.15",
+  "en": "National Voluntary Blood Donation Day in India is celebrated every year on the first of October. It reminds us that donating blood is a simple way to save lives.",
+  "before": 3012.58,
+  "after": null,
+  "start": 3012.94,
+  "end": 3023.88,
+  "score": 0.97,
+  "missing": [
+   "first"
+  ],
+  "extra": [
+   "218",
+   "1"
+  ]
+ }
+]

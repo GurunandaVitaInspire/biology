@@ -1,0 +1,127 @@
+Matched 218 of 218 lines. 25 lines need a look.
+
+001 [organ.heart] match 100%  19.02s to 47.2s
+  script: Let's start with the heart. Make a fist with your hand and look at it. That's roughly how big your heart is! The heart is a strong muscle that pumps blood to every part of your body, through tubes called blood vessels. Inside, it has four rooms, called chambers. The two on top are the atria, and the two at the bottom are the ventricles. Think of it like a house with two rooms upstairs and two rooms downstairs.
+  not heard: -
+  extra heard: bio explorer english narration script each numbered paragraph is 1 audio clip read them in order clean text for each part without numbers is in the paste folder part 0 1 the 4 organs 0 0 1
+
+003 [fact.heart.1] match 97%  65.12s to 77.52s
+  script: Put your ear on a friend's chest, and you'll hear lub-dub, lub-dub. That sound is not the muscle squeezing. It's the heart valves snapping shut, like doors closing behind the blood.
+  not heard: youll
+  extra heard: 0 0 3 will
+
+007 [fact.liver.1] match 98%  138.86s to 153.98s
+  script: When you eat something oily, like a samosa or a puri, your body needs bile to break down the fat. Bile is stored in a small green bag called the gallbladder, which waits under the liver and squeezes the bile out when food arrives.
+  not heard: gallbladder
+  extra heard: 0 0 7 bladder
+
+008 [fact.liver.2] match 96%  156.32s to 170.96s
+  script: The liver is like a savings bank for sugar. When you eat more sugar than you need, the liver stores it as glycogen. Later, when you're running a race or you've skipped a meal, the liver turns it back into sugar to give you energy.
+  not heard: youre youve
+  extra heard: 0 0 8 are have
+
+014 [fact.lung.0] match 70%  266.9s to 280.16s
+  script: Your left lung is a little smaller than your right lung. Why? It has to share space with the heart, which leans slightly to the left. It's like two friends sharing a bench, and one moves over to make room.
+  not heard: little smaller than your right lung why it has to share space
+  extra heard: 0 1 4
+
+017 [journey.heart] match 97%  312.28s to 323.64s
+  script: Stop one, the heart! Every time it beats, it pushes blood out through a big red pipe called the aorta. Hold on tight, we're riding along with the blood. Next stop, the liver!
+  not heard: were
+  extra heard: part 0 2 body journey and heart story 0 1 7 are
+
+029 [part.heart.ra] match 100%  455.66s to 463.94s
+  script: This is the right atrium. It's the collecting room for used blood, blood that has already given away its oxygen, coming back from the body.
+  not heard: -
+  extra heard: part 0 3 inside the heart and lungs 0 2 9
+
+030 [part.heart.rv] match 97%  465.86s to 477.14s
+  script: This is the right ventricle. It pumps the used blood to the lungs, so it can pick up fresh oxygen. The lungs are right next door, so its wall doesn't need to be very thick.
+  not heard: doesnt
+  extra heard: 0 3 0 not
+
+039 [part.lung.trachea] match 98%  576.06s to 592.26s
+  script: This is the trachea, also called the windpipe. It's the air tube from your throat down to your lungs. Gently feel the front of your neck. Those bumpy rings are made of cartilage, and they keep the tube open, like the rings on a vacuum cleaner pipe.
+  not heard: windpipe
+  extra heard: 0 3 9 pipe
+
+040 [part.lung.bronchi] match 96%  594.22s to 602.22s
+  script: These are the bronchi. At the bottom, the windpipe splits into two tubes, one for each lung, like a road splitting in two.
+  not heard: windpipe
+  extra heard: 0 4 0 pipe
+
+046 [part.lung.capillary] match 97%  659.36s to 675.3s
+  script: These are capillaries, super thin blood vessels wrapped around each air sac. They're so thin that red blood cells pass through them in single file, one at a time. Here, oxygen goes into the blood, and carbon dioxide comes out.
+  not heard: theyre
+  extra heard: 0 4 6 are
+
+047 [part.liver.rlobe] match 100%  680.84s to 686.12s
+  script: This is the right lobe, the bigger part of the liver. It does most of the liver's work.
+  not heard: -
+  extra heard: part 0 4 inside the liver and kidney 0 4 7
+
+067 [howto.bodyquiz] match 91%  890.92s to 906.38s
+  script: Welcome to the body quiz! You'll get ten questions, and twenty seconds for each one. Tap the answer you think is right. Don't worry if you get one wrong. After every answer, I'll tell you the right answer, and explain why. Ready? Let's go!
+  not heard: youll twenty dont ill
+  extra heard: 0 5 body quiz 0 6 7 will not i
+
+104 [bq.why.17] match 93%  1213.64s to 1223.22s
+  script: The ureter is a thin tube that runs from each kidney down to the bladder. Don't mix it up with the urethra, which carries urine out of the body.
+  not heard: dont urethra
+  extra heard: 0 10 4 not
+
+109 [howto.puzzle] match 97%  1258.56s to 1271.48s
+  script: Time for the organ puzzle! Drag each organ to its correct place in the body. Or, tap an organ first, and then tap where it goes. Each time you get one right, I'll tell you where that organ lives.
+  not heard: ill
+  extra heard: 0 6 organ puzzle 109 i
+
+119 [howto.learn] match 96%  1368.56s to 1403.98s
+  script: Welcome to the 3D Cell Lab! Choose a blood group, and watch closely. You'll see little markers called antigens appear on the red blood cell, and antibodies floating in the plasma around it. Think of antigens as name tags on the cell, and antibodies as security guards that attack any name tag they don't recognise. Below the cell, try the transfusion test. Pour donor blood into the patient, and see if the guards attack and clump the cells. Then, become a typing detective, and work out a mystery blood group!
+  not heard: 3d youll dont recognise
+  extra heard: part 07 blood introductions transfusion test and typing detective 119 3 will not
+
+128 [mix.D] match 85%  1552.28s to 1566.14s
+  script: Danger! The donor cells carry the D antigen, which means they're Rh positive. An Rh negative patient's body can make antibodies against it. So an Rh negative patient must get Rh negative blood.
+  not heard: theyre rh rh rh rh
+  extra heard: 128 are edge edge edge edge
+
+139 [give.A+] match 100%  1766.24s to 1781.44s
+  script: A positive can give red blood cells to A positive and AB positive. That's because A positive cells carry the A and D antigens, so only people whose own cells already have all of these can receive them safely.
+  not heard: -
+  extra heard: part 08 blood who gives to whom 139
+
+156 [game.safe] match 100%  2078.46s to 2087.52s
+  script: Safe! Patient saved! The donor cells carry no antigen that the patient lacks, so the patient's body accepts them. Great job, hero!
+  not heard: -
+  extra heard: 109 blood bank hero game 156
+
+165 [safe.AB+] match 82%  2188s to 2203.32s
+  script: All the safe bags for a AB positive patient are: A positive, A negative, B positive, B negative, AB positive, AB negative, O positive and O negative. Any of these would have saved the patient.
+  not heard: a a b a b a b
+  extra heard: 165
+
+166 [safe.AB−] match 83%  2205.8s to 2216.44s
+  script: All the safe bags for a AB negative patient are: A negative, B negative, AB negative and O negative. Any of these would have saved the patient.
+  not heard: a a b a b
+  extra heard: 166
+
+169 [fam.right] match 100%  2241.3s to 2242.74s
+  script: Perfect! You got it!
+  not heard: -
+  extra heard: part 10 family genes 169
+
+187 [rq.ans.0] match 100%  2685.5s to 2689.14s
+  script: Not quite. The right answer is Karl Landsteiner.
+  not heard: -
+  extra heard: part 11 blood quiz 187
+
+191 [rq.ans.2] match 82%  2729.34s to 2733.8s
+  script: Oops, not this one. The right answer is AB positive.
+  not heard: a b
+  extra heard: 191
+
+202 [rq.why.7] match 88%  2838s to 2848.94s
+  script: AB parents each have one A gene and one B gene. They have no O gene to pass on, so their child can be A, B or AB, but never O.
+  not heard: a b a b
+  extra heard: 202
+

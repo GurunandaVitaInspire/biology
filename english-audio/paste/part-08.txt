@@ -1,0 +1,33 @@
+A positive can give red blood cells to A positive and AB positive. That's because A positive cells carry the A and D antigens, so only people whose own cells already have all of these can receive them safely.
+
+A negative can give red blood cells to A positive, A negative, AB positive and AB negative. That's because A negative cells carry the A antigen, so only people whose own cells already have it can receive them safely.
+
+B positive can give red blood cells to B positive and AB positive. That's because B positive cells carry the B and D antigens, so only people whose own cells already have all of these can receive them safely.
+
+B negative can give red blood cells to B positive, B negative, AB positive and AB negative. That's because B negative cells carry the B antigen, so only people whose own cells already have it can receive them safely.
+
+AB positive can give red blood cells to AB positive. That's because AB positive cells carry the A, B and D antigens, so only people whose own cells already have all of these can receive them safely.
+
+AB negative can give red blood cells to AB positive and AB negative. That's because AB negative cells carry the A and B antigens, so only people whose own cells already have all of these can receive them safely.
+
+O positive can give red blood cells to A positive, B positive, AB positive and O positive. That's because O positive cells carry the D antigen, so only people whose own cells already have it can receive them safely.
+
+O negative can give red blood cells to everyone: A positive, A negative, B positive, B negative, AB positive, AB negative, O positive and O negative. That's why O negative is called the universal donor. Its cells carry no A, B or D antigens, so nobody's antibodies attack them.
+
+A positive can receive red blood cells from A positive, A negative, O positive and O negative. Its cells already have the A and D antigens, so its body accepts donor cells that carry these antigens, or none at all.
+
+A negative can receive red blood cells from A negative and O negative. Its cells already have the A antigen, so its body accepts donor cells that carry this antigen, or none at all.
+
+B positive can receive red blood cells from B positive, B negative, O positive and O negative. Its cells already have the B and D antigens, so its body accepts donor cells that carry these antigens, or none at all.
+
+B negative can receive red blood cells from B negative and O negative. Its cells already have the B antigen, so its body accepts donor cells that carry this antigen, or none at all.
+
+AB positive can receive red blood cells from every group: A positive, A negative, B positive, B negative, AB positive, AB negative, O positive and O negative. That's why AB positive is called the universal recipient. Its cells already have the A, B and D antigens, so its body has nothing to attack.
+
+AB negative can receive red blood cells from A negative, B negative, AB negative and O negative. Its cells already have the A and B antigens, so its body accepts donor cells that carry these antigens, or none at all.
+
+O positive can receive red blood cells from O positive and O negative. Its cells already have the D antigen, so its body accepts donor cells that carry this antigen, or none at all.
+
+O negative can receive red blood cells only from O negative. Its cells have no A, B or D antigens, so its body would attack any donor cells that carry them.
+
+Remember the golden rule. The donor's red cells must never carry an antigen that the patient's own cells don't have. If they do, the patient's body treats them as strangers, and attacks them.

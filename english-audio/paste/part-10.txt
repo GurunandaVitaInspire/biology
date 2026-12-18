@@ -1,0 +1,35 @@
+Perfect! You got it!
+
+Not quite! Let's work it out together.
+
+Let's work it out. The mother is group A, so her genes could be A A, or A O. The father is group A, so his genes could be A A, or A O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or O. Yes, even O is possible! If both parents carry a hidden O gene, the baby can get one O from each of them.
+
+Let's work it out. The mother is group A, so her genes could be A A, or A O. The father is group B, so his genes could be B B, or B O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B, AB or O. Yes, even O is possible! If both parents carry a hidden O gene, the baby can get one O from each of them.
+
+Let's work it out. The mother is group A, so her genes could be A A, or A O. The father is group AB, so his genes could be A B. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.
+
+Let's work it out. The mother is group A, so her genes could be A A, or A O. The father is group O, so his genes could be O O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or O.
+
+Let's work it out. The mother is group B, so her genes could be B B, or B O. The father is group A, so his genes could be A A, or A O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B, AB or O. Yes, even O is possible! If both parents carry a hidden O gene, the baby can get one O from each of them.
+
+Let's work it out. The mother is group B, so her genes could be B B, or B O. The father is group B, so his genes could be B B, or B O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be B or O. Yes, even O is possible! If both parents carry a hidden O gene, the baby can get one O from each of them.
+
+Let's work it out. The mother is group B, so her genes could be B B, or B O. The father is group AB, so his genes could be A B. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.
+
+Let's work it out. The mother is group B, so her genes could be B B, or B O. The father is group O, so his genes could be O O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be B or O.
+
+Let's work it out. The mother is group AB, so her genes could be A B. The father is group A, so his genes could be A A, or A O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.
+
+Let's work it out. The mother is group AB, so her genes could be A B. The father is group B, so his genes could be B B, or B O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.
+
+Let's work it out. The mother is group AB, so her genes could be A B. The father is group AB, so his genes could be A B. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A, B or AB. The baby can never be O here, because the AB parent has no O gene to pass on.
+
+Let's work it out. The mother is group AB, so her genes could be A B. The father is group O, so his genes could be O O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or B. The baby can never be O here, because the AB parent has no O gene to pass on.
+
+Let's work it out. The mother is group O, so her genes could be O O. The father is group A, so his genes could be A A, or A O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or O.
+
+Let's work it out. The mother is group O, so her genes could be O O. The father is group B, so his genes could be B B, or B O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be B or O.
+
+Let's work it out. The mother is group O, so her genes could be O O. The father is group AB, so his genes could be A B. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group could be A or B. The baby can never be O here, because the AB parent has no O gene to pass on.
+
+Let's work it out. The mother is group O, so her genes could be O O. The father is group O, so his genes could be O O. The baby gets one gene from each parent, like picking one card from each parent's hand. So the baby's blood group can only be O. Both parents only have O genes, so O is the only possibility.

@@ -1,0 +1,39 @@
+Welcome to the 3D Cell Lab! Choose a blood group, and watch closely. You'll see little markers called antigens appear on the red blood cell, and antibodies floating in the plasma around it. Think of antigens as name tags on the cell, and antibodies as security guards that attack any name tag they don't recognise. Below the cell, try the transfusion test. Pour donor blood into the patient, and see if the guards attack and clump the cells. Then, become a typing detective, and work out a mystery blood group!
+
+Who can give blood to whom? Tap any blood group on the wheel, and I'll tell you who that person can give blood to, and who they can receive blood from.
+
+Welcome to Blood Bank Hero! A patient urgently needs blood, and you're in charge. Drag a safe blood bag onto the patient, or just tap the bag. You have three lives, so choose carefully. A safe bag saves the patient. After each patient, I'll explain why that bag was safe or dangerous.
+
+Welcome to Family Genes! Every child gets one blood group gene from their mother, and one from their father. That's why a child can sometimes have a different blood group from both parents. Pick every blood group the baby could have, then press check. I'll explain which genes each parent can pass on.
+
+Welcome to the Blood Quiz! You'll get ten questions, with twenty seconds for each one. After every answer, I'll tell you the right answer, and why it's right. Ready? Let's begin!
+
+Blood groups in India. Here, O positive and B positive are the most common blood groups. Together, they make up about six out of every ten people. Rh negative groups are rare, only about five out of every hundred people. That's why blood banks are always looking for Rh negative donors.
+
+Safe! Look, the donor cells are floating freely. They don't carry any antigen that the patient's own cells don't already have, so the antibodies have nothing to attack. This transfusion is safe.
+
+Danger! The patient's anti-A antibodies grab hold of the donor cells, and the cells clump together. This clumping is called agglutination. In a real hospital, it could block blood vessels and make the patient very sick.
+
+Danger! The patient's anti-B antibodies grab hold of the donor cells, and the cells clump together. This clumping is called agglutination. In a real hospital, it could block blood vessels and make the patient very sick.
+
+Danger! The donor cells carry the D antigen, which means they're Rh positive. An Rh negative patient's body can make antibodies against it. So an Rh negative patient must get Rh negative blood.
+
+Correct! Great detective work!
+
+Not quite. Look carefully at which drops clumped, and which stayed smooth.
+
+Here's how we know. Anti-A clumped, so the cells have the A antigen. Anti-B stayed smooth, so there is no B antigen. Anti-D clumped, so the blood is Rh positive. Put it all together, and the blood group is A positive. This is exactly how a hospital lab tests your blood group.
+
+Here's how we know. Anti-A clumped, so the cells have the A antigen. Anti-B stayed smooth, so there is no B antigen. Anti-D stayed smooth, so the blood is Rh negative. Put it all together, and the blood group is A negative. This is exactly how a hospital lab tests your blood group.
+
+Here's how we know. Anti-A stayed smooth, so the cells have no A antigen. Anti-B clumped, so there is a B antigen. Anti-D clumped, so the blood is Rh positive. Put it all together, and the blood group is B positive. This is exactly how a hospital lab tests your blood group.
+
+Here's how we know. Anti-A stayed smooth, so the cells have no A antigen. Anti-B clumped, so there is a B antigen. Anti-D stayed smooth, so the blood is Rh negative. Put it all together, and the blood group is B negative. This is exactly how a hospital lab tests your blood group.
+
+Here's how we know. Anti-A clumped, so the cells have the A antigen. Anti-B clumped, so there is a B antigen. Anti-D clumped, so the blood is Rh positive. Put it all together, and the blood group is AB positive. This is exactly how a hospital lab tests your blood group.
+
+Here's how we know. Anti-A clumped, so the cells have the A antigen. Anti-B clumped, so there is a B antigen. Anti-D stayed smooth, so the blood is Rh negative. Put it all together, and the blood group is AB negative. This is exactly how a hospital lab tests your blood group.
+
+Here's how we know. Anti-A stayed smooth, so the cells have no A antigen. Anti-B stayed smooth, so there is no B antigen. Anti-D clumped, so the blood is Rh positive. Put it all together, and the blood group is O positive. This is exactly how a hospital lab tests your blood group.
+
+Here's how we know. Anti-A stayed smooth, so the cells have no A antigen. Anti-B stayed smooth, so there is no B antigen. Anti-D stayed smooth, so the blood is Rh negative. Put it all together, and the blood group is O negative. This is exactly how a hospital lab tests your blood group.

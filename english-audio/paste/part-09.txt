@@ -1,0 +1,25 @@
+Safe! Patient saved! The donor cells carry no antigen that the patient lacks, so the patient's body accepts them. Great job, hero!
+
+Too slow! The patient needed blood faster. In a real emergency, every minute counts. Try to be quicker next time.
+
+Danger! This blood has the A antigen. The patient's plasma has anti-A antibodies, which would attack these cells and clump them together. Choose a bag without the A antigen.
+
+Danger! This blood has the B antigen. The patient's plasma has anti-B antibodies, which would attack these cells and clump them together. Choose a bag without the B antigen.
+
+Danger! This blood is Rh positive, which means it has the D antigen. An Rh negative patient should only get Rh negative blood.
+
+All the safe bags for a A positive patient are: A positive, A negative, O positive and O negative. Any of these would have saved the patient.
+
+All the safe bags for a A negative patient are: A negative and O negative. Any of these would have saved the patient.
+
+All the safe bags for a B positive patient are: B positive, B negative, O positive and O negative. Any of these would have saved the patient.
+
+All the safe bags for a B negative patient are: B negative and O negative. Any of these would have saved the patient.
+
+All the safe bags for a AB positive patient are: A positive, A negative, B positive, B negative, AB positive, AB negative, O positive and O negative. Any of these would have saved the patient.
+
+All the safe bags for a AB negative patient are: A negative, B negative, AB negative and O negative. Any of these would have saved the patient.
+
+All the safe bags for a O positive patient are: O positive and O negative. Any of these would have saved the patient.
+
+All the safe bags for a O negative patient are: O negative. Any of these would have saved the patient.
