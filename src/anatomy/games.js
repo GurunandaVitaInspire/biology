@@ -126,7 +126,7 @@ export function openQuiz(box, t) {
         addXP(gain);
         sfx('good');
         const r = b.getBoundingClientRect();
-        burst(r.left + r.width / 2, r.top + r.height / 2, { emoji: ['⭐', '✨', '💖'], n: 12 });
+        burst(r.left + r.width / 2, r.top + r.height / 2, { n: 12 });
       } else {
         st.streak = 0;
         sfx('bad');
@@ -241,7 +241,7 @@ export function openPuzzle(box, t) {
       placed.add(piece);
       sfx('good');
       narrate({ ...PLACE[piece], clips: ['place.' + piece] }, lang);
-      burst(x, y, { emoji: ['✨', '⭐', ORGANS[piece].icon], n: 12 });
+      burst(x, y, { n: 12 });
       addXP(3);
       sel = null;
       render();

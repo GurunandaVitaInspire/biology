@@ -148,18 +148,27 @@ function stopClips() {
   clipSrcs = [];
 }
 export const clipUrl = (key, l) => `/voice/${l}/${key.replace('+', '-pos').replace('−', '-neg')}.mp3`;
+// Decoded clips are big (about 3 MB per 15 s), so only the last few are kept, for "Listen again".
+const decoded = new Map();
+function loadClip(a, url) {
+  let p = decoded.get(url);
+  if (p) decoded.delete(url); // re-insert below so the most recent stays at the end
+  else
+    p = fetch(url).then((r) => {
+      if (!r.ok) throw new Error('missing clip ' + url);
+      return r.arrayBuffer().then((b) => a.decodeAudioData(b));
+    });
+  decoded.set(url, p);
+  p.catch(() => decoded.delete(url));
+  if (decoded.size > 8) decoded.delete(decoded.keys().next().value);
+  return p;
+}
 async function playClips(keys, l, onFail) {
   const run = ++clipRun;
   clipBusy = true;
   try {
     const a = ac();
-    const bufs = await Promise.all(
-      keys.map(async (k) => {
-        const r = await fetch(clipUrl(k, l));
-        if (!r.ok) throw new Error('missing clip ' + k);
-        return a.decodeAudioData(await r.arrayBuffer());
-      })
-    );
+    const bufs = await Promise.all(keys.map((k) => loadClip(a, clipUrl(k, l))));
     if (run !== clipRun) return;
     let at = a.currentTime + 0.03;
     clipSrcs = bufs.map((b) => {
