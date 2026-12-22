@@ -1,0 +1,7 @@
+break after 013 [organ.lung]: pause 0.16s at 297.01s, 0.0s from expected (±0.5s)
+break after 047 [part.liver.rlobe]: pause 0.22s at 745.02s, 0.1s from expected (±0.5s)
+break after 122 [howto.family]: pause 0.15s at 1518.76s, -0.0s from expected (±0.5s)
+break after 144 [give.AB−]: pause 0.16s at 1974.73s, 0.0s from expected (±0.4s)
+heard word of 190 [rq.why.1] at 2844.38s falls outside its clip 2845.22s to 2863.00s
+heard word of 206 [rq.why.9] at 2999.82s falls outside its clip 3000.65s to 3014.43s
+069 [bq.ans.0] is 4.4s long, 1.66 times what its text length suggests

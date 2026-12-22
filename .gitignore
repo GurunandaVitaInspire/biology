@@ -5,3 +5,6 @@ dist
 
 # full-length English recording (48 MB); clips in public/voice/en are cut from it
 english-audio/source/
+
+# full-length Hindi recording (50 MB); clips in public/voice/hi are cut from it
+hindi-audio/source/

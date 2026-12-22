@@ -1,6 +1,6 @@
 # Bio Explorer — ZPHS Gurajanapalli
 
-Interactive biology for students (Telugu + English), by V. V. Ramana Murthy, ZPHS Gurajanapalli.
+Interactive biology for students (Telugu + English, with recorded Hindi voice), by V. V. Ramana Murthy, ZPHS Gurajanapalli.
 
 **Design idea — "Life is a living landscape" (జీవం ఒక సజీవ భూగోళం):** the body drawn as geography on cream paper with black ink and one coral sun. Heart = the sun, lungs = twin trees, liver = red-earth hill, kidneys = twin lakes, blood = a red river. Fonts: Fraunces + Noto Serif Telugu (headings), Anek Telugu (text), Gurajada (hand notes). No emojis — hand-drawn ink icons and faces.
 
@@ -9,6 +9,8 @@ Interactive biology for students (Telugu + English), by V. V. Ramana Murthy, ZPH
 - **/blood/** — Blood Group Adventure, upgraded: cinematic intro, a living 3D bloodstream behind every section, blood-drop page transitions, 3D cell lab with a transfusion test (antibodies clump incompatible donor cells), typing detective with pipettes, donation wheel with flowing cells, Blood Bank Hero with timer, heart monitor and combos, family genes with flying genes, timed quiz, India facts with flip cards.
 
 Stars and badges are shared across both apps and saved on the device.
+
+The language button cycles Telugu → English → Hindi. Every spoken explanation is a recorded clip in `public/voice/<te|en|hi>/`. Hindi has voice only for now: its screen text is English. Each `*-audio/` folder holds that language's script; `node english-audio/cut.cjs en` (or `hi`) cuts the clips from the full recording.
 
 ## Run locally
 
@@ -33,5 +35,5 @@ Push this folder to a GitHub repository and import it in Vercel. Vercel detects 
 
 - Three.js, GSAP and the Telugu font are bundled — no CDN calls.
 - The 3D models are Draco-compressed (about 1.5 MB for all four) and the decoder is served from `/draco/`.
-- A service worker caches everything after the first visit; the hub's **Save for offline** button downloads the whole app (about 15 MB, most of it the recorded Telugu voice) so it works with no internet.
+- A service worker caches everything after the first visit; the hub's **Save for offline** button downloads the whole app (about 15 MB in Telugu, 19 MB in English or 22 MB in Hindi, most of it the recorded voice of the chosen language) so it works with no internet.
 - Weaker phones automatically get fewer particles, lower resolution and simpler materials.

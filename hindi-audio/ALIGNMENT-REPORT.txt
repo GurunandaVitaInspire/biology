@@ -1,0 +1,27 @@
+Matched 218 of 218 lines. 5 lines need a look.
+
+009 [organ.kidney] match 78%  182.36s to 219.44s
+  script: ये हैं kidneys, जिन्हें हिंदी में गुर्दे कहते हैं। हमारे पास दो kidneys होती हैं, बिल्कुल राजमा के दाने जैसी शक्ल की, पेट के पीछे की तरफ़, रीढ़ की हड्डी के दोनों ओर एक एक। अपने हाथ कमर पर रखिए, और अंगूठे पीछे की तरफ़ कीजिए। आपकी kidneys ठीक आपके अंगूठों के थोड़ा ऊपर हैं। ये आपकी रसोई के RO water purifier की तरह काम करती हैं। ये खून को साफ़ करती हैं, गंदगी और फ़ालतू पानी को निकालकर urine, यानी पेशाब के रूप में बाहर भेजती हैं। साथ ही, शरीर में नमक और पानी की मात्रा भी बिल्कुल सही बनाए रखती हैं।
+  not heard: kidneys जिन्हें kidneys बिल्कुल शक्ल रीढ हड्डी ओर kidneys ठीक ऊपर ro water purifier गंदगी फालतू निकालकर urine यानी पेशाब भेजती बिल्कुल बनाए
+  extra heard: किडन चिओए झाली कि अडिए प्रक नहीं जड्ियों के लिए में खीता अड्य के बढुर के लिए हुआ जाओने के लिए सहल मुएग के लिए सुम्सी को अडा डिएा दिए भाइ कि वीज के लिए इन देक्ट लिए वेचिने सवाहा शोथ पीज कि आज कर
+
+033 [part.heart.aorta] match 59%  538.47s to 553.62s
+  script: ये है aorta, यानी महाधमनी, आपके शरीर की सबसे बड़ी artery, लगभग आपके अंगूठे जितनी चौड़ी। ये दिल से oxygen वाला खून लेकर पूरे शरीर तक पहुँचाती है, जैसे शहर का सबसे बड़ा highway।
+  not heard: aorta यानी artery चौडी ये दिल से oxygen वाला खून लेकर पूरे पहुंचाती highway
+  extra heard: -
+
+138 [det.O−] match 43%  1833.21s to 1862.43s
+  script: देखिए, हमें कैसे पता चला। Anti A वाली बूँद में कोई गुच्छा नहीं बना, वो smooth रही, यानी cells पर A antigen नहीं है। Anti B वाली बूँद में कोई गुच्छा नहीं बना, वो smooth रही, यानी B antigen नहीं है। Anti D वाली बूँद में कोई गुच्छा नहीं बना, वो smooth रही, यानी खून Rh negative है। सब मिलाकर, ये blood group है O negative। अस्पताल की lab में आपका blood group बिल्कुल इसी तरह जाँचा जाता है।
+  not heard: anti a वाली बूंद में कोई गुच्छा नहीं बना वो smooth रही यानी cells पर a antigen नहीं है anti b वाली बूंद में कोई गुच्छा नहीं बना वो smooth रही यानी b antigen नहीं है anti d smooth यानी rh negative negative lab जांचा
+  extra heard: -
+
+144 [give.AB−] match 58%  1957.32s to 1974.8s
+  script: AB negative वाले लोग, AB positive और AB negative वालों को red blood cells दे सकते हैं। क्योंकि AB negative के cells पर A और B antigens होते हैं, इसलिए सिर्फ़ वही लोग इन्हें सुरक्षित रूप से ले सकते हैं, जिनके अपने cells पर ये सब antigens पहले से मौजूद हों।
+  not heard: a b negative a b positive a b negative वालों red blood cells a b negative cells a और b antigens सुरक्षित हों
+  extra heard: -
+
+171 [fam.A.A] match 69%  2336.56s to 2369.78s
+  script: तो देखिए। माँ का blood group A है, तो उनके genes A A, या A O हो सकते हैं। पापा का blood group A है, तो उनके genes A A, या A O हो सकते हैं। बच्चे को माँ से एक gene मिलता है, और पापा से एक, जैसे ताश खेलते समय माँ के हाथ से एक पत्ता, और पापा के हाथ से एक पत्ता उठाना। तो बच्चे का blood group A या O हो सकता है। हाँ, O भी हो सकता है! अगर माँ और पापा दोनों के अंदर एक छुपा हुआ O gene है, तो बच्चे को दोनों से एक एक O मिल सकता है।
+  not heard: मां उनके genes a a या a o हो सकते हैं पापा का blood group a है genes a a a o बच्चे को मां से 1 gene मिलता है और मां मां
+  extra heard: झालो के लिए sei
+
